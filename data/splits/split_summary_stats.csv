@@ -1,0 +1,4 @@
+Partition,N_Total,Pct_Total,N_Active,N_Not_Active,Pct_Active,Unique_Murcko_Scaffolds
+Train (80% Scaffold Split),3829,79.95406139068699,2504,1325,65.39566466440324,1456
+Held-out Test (20% Scaffold Split),960,20.04593860931301,682,278,71.04166666666667,336
+Total Binary Dataset,4789,100.0,3186,1603,66.52745875965755,1792

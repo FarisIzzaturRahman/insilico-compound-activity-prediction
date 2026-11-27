@@ -1,0 +1,7 @@
+Step,Filtering_Stage,Retained_N,Removed_N,Details
+0,Raw ChEMBL_37 DU-145 IC50 (nM) records,8604,0,736 publications (1996-2025)
+1,Functional cell-based cytotoxicity assays (assay_type = 'F'),8539,65,Excluded 65 ADMET ('A') records
+2,"Valid numeric IC50 (0.0001 nM - 10 mM) & relation (=, <, <=, >, >=)",8515,24,"Excluded 20 missing values, 1 '~', 3 extreme values"
+3,"RDKit chemical standardization (organic 100-1000 Da, desalted, neutralized, no metals/radicals)",8258,257,"Excluded 173 MW out-of-range, 54 metals/inorganics, 22 radicals, 8 missing SMILES"
+4,Deduplication by standardized parent InChIKey,7571,687,"7,571 unique parent compounds; 2,479 unique Murcko scaffolds; 0 overlap with P. foetida"
+5,Binary classification labeling (Active <= 10 uM; Not Active >= 50 uM),4789,2782,"Excluded 2,770 gray-zone/ambiguous (10-50 uM) & 12 conflicting inter-assay labels -> 3,186 Active (66.5%), 1,603 Not Active (33.5%)"

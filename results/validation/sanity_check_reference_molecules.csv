@@ -1,0 +1,15 @@
+Compound,Category,Prob_Active,Predicted_050,Predicted_075,Max_Tanimoto_AD
+Water,Non-drug,0.0612,Not Active,Not Active,0.036
+Ethanol,Non-drug,0.0891,Not Active,Not Active,0.188
+Glucose,Non-drug,0.5154,Active,Not Active,0.342
+Sucrose,Non-drug,0.8299,Active,Active,0.306
+Aspirin,Non-anticancer drug,0.0503,Not Active,Not Active,1.0
+Ibuprofen,Non-anticancer drug,0.1757,Not Active,Not Active,0.421
+Paracetamol,Non-anticancer drug,0.2413,Not Active,Not Active,0.394
+Caffeine,Non-anticancer drug,0.6484,Active,Not Active,0.25
+Hentriacontane (P. foetida wax),Alkane wax,0.8754,Active,Active,0.308
+Docetaxel (PCa chemo),Prostate cancer drug,0.9381,Active,Active,0.768
+Paclitaxel (PCa chemo),Prostate cancer drug,0.9685,Active,Active,1.0
+Doxorubicin (chemo),Anticancer drug,0.9502,Active,Active,0.783
+Olaparib (PARP1 inhibitor),PARP1 inhibitor,0.8207,Active,Active,0.511
+Talazoparib (PARP1 inhibitor),PARP1 inhibitor,0.8611,Active,Active,0.247

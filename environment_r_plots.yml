@@ -1,0 +1,13 @@
+name: du145-r-plots
+channels:
+  - conda-forge
+dependencies:
+  - r-base>=4.4
+  - r-ggplot2>=3.5
+  - r-dplyr
+  - r-tidyr
+  - r-readr
+  - r-scales
+  - r-patchwork
+  - r-ggsci
+  - r-ragg

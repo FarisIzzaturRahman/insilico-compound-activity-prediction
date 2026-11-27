@@ -1,0 +1,961 @@
+ChEMBL_ID,Compound_Name,SMILES,Representative_IC50_uM,Activity,Earliest_Year,Murcko_Scaffold,Prob_Active,Predicted_Class_050,Correct,Max_Tanimoto_ECFP4_AD
+CHEMBL517080,WITHAFERIN A,CC1=C(CO)C(=O)O[C@@H]([C@@H](C)[C@H]2CC[C@H]3[C@@H]4C[C@H]5O[C@]56[C@@H](O)C=CC(=O)[C@]6(C)[C@H]4CC[C@]23C)C1,2.5,Active,2015.0,O=C1C=CC[C@H](C[C@H]2CC[C@@H]3C2CC[C@@H]2C4C(=O)C=CC[C@]45O[C@@H]5C[C@@H]32)O1,0.9189,Active,True,0.663
+CHEMBL553025,VINORELBINE,CCC1=C[C@@H]2CN(C1)Cc1c([nH]c3ccccc13)[C@@](C(=O)OC)(c1cc3c(cc1OC)N(C)[C@H]1[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]4(CC)C=CCN5CC[C@]31[C@@H]54)C2,0.0048,Active,,C1=C[C@H]2CC(c3ccc4c(c3)[C@@]35CCN6CC=CC(CC[C@@H]3N4)[C@H]65)c3[nH]c4ccccc4c3CN(C1)C2,0.9512,Active,True,0.752
+CHEMBL38,TRETINOIN,CC1=C(/C=C/C(C)=C/C=C/C(C)=C/C(=O)O)C(C)(C)CCC1,50.5547,Not Active,,C1=CCCCC1,0.2615,Not Active,True,0.231
+CHEMBL572878,TOZASERTIB,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Sc3ccc(NC(=O)C4CC4)cc3)n2)n[nH]1,0.4,Active,2014.0,O=C(Nc1ccc(Sc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1)C1CC1,0.9715,Active,True,0.438
+CHEMBL1077894,TENUIFOLIN,COc1ccc2c(c1)CC=C(CO)c1cc3c(cc1-2)OCO3,500.0,Not Active,2009.0,C1=Cc2cc3c(cc2-c2ccccc2C1)OCO3,0.7989,Active,False,0.381
+CHEMBL14762,SELICICLIB,CC[C@H](CO)Nc1nc(NCc2ccccc2)c2ncn(C(C)C)c2n1,10.35,Active,2002.0,c1ccc(CNc2ncnc3[nH]cnc23)cc1,0.534,Active,True,0.372
+CHEMBL71851,SCOPOLETIN,COc1cc2ccc(=O)oc2cc1O,50.0,Not Active,2005.0,O=c1ccc2ccccc2o1,0.2039,Not Active,True,0.34
+CHEMBL271068,ROSABULIN,Cc1cc(NC(=O)C(=O)c2cc(Cc3ccc(C#N)cc3)n3ccccc23)sn1,0.05,Active,2008.0,O=C(Nc1ccns1)C(=O)c1cc(Cc2ccccc2)n2ccccc12,0.8156,Active,True,0.291
+CHEMBL1165514,PSEUDOGUAIANOLIDE,C=C1C(=O)O[C@H]2C[C@@H](C)[C@@H]3CC[C@H](O)[C@@]3(C)C[C@H]12,3.1,Active,2015.0,C=C1C(=O)O[C@H]2CC[C@@H]3CCCC3C[C@H]12,0.6644,Active,True,0.415
+CHEMBL276625,PHENSTATIN,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc1O,0.034,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9726,Active,True,0.575
+CHEMBL519751,PENDOLMYCIN,C=CC(C)(C)c1ccc2c3c(c[nH]c13)C[C@@H](CO)NC(=O)[C@H](C(C)C)N2C,50.0,Not Active,2011.0,O=C1CNc2cccc3[nH]cc(c23)CCN1,0.64,Active,False,0.634
+CHEMBL168,OLEANOLIC_ACID,CC1(C)CC[C@]2(C(=O)O)CC[C@]3(C)C(=CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]2C1,124.0,Not Active,2017.0,C1=C2C(CCC3CCCC[C@@H]23)C2CC[C@H]3CCCCC3[C@H]2C1,0.104,Not Active,True,0.478
+CHEMBL408194,OBATOCLAX MESYLATE,COC1=CC(c2cc3ccccc3[nH]2)=N/C1=C\c1[nH]c(C)cc1C,0.4673,Active,,C1=C/C(=C/c2ccc[nH]2)N=C1c1cc2ccccc2[nH]1,0.9262,Active,True,0.329
+CHEMBL443684,NAVITOCLAX,CC1(C)CCC(c2ccc(Cl)cc2)=C(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(N[C@H](CCN5CCOCC5)CSc5ccccc5)c(S(=O)(=O)C(F)(F)F)c4)cc3)CC2)C1,0.8992,Active,,O=C(NS(=O)(=O)c1ccc(N[C@H](CCN2CCOCC2)CSc2ccccc2)cc1)c1ccc(N2CCN(CC3=C(c4ccccc4)CCCC3)CC2)cc1,0.8559,Active,True,0.258
+CHEMBL142635,NAFTOPIDIL,COc1ccccc1N1CCN(CC(O)COc2cccc3ccccc23)CC1,34.58,Not Active,2015.0,c1ccc(N2CCN(CCCOc3cccc4ccccc34)CC2)cc1,0.7872,Active,False,0.404
+CHEMBL484452,METHYLPENDOLMYCIN,C=CC(C)(C)c1ccc2c3c(c[nH]c13)C[C@@H](CO)NC(=O)[C@H]([C@@H](C)CC)N2C,50.0,Not Active,2011.0,O=C1CNc2cccc3[nH]cc(c23)CCN1,0.6919,Active,False,0.734
+CHEMBL1425,MERCAPTOPURINE ANHYDROUS,Sc1ncnc2nc[nH]c12,2.0,Active,2007.0,c1ncc2[nH]cnc2n1,0.1422,Not Active,False,0.208
+CHEMBL1928403,MARINACARBOLINE D,CC(=O)c1nc(C(=O)NCCc2c[nH]c3ccccc23)cc2c1[nH]c1ccccc12,50.0,Not Active,2011.0,O=C(NCCc1c[nH]c2ccccc12)c1cc2c(cn1)[nH]c1ccccc12,0.3662,Not Active,True,0.764
+CHEMBL486393,LUPENONE,C=C(C)[C@@H]1CC[C@]2(C)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CCC(=O)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]12,500.0,Not Active,2017.0,O=C1CCC2[C@@H](CCC3C4CCC5CCC[C@@H]5[C@H]4CC[C@@H]32)C1,0.3509,Not Active,True,0.576
+CHEMBL848,LENALIDOMIDE,Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O,336.6622,Not Active,,O=C1CCC(N2Cc3ccccc3C2=O)C(=O)N1,0.7653,Active,False,0.291
+CHEMBL571,KETOPROFEN,CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1,100.0,Not Active,2022.0,O=C(c1ccccc1)c1ccccc1,0.3136,Not Active,True,0.425
+CHEMBL888,GEMCITABINE,Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)C2(F)F)c(=O)n1,0.0356,Active,2001.0,O=c1ncccn1[C@H]1CCCO1,0.32,Not Active,False,0.339
+CHEMBL446125,FASCAPLYSIN A,CC1=C(CC/C(C)=C/CC/C(C)=C/CCC(CC(=O)O)C(=O)O)C(C)(C)CCC1,5.6,Active,2004.0,C1=CCCCC1,0.5,Active,True,0.293
+CHEMBL553,ERLOTINIB,C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1,18.4,Active,2010.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.467,Not Active,False,0.543
+CHEMBL1270750,EPIPLAKINIDIOIC ACID,C[C@]1(CC(=O)O)C[C@@](C)(CCCCCCCCC(=O)O)OO1,4.0,Active,2010.0,C1COOC1,0.4706,Not Active,False,0.327
+CHEMBL460032,EPIPLAKINIC ACID F,CC/C=C/C=C/C=C/CCCCCCCC[C@@]1(C)C[C@](C)(CC(=O)O)OO1,1.0,Active,2010.0,C1COOC1,0.8538,Active,True,0.298
+CHEMBL1082407,ENZALUTAMIDE,CNC(=O)c1ccc(N2C(=S)N(c3ccc(C#N)c(C(F)(F)F)c3)C(=O)C2(C)C)cc1F,44.7,Not Active,2016.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.0602,Not Active,True,0.587
+CHEMBL1972860,ELESCLOMOL,CN(NC(=O)CC(=O)NN(C)C(=S)c1ccccc1)C(=S)c1ccccc1,0.2602,Active,2013.0,O=C(CC(=O)NNC(=S)c1ccccc1)NNC(=S)c1ccccc1,0.6498,Active,True,0.302
+CHEMBL448144,ECTEINASCIDIN 770,COc1cc2c(cc1O)CCN[C@]21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1C#N)N2C)OCO4,0.0008,Active,2011.0,O=C1OC[C@H]2c3c(ccc4c3OCO4)[C@@H](SC[C@]13NCCc1ccccc13)[C@H]1[C@@H]3N[C@@H](Cc4ccccc43)CN12,0.9668,Active,True,0.864
+CHEMBL66115,DOXECITINE,Nc1ccn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)n1,250.0,Not Active,2013.0,O=c1ncccn1[C@H]1CCCO1,0.2096,Not Active,True,0.481
+CHEMBL92,DOCETAXEL,CC(=O)O[C@@]12CO[C@@H]1C[C@H](O)[C@@]1(C)C(=O)[C@H](O)C3=C(C)[C@@H](OC(=O)[C@H](O)[C@@H](NC(=O)OC(C)(C)C)c4ccccc4)C[C@@](O)([C@@H](OC(=O)c4ccccc4)[C@H]21)C3(C)C,0.01,Active,2016.0,O=C(CCc1ccccc1)O[C@@H]1C=C2CC(=O)C3CC[C@H]4OCC4[C@H]3[C@H](OC(=O)c3ccccc3)C(C2)C1,0.9381,Active,True,0.768
+CHEMBL178,DAUNORUBICIN,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(C)=O)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1,0.09,Active,2012.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1CCCCO1,0.9326,Active,True,0.69
+CHEMBL1421,DASATINIB,Cc1nc(Nc2ncc(C(=O)Nc3c(C)cccc3Cl)s2)cc(N2CCN(CCO)CC2)n1,1.2462,Active,2013.0,O=C(Nc1ccccc1)c1cnc(Nc2cc(N3CCNCC3)ncn2)s1,0.8273,Active,True,0.293
+CHEMBL803,CYTARABINE,Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@@H]2O)c(=O)n1,52.1258,Not Active,,O=c1ncccn1[C@H]1CCCO1,0.3343,Not Active,True,0.531
+CHEMBL190461,CANNABIDIOL,C=C(C)[C@@H]1CCC(C)=C[C@H]1c1c(O)cc(CCCCC)cc1O,5.23,Active,2020.0,C1=C[C@@H](c2ccccc2)CCC1,0.8492,Active,True,0.564
+CHEMBL2017974,BUPARLISIB,Nc1cc(C(F)(F)F)c(-c2cc(N3CCOCC3)nc(N3CCOCC3)n2)cn1,2.4884,Active,2016.0,c1cncc(-c2cc(N3CCOCC3)nc(N3CCOCC3)n2)c1,0.9046,Active,True,0.811
+CHEMBL38434,BREQUINAR,Cc1c(-c2ccc(-c3ccccc3F)cc2)nc2ccc(F)cc2c1C(=O)O,0.263,Active,2020.0,c1ccc(-c2ccc(-c3ccc4ccccc4n3)cc2)cc1,0.599,Active,True,0.358
+CHEMBL460702,BMS-777607,CCOc1ccn(-c2ccc(F)cc2)c(=O)c1C(=O)Nc1ccc(Oc2ccnc(N)c2Cl)c(F)c1,0.2,Active,2014.0,O=C(Nc1ccc(Oc2ccncc2)cc1)c1cccn(-c2ccccc2)c1=O,0.9346,Active,True,0.268
+CHEMBL431525,BETUNOLIC ACID,C=C(C)[C@@H]1CC[C@]2(C(=O)O)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CCC(=O)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]12,36.0,Not Active,2004.0,O=C1CCC2[C@@H](CCC3C4CCC5CCC[C@@H]5[C@H]4CC[C@@H]32)C1,0.2011,Not Active,True,0.77
+CHEMBL469284,BETULONE,C=C(C)[C@@H]1CC[C@]2(CO)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CCC(=O)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]12,500.0,Not Active,2017.0,O=C1CCC2[C@@H](CCC3C4CCC5CCC[C@@H]5[C@H]4CC[C@@H]32)C1,0.231,Not Active,True,0.678
+CHEMBL43,AMSACRINE,COc1cc(NS(C)(=O)=O)ccc1Nc1c2ccccc2nc2ccccc12,0.3,Active,2012.0,c1ccc(Nc2c3ccccc3nc3ccccc23)cc1,0.9258,Active,True,0.344
+CHEMBL1808826,CHEMBL1808826,COc1cc2c(cc1O)CCN(C(=O)c1ccc3ncccc3c1)[C@]21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1C#N)N2C)OCO4,0.0,Active,2011.0,O=C(c1ccc2ncccc2c1)N1CCc2ccccc2[C@@]12CS[C@@H]1c3ccc4c(c3[C@@H](COC2=O)N2C[C@@H]3Cc5ccccc5[C@@H](N3)[C@H]12)OCO4,0.9667,Active,True,0.857
+CHEMBL1808824,CHEMBL1808824,COc1cc2c(cc1O)CCN(C(=O)c1ccnc3ccccc13)[C@]21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1C#N)N2C)OCO4,0.0002,Active,2011.0,O=C(c1ccnc2ccccc12)N1CCc2ccccc2[C@@]12CS[C@@H]1c3ccc4c(c3[C@@H](COC2=O)N2C[C@@H]3Cc5ccccc5[C@@H](N3)[C@H]12)OCO4,0.9683,Active,True,0.938
+CHEMBL1808829,CHEMBL1808829,COc1cc2c(cc1O)CCN(C(=O)/C=C/c1ccccc1)[C@]21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1C#N)N2C)OCO4,0.0002,Active,2011.0,O=C(/C=C/c1ccccc1)N1CCc2ccccc2[C@@]12CS[C@@H]1c3ccc4c(c3[C@@H](COC2=O)N2C[C@@H]3Cc5ccccc5[C@@H](N3)[C@H]12)OCO4,0.9703,Active,True,0.87
+CHEMBL1808823,CHEMBL1808823,COc1cc2c(cc1O)CCN(C(=O)c1cccnc1)[C@]21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1C#N)N2C)OCO4,0.0007,Active,2011.0,O=C(c1cccnc1)N1CCc2ccccc2[C@@]12CS[C@@H]1c3ccc4c(c3[C@@H](COC2=O)N2C[C@@H]3Cc5ccccc5[C@@H](N3)[C@H]12)OCO4,0.9706,Active,True,0.89
+CHEMBL5542380,CHEMBL5542380,COc1cc2c(cc1O)CCNC21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1C#N)N2C)OCO4,0.0007,Active,2024.0,O=C1OC[C@H]2c3c(ccc4c3OCO4)[C@@H](SCC13NCCc1ccccc13)[C@H]1[C@@H]3N[C@@H](Cc4ccccc43)CN12,0.9668,Active,True,0.864
+CHEMBL1808830,CHEMBL1808830,COc1cc2c(cc1O)CCN(C(=O)/C=C/c1ccc([N+](=O)[O-])cc1)[C@]21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1C#N)N2C)OCO4,0.0008,Active,2011.0,O=C(/C=C/c1ccccc1)N1CCc2ccccc2[C@@]12CS[C@@H]1c3ccc4c(c3[C@@H](COC2=O)N2C[C@@H]3Cc5ccccc5[C@@H](N3)[C@H]12)OCO4,0.9595,Active,True,0.867
+CHEMBL1808831,CHEMBL1808831,C=CCOc1c(OC)c(C)cc2c1[C@@H]1[C@@H]3[C@@H]4SC[C@]5(C(=O)OC[C@H](c6c7c(c(C)c(OC(C)=O)c64)OCO7)N3[C@@H](C#N)[C@H](C2)N1C)c1cc(OC)c(O)cc1CCN5C(=O)/C=C/c1ccc([N+](=O)[O-])cc1,0.005,Active,2011.0,O=C(/C=C/c1ccccc1)N1CCc2ccccc2[C@@]12CS[C@@H]1c3ccc4c(c3[C@@H](COC2=O)N2C[C@@H]3Cc5ccccc5[C@@H](N3)[C@H]12)OCO4,0.9507,Active,True,0.772
+CHEMBL418866,CHEMBL418866,CN(C)CCNc1ccc2ncnc3c2c1C(=O)c1c(O)ccc(O)c1-3,0.0057,Active,1999.0,O=C1c2ccccc2-c2ncnc3cccc1c23,0.8896,Active,True,0.415
+CHEMBL372031,CHEMBL372031,O=C1c2c(c3c4ccc(O)cc4[nH]c3c3cc4ccccc4cc23)C(=O)N1C(CO)CO,0.0068,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9544,Active,True,0.388
+CHEMBL1802510,CHEMBL1802510,COc1cc(OS(=O)(=O)c2ccc(N3CCNC3=O)cc2)cc(OC)c1OC,0.0085,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.9048,Active,True,0.686
+CHEMBL601364,CHEMBL601364,CC[n+]1c(C=CC=C2N(C)c3ccccc3C2(C)C)sc2ccccc21,0.01,Active,2014.0,C(=Cc1[nH+]c2ccccc2s1)C=C1Cc2ccccc2N1,0.5706,Active,True,0.247
+CHEMBL3322519,CHEMBL3322519,O=C(OC[C@H]1[C@H](O)[C@@H](O)[C@@H](O)[C@@H]2NC(=O)c3c(cc4c(c3O)OCO4)[C@@H]12)c1ccccc1,0.01,Active,2014.0,O=C(OC[C@H]1CCC[C@@H]2NC(=O)c3cc4c(cc3[C@@H]12)OCO4)c1ccccc1,0.972,Active,True,0.758
+CHEMBL334497,CHEMBL334497,NC1CCN(c2c(F)cc3c(=O)c(C(=O)O)cn4c3c2Oc2c-4ccc3ccccc23)C1,0.017,Active,1998.0,O=c1ccn2c3c(c(N4CCCC4)ccc13)Oc1c-2ccc2ccccc12,0.9729,Active,True,0.806
+CHEMBL4278782,CHEMBL4278782,CC12CCC(OC(=O)CCC(=O)OCCOc3no[n+]([O-])c3S(=O)(=O)c3ccccc3)CC1=CCC1C2CCC2(C)c3c(cnn3-c3ccccc3)CC12,0.02,Active,2017.0,O=C(CCC(=O)OC1CCC2C(=CCC3C2CCC2c4c(cnn4-c4ccccc4)CC23)C1)OCCOc1no[nH+]c1S(=O)(=O)c1ccccc1,0.8121,Active,True,0.388
+CHEMBL4791385,CHEMBL4791385,CN(CCCNC1=C2C(=O)c3cc(O)ccc3N3C=NC(C=C1)C23)CCCNc1c2ccccc2nc2cccc([N+](=O)[O-])c12,0.021,Active,2020.0,O=C1C2=C(NCCCNCCCNc3c4ccccc4nc4ccccc34)C=CC3N=CN(c4ccccc41)C23,0.9583,Active,True,0.824
+CHEMBL5193000,CHEMBL5193000,COc1cc(-c2cc(COc3c(OC)cc(-c4cc(-c5ccc6c(c5)c5ccccc5n6-c5nc(-c6ccc(Cl)cc6)ns5)on4)cc3OC)on2)cc(OC)c1OC,0.021,Active,2022.0,c1ccc(-c2cc(COc3ccc(-c4cc(-c5ccc6c(c5)c5ccccc5n6-c5nc(-c6ccccc6)ns5)on4)cc3)on2)cc1,0.9491,Active,True,0.89
+CHEMBL510476,CHEMBL510476,COc1cc(C(=O)c2csc(-c3cccs3)n2)cc(OC)c1OC,0.022,Active,2009.0,O=C(c1ccccc1)c1csc(-c2cccs2)n1,0.9891,Active,True,0.708
+CHEMBL4785150,CHEMBL4785150,CN(CCCNC1=C2C(=O)c3ccccc3N3C=NC(C=C1)C23)CCCNc1c2ccccc2nc2cccc([N+](=O)[O-])c12,0.023,Active,2020.0,O=C1C2=C(NCCCNCCCNc3c4ccccc4nc4ccccc34)C=CC3N=CN(c4ccccc41)C23,0.9639,Active,True,0.853
+CHEMBL1802509,CHEMBL1802509,COc1cc(OC)cc(OS(=O)(=O)c2ccc(N3CCNC3=O)cc2)c1,0.025,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.9071,Active,True,0.702
+CHEMBL5219125,CHEMBL5219125,CCOc1ccc(Cl)cc1-c1nc(N)nc(Nc2ccc(CO)cc2)n1,0.025,Active,2022.0,c1ccc(Nc2ncnc(-c3ccccc3)n2)cc1,0.9554,Active,True,0.433
+CHEMBL230741,CHEMBL230741,COc1cc(C(=O)c2ccc3c(ccn3C)c2)cc(OC)c1OC,0.026,Active,2007.0,O=C(c1ccccc1)c1ccc2[nH]ccc2c1,0.983,Active,True,0.574
+CHEMBL4796532,CHEMBL4796532,CN(CCCNC1=C2C(=O)c3cc(O)ccc3N3N=NC(C=C1)C23)CCCNc1c2ccccc2nc2cccc([N+](=O)[O-])c12,0.028,Active,2020.0,O=C1C2=C(NCCCNCCCNc3c4ccccc4nc4ccccc34)C=CC3N=NN(c4ccccc41)C23,0.9561,Active,True,0.835
+CHEMBL93426,CHEMBL93426,CCC1(O)C(=O)Cc2c1cc1n(c2=O)Cc2cc3cc4c(cc3nc2-1)OCO4,0.029,Active,2013.0,O=C1Cc2cc3n(c(=O)c2C1)Cc1cc2cc4c(cc2nc1-3)OCO4,0.9634,Active,True,0.591
+CHEMBL135778,CHEMBL135778,N[C@@H]1CCN(c2c(F)cc3c(=O)c(C(=O)O)cn4c3c2Oc2c-4ccc3ccccc23)C1,0.03,Active,1998.0,O=c1ccn2c3c(c(N4CCCC4)ccc13)Oc1c-2ccc2ccccc12,0.9729,Active,True,0.806
+CHEMBL9309,CHEMBL9309,COc1ccc(N)c(C(=O)c2cc(OC)c(OC)c(OC)c2)c1,0.03,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9699,Active,True,0.578
+CHEMBL3600800,CHEMBL3600800,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)c1ccc(F)nc1,0.03,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1cccnc1,0.963,Active,True,0.75
+CHEMBL4524887,CHEMBL4524887,Oc1ccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2cccc(O)c2-3)cc1,0.03,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5265,Active,True,0.574
+CHEMBL193589,CHEMBL193589,CCOc1ccc(Cl)cc1-c1nc(N)nc(Nc2ccc(Cl)cc2)n1,0.03,Active,2022.0,c1ccc(Nc2ncnc(-c3ccccc3)n2)cc1,0.9642,Active,True,0.509
+CHEMBL238333,CHEMBL238333,COc1ccc(C(=O)c2ccc3c(ccn3C)c2)c(OC)c1,0.034,Active,2007.0,O=C(c1ccccc1)c1ccc2[nH]ccc2c1,0.6696,Active,True,0.426
+CHEMBL9011,CHEMBL9011,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)c(N)c1,0.036,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9382,Active,True,0.578
+CHEMBL75522,CHEMBL75522,CCOc1ccc(Cl)cc1-c1cc(Nc2ccc(CO)cc2)nc(N)n1,0.04,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.9328,Active,True,0.441
+CHEMBL565807,CHEMBL565807,CCn1cnc(-c2cc3nccc(Oc4ccc(NC(=O)C5(C(=O)Nc6ccccc6)CC5)cc4F)c3s2)c1,0.04,Active,2009.0,O=C(Nc1ccccc1)C1(C(=O)Nc2ccc(Oc3ccnc4cc(-c5c[nH]cn5)sc34)cc2)CC1,0.9456,Active,True,0.297
+CHEMBL1778208,CHEMBL1778208,Cc1c2c(n3c1CCCNC(=O)[C@H](C)Nc1cc-3ccc1C(N)=O)CC(C)(C)CC2=O,0.045,Active,2011.0,O=C1CNc2cccc(c2)-n2c(cc3c2CCCC3=O)CCCN1,0.8826,Active,True,0.263
+CHEMBL3128008,CHEMBL3128008,CN1C/C(=C\c2nccs2)C(=O)/C(=C/c2nccs2)C1,0.046,Active,2014.0,O=C1/C(=C/c2nccs2)CNC/C1=C\c1nccs1,0.9433,Active,True,0.657
+CHEMBL4562385,CHEMBL4562385,O=C(/C=C/c1cccnc1)NCCCCc1ccc(S(=O)(=O)Nc2ccccc2)cc1,0.0479,Active,2019.0,O=C(/C=C/c1cccnc1)NCCCCc1ccc(S(=O)(=O)Nc2ccccc2)cc1,0.9772,Active,True,0.981
+CHEMBL5440372,CHEMBL5440372,COc1ccc(CN(C(=O)CSC(=S)N2CCN(c3ccc(N)cc3)CC2)c2cc(OC)c(OC)c(OC)c2)cc1O,0.0499,Active,2023.0,O=C(CSC(=S)N1CCN(c2ccccc2)CC1)N(Cc1ccccc1)c1ccccc1,0.8913,Active,True,0.486
+CHEMBL72992,CHEMBL72992,CCOc1ccc(Br)cc1-c1cc(Nc2ccc(/C(C)=N\O)cc2)nc(N)n1,0.05,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.9277,Active,True,0.397
+CHEMBL5412394,CHEMBL5412394,CC[C@@]1(OC(=O)CNC(=O)[C@H](Cc2ccccc2)NC(C)=O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.0517,Active,2023.0,O=C(CCc1ccccc1)NCC(=O)OC1C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.9673,Active,True,0.829
+CHEMBL1802998,CHEMBL1802998,Cc1ccc(C)c(OS(=O)(=O)c2ccc(N3CCNC3=O)cc2)c1,0.057,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.8034,Active,True,0.627
+CHEMBL1802503,CHEMBL1802503,O=C1NCCN1c1ccc(S(=O)(=O)Oc2cccc(I)c2)cc1,0.057,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.7879,Active,True,0.536
+CHEMBL1802501,CHEMBL1802501,O=C1NCCN1c1ccc(S(=O)(=O)Oc2cccc(Cl)c2)cc1,0.058,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.8751,Active,True,0.627
+CHEMBL4793859,CHEMBL4793859,Cc1ccc([N+](=O)[O-])c2c(NCCCN(C)CCCNC3=C4C(=O)c5cc(O)ccc5N5C=NC(C=C3)C45)c3ccccc3nc12,0.059,Active,2020.0,O=C1C2=C(NCCCNCCCNc3c4ccccc4nc4ccccc34)C=CC3N=CN(c4ccccc41)C23,0.9595,Active,True,0.841
+CHEMBL335700,CHEMBL335700,N[C@H]1CCN(c2c(F)cc3c(=O)c(C(=O)O)cn4c3c2Oc2c-4ccc3ccccc23)C1,0.062,Active,1998.0,O=c1ccn2c3c(c(N4CCCC4)ccc13)Oc1c-2ccc2ccccc12,0.9729,Active,True,0.806
+CHEMBL4783768,CHEMBL4783768,Cc1ccc([N+](=O)[O-])c2c(NCCCN(C)CCCNC3=C4C(=O)c5ccccc5N5C=NC(C=C3)C45)c3ccccc3nc12,0.065,Active,2020.0,O=C1C2=C(NCCCNCCCNc3c4ccccc4nc4ccccc34)C=CC3N=CN(c4ccccc41)C23,0.9652,Active,True,0.833
+CHEMBL1802511,CHEMBL1802511,O=C1NCCN1c1ccc(S(=O)(=O)Oc2cc(Cl)cc(Cl)c2)cc1,0.066,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.8029,Active,True,0.538
+CHEMBL308945,CHEMBL308945,CCOc1ccc(Cl)cc1-c1cc(Nc2ccc(Cl)cc2)nc(N)n1,0.07,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.94,Active,True,0.519
+CHEMBL74708,CHEMBL74708,CCOc1ccc(Cl)cc1-c1cc(Nc2ccc(CCO)cc2)nc(N)n1,0.07,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.8908,Active,True,0.426
+CHEMBL4239401,CHEMBL4239401,O=C(/C=C/c1nccn1-c1ccccc1)/C=C/c1nccn1-c1ccccc1,0.07,Active,2018.0,O=C(/C=C/c1nccn1-c1ccccc1)/C=C/c1nccn1-c1ccccc1,0.9297,Active,True,0.65
+CHEMBL36501,CHEMBL36501,Cc1ccc(Cl)cc1-c1nc(N)nc(Nc2ccc(Br)cc2)n1,0.07,Active,2022.0,c1ccc(Nc2ncnc(-c3ccccc3)n2)cc1,0.9178,Active,True,0.491
+CHEMBL1802500,CHEMBL1802500,CCOc1cccc(OS(=O)(=O)c2ccc(N3CCNC3=O)cc2)c1,0.072,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.9174,Active,True,0.534
+CHEMBL4470092,CHEMBL4470092,Oc1ccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2c(O)cccc2-3)cc1,0.072,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2507,Not Active,False,0.578
+CHEMBL5176373,CHEMBL5176373,CN(c1ccc2c(ccn2C)c1)c1cc(=O)oc2ccccc12,0.074,Active,2022.0,O=c1cc(Nc2ccc3[nH]ccc3c2)c2ccccc2o1,0.6958,Active,True,0.468
+CHEMBL5416986,CHEMBL5416986,CC[C@@]1(OC(=O)CNC(=O)[C@H](Cc2ccccc2)NC(=O)OC(C)(C)C)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.0743,Active,2023.0,O=C(CCc1ccccc1)NCC(=O)OC1C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.968,Active,True,0.871
+CHEMBL337205,CHEMBL337205,O=C(O)c1cn2c3c(c(N4CCNCC4)c(F)cc3c1=O)Oc1cc3ccccc3cc1-2,0.075,Active,1998.0,O=c1ccn2c3c(c(N4CCNCC4)ccc13)Oc1cc3ccccc3cc1-2,0.9666,Active,True,0.778
+CHEMBL391405,CHEMBL391405,COc1cc(C(=O)c2ccc3ccn(C)c3c2)cc(OC)c1OC,0.075,Active,2007.0,O=C(c1ccccc1)c1ccc2cc[nH]c2c1,0.9717,Active,True,0.51
+CHEMBL310136,CHEMBL310136,CCOc1ccc(Br)cc1-c1cc(Nc2ccc(Cl)cc2)nc(N)n1,0.08,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.9582,Active,True,0.492
+CHEMBL169393,CHEMBL169393,CCOC(=O)C1(N)CSC2=C1C(=O)c1ncccc1C2=O,0.08,Active,2004.0,O=C1C2=C(CCS2)C(=O)c2ncccc21,0.9572,Active,True,0.382
+CHEMBL140681,CHEMBL140681,COc1ccc2[nH]c(C(=O)c3cc(OC)c(OC)c(OC)c3)cc2c1,0.08,Active,2011.0,O=C(c1ccccc1)c1cc2ccccc2[nH]1,0.9441,Active,True,0.635
+CHEMBL5206589,CHEMBL5206589,O=C(CCCCCNC(=O)c1cccc2cc3ccccc3nc12)NO,0.0802,Active,2021.0,c1ccc2nc3ccccc3cc2c1,0.9128,Active,True,0.389
+CHEMBL5421086,CHEMBL5421086,CC[C@@]1(OC(=O)CNC(=O)C(NC(=O)OC(C)(C)C)N2CCC[C@H]2C(=O)O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.0832,Active,2023.0,O=C(CN1CCCC1)NCC(=O)OC1C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.9632,Active,True,0.763
+CHEMBL72618,CHEMBL72618,CCOc1ccc(Br)cc1-c1cc(Nc2ccc(C(C)=O)cc2)nc(N)n1,0.09,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.9699,Active,True,0.409
+CHEMBL1095627,CHEMBL1095627,CC(C)(C)OC(=O)N1CCC(n2ncc3c(N4CCOCC4)nc(-c4ccc(N)cc4)nc32)CC1,0.09,Active,2009.0,c1ccc(-c2nc(N3CCOCC3)c3cnn(C4CCNCC4)c3n2)cc1,0.7485,Active,True,0.36
+CHEMBL6150999,CHEMBL6150999,Cc1onc(C(=O)N2CCN(C(c3ccc(Cl)cc3)c3ccc(OCCOCCOCC(=O)NCC45CC6CC(CC(C6)C4)C5)cc3)CC2)c1[N+](=O)[O-],0.092,Active,2025.0,O=C(COCCOCCOc1ccc(C(c2ccccc2)N2CCN(C(=O)c3ccon3)CC2)cc1)NCC12CC3CC(CC(C3)C1)C2,0.8484,Active,True,0.234
+CHEMBL2348430,CHEMBL2348430,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=S)NC(=O)c3ccc5ccccc5c3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,0.099,Active,2013.0,O=C(NC(=S)N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1ccc2ccccc2c1,0.9829,Active,True,0.855
+CHEMBL74549,CHEMBL74549,Cc1ccc(Br)cc1-c1cc(Nc2ccc(Cl)cc2)nc(N)n1,0.1,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.8933,Active,True,0.464
+CHEMBL5425225,CHEMBL5425225,CC[C@@]1(OC(=O)CNC(=O)C(NC(C)=O)N2CCC[C@H]2C(=O)O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.1076,Active,2023.0,O=C(CN1CCCC1)NCC(=O)OC1C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1,0.9665,Active,True,0.756
+CHEMBL192475,CHEMBL192475,CN(C)CCN1C(=O)c2c(c3c4cc(O)ccc4[nH]c3c3cc4ccccc4cc23)C1=O,0.108,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.973,Active,True,0.53
+CHEMBL74548,CHEMBL74548,Cc1ccc(Br)cc1-c1cc(Nc2ccc(Br)cc2)nc(N)n1,0.11,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.8958,Active,True,0.436
+CHEMBL3633923,CHEMBL3633923,O=[P@]1(c2ccccc2)C=C(OCc2ccccc2)[C@H](OCc2ccccc2)[C@@H](COCc2ccccc2)O1,0.116,Active,2015.0,O=[P@]1(c2ccccc2)C=C(OCc2ccccc2)[C@H](OCc2ccccc2)[C@@H](COCc2ccccc2)O1,0.9308,Active,True,0.509
+CHEMBL311379,CHEMBL311379,Cc1ccc(Cl)cc1-c1cc(Nc2ccc(Cl)cc2)nc(N)n1,0.12,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.8291,Active,True,0.49
+CHEMBL4209057,CHEMBL4209057,CC(C)n1c(/C=C/C(=O)/C=C/c2ccccn2)nc2ccccc21,0.12,Active,2017.0,O=C(/C=C/c1ccccn1)/C=C/c1nc2ccccc2[nH]1,0.9796,Active,True,0.81
+CHEMBL73376,CHEMBL73376,Cc1ccc(Cl)cc1-c1cc(Nc2ccc(Br)cc2)nc(N)n1,0.13,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.8884,Active,True,0.528
+CHEMBL2023526,CHEMBL2023526,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(C)=O)C[C@@H]3O[C@H]1C[C@H](NCc2ccc(NC(=O)CCCCCCC(=O)NO)cc2)[C@H](O)[C@H](C)O1,0.13,Active,2012.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1C[C@H](NCc2ccccc2)CCO1,0.9574,Active,True,0.792
+CHEMBL3301909,CHEMBL3301909,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N(C)C)[C@H](O)[C@H](C)O1,0.132,Active,2020.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1CCCCO1,0.9431,Active,True,0.786
+CHEMBL4212310,CHEMBL4212310,CO[C@@H]1C[C@H](O[C@H]2CC[C@@]3(C)[C@H](CC[C@@H]4[C@@H]3CC[C@]3(C)[C@@H](C5=CC(=O)OC5)CC[C@]43O)C2)O[C@@H](C)[C@@H]1O,0.14,Active,2017.0,O=C1C=C([C@H]2CCC3C2CC[C@@H]2C4CC[C@H](O[C@H]5CCCCO5)C[C@H]4CC[C@@H]32)CO1,0.8647,Active,True,0.833
+CHEMBL4245692,CHEMBL4245692,COc1ccccc1-n1ccnc1/C=C/C(=O)/C=C/c1nccn1-c1ccccc1OC,0.14,Active,2018.0,O=C(/C=C/c1nccn1-c1ccccc1)/C=C/c1nccn1-c1ccccc1,0.9878,Active,True,0.521
+CHEMBL3633359,CHEMBL3633359,COc1cc(-c2nccc3[nH]c(-c4c[nH]c5ccccc45)nc23)cc(OC)c1OC,0.148,Active,2015.0,c1ccc(-c2nccc3[nH]c(-c4c[nH]c5ccccc45)nc23)cc1,0.9495,Active,True,0.764
+CHEMBL4466737,CHEMBL4466737,Oc1ccc2c(c1)-c1nc(-c3ccccc3)cc(-c3ccccc3O)c1C2,0.15,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1371,Not Active,False,0.643
+CHEMBL2322313,CHEMBL2322313,COc1cc(C(=O)c2nc(-c3ccccc3)cn2Cc2ccccc2)cc(OC)c1OC,0.16,Active,2013.0,O=C(c1ccccc1)c1nc(-c2ccccc2)cn1Cc1ccccc1,0.9553,Active,True,0.796
+CHEMBL5559821,CHEMBL5559821,COc1ccccc1/C=C1\CC(=O)N(CCCCCCC(=O)NO)C1=O,0.16,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9188,Active,True,0.406
+CHEMBL3600792,CHEMBL3600792,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)c1ccco1,0.165,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1ccco1,0.9736,Active,True,0.722
+CHEMBL4454348,CHEMBL4454348,O=C(/C=C/c1cccnc1)NCCCc1cccc(S(=O)(=O)Nc2ccccc2)c1,0.165,Active,2019.0,O=C(/C=C/c1cccnc1)NCCCc1cccc(S(=O)(=O)Nc2ccccc2)c1,0.9738,Active,True,0.931
+CHEMBL3600511,CHEMBL3600511,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NS(C)(=O)=O,0.166,Active,2015.0,c1ccc(-c2ccno2)cc1,0.948,Active,True,0.803
+CHEMBL2322316,CHEMBL2322316,COc1cc(C(=O)c2nc(-c3ccccc3)cn2C2CCCC2)cc(OC)c1OC,0.167,Active,2013.0,O=C(c1ccccc1)c1nc(-c2ccccc2)cn1C1CCCC1,0.969,Active,True,0.679
+CHEMBL1803003,CHEMBL1803003,O=C1NCCN1c1ccc(S(=O)(=O)Oc2c(F)cccc2F)cc1,0.17,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.7489,Active,True,0.482
+CHEMBL4586968,CHEMBL4586968,Oc1ccccc1-c1cc(-c2ccccc2)nc2c1Cc1cccc(O)c1-2,0.17,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5398,Active,True,0.634
+CHEMBL4249946,CHEMBL4249946,COc1cccc(-n2ccnc2/C=C/C(=O)/C=C/c2nccn2-c2cccc(OC)c2)c1,0.18,Active,2018.0,O=C(/C=C/c1nccn1-c1ccccc1)/C=C/c1nccn1-c1ccccc1,0.9644,Active,True,0.542
+CHEMBL307716,CHEMBL307716,Nc1nc(Nc2ccc(Cl)cc2)cc(-c2cc(Cl)ccc2Cl)n1,0.19,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.7565,Active,True,0.469
+CHEMBL2336464,CHEMBL2336464,CCC(=O)Oc1cc(/C=C/C(=O)c2ccc(OC)c3c2OC(C)(C)C=C3)ccc1OC,0.19,Active,2013.0,O=C(/C=C/c1ccccc1)c1cccc2c1OCC=C2,0.7231,Active,True,0.403
+CHEMBL4437887,CHEMBL4437887,Oc1cccc(-c2cc(-c3ccccc3)nc3c2Cc2c(O)cccc2-3)c1,0.19,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3524,Not Active,False,0.683
+CHEMBL4438685,CHEMBL4438685,Oc1ccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2cccc(O)c2-3)cc1,0.19,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4283,Not Active,False,0.574
+CHEMBL6152832,CHEMBL6152832,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3ccc(F)cc3F)c2)s1,0.19,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9556,Active,True,0.764
+CHEMBL384220,CHEMBL384220,CCCCCOC(=O)Nc1ccc(COC(=O)N2CO[C@@H]3[C@H](C)O[C@@H](O[C@H]4C[C@](O)(C(=O)CO)Cc5c(O)c6c(c(O)c54)C(=O)c4c(OC)cccc4C6=O)C[C@@H]32)cc1,0.1995,Active,2006.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1C[C@H]2[C@@H](CO1)OCN2C(=O)OCc1ccccc1,0.9473,Active,True,0.838
+CHEMBL74492,CHEMBL74492,CCOc1ccc(Cl)cc1-c1cc(Nc2ccc3c[nH]nc3c2)nc(N)n1,0.2,Active,2004.0,c1ccc(-c2cc(Nc3ccc4c[nH]nc4c3)ncn2)cc1,0.923,Active,True,0.397
+CHEMBL2336465,CHEMBL2336465,CCCCC(=O)Oc1cc(/C=C/C(=O)c2ccc(OC)c3c2OC(C)(C)C=C3)ccc1OC,0.21,Active,2013.0,O=C(/C=C/c1ccccc1)c1cccc2c1OCC=C2,0.7426,Active,True,0.379
+CHEMBL4249491,CHEMBL4249491,O=C(/C=C/c1nccn1-c1cccc(Cl)c1)/C=C/c1nccn1-c1cccc(Cl)c1,0.21,Active,2018.0,O=C(/C=C/c1nccn1-c1ccccc1)/C=C/c1nccn1-c1ccccc1,0.9224,Active,True,0.591
+CHEMBL4438017,CHEMBL4438017,Oc1ccccc1-c1cc(-c2cccc(Cl)c2)nc2c1Cc1cccc(O)c1-2,0.22,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6527,Active,True,0.565
+CHEMBL4472276,CHEMBL4472276,Oc1ccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2c(O)cccc2-3)cc1,0.22,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3562,Not Active,False,0.565
+CHEMBL422414,CHEMBL422414,Cc1ccc(Cl)cc1-c1cc(Nc2ccc(C(F)(F)F)cc2)nc(N)n1,0.23,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.7475,Active,True,0.404
+CHEMBL4442312,CHEMBL4442312,Oc1cccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2cccc(O)c2-3)c1,0.24,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6306,Active,True,0.617
+CHEMBL6164244,CHEMBL6164244,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3ccc(F)c(Cl)c3)c2)s1,0.24,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9668,Active,True,0.727
+CHEMBL3600790,CHEMBL3600790,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)N(C)C,0.242,Active,2015.0,c1ccc(-c2ccno2)cc1,0.9597,Active,True,0.761
+CHEMBL424605,CHEMBL424605,COc1ccc(Cl)cc1-c1cc(Nc2ccc(Br)cc2)nc(N)n1,0.25,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.9304,Active,True,0.714
+CHEMBL364490,CHEMBL364490,CN(C)CCN1C(=O)c2c(c3c4ccc(O)cc4[nH]c3c3cc4ccccc4cc23)C1=O,0.25,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.977,Active,True,0.53
+CHEMBL4435326,CHEMBL4435326,Oc1cccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccc(O)cc2C3)c1,0.27,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2615,Not Active,False,0.674
+CHEMBL1632337,CHEMBL1632337,N#Cc1c(NC(=O)CCl)sc2c1CCCC2,0.27,Active,2020.0,c1cc2c(s1)CCCC2,0.4048,Not Active,False,0.327
+CHEMBL370315,CHEMBL370315,CN(C)CCN1C(=O)c2c(c3c4ccccc4[nH]c3c3cc4ccccc4cc23)C1=O,0.29,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9607,Active,True,0.475
+CHEMBL371377,CHEMBL371377,CN(C)CCCN1C(=O)c2c(c3c4cc(O)ccc4[nH]c3c3cc4ccccc4cc23)C1=O,0.29,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9742,Active,True,0.486
+CHEMBL4442730,CHEMBL4442730,Oc1ccccc1-c1cc(-c2ccccc2Cl)nc2c1Cc1cccc(O)c1-2,0.29,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6018,Active,True,0.605
+CHEMBL1957050,CHEMBL1957050,CC(C)C[C@H](NC(=O)[C@H](CCCN/C(N)=N/[N+](=O)[O-])NC(=O)C(CCCCCCCCC#N)C1CCCC1)B1O[C@@H]2[C@@H]3C[C@H](C[C@]2(C)O1)C3(C)C,0.293,Active,2012.0,O=C(CNC(=O)CC1CCCC1)NCB1OC2C[C@H]3C[C@H](C3)[C@H]2O1,0.9155,Active,True,0.782
+CHEMBL4443808,CHEMBL4443808,C[C@H]1O[C@@H](O[C@H]2CC[C@]3(C)[C@H]4CC[C@]5(C)[C@@H](C6=CC(=O)OC6)CC[C@]5(O)[C@@H]4CC[C@]3(O)C2)C[C@H](O)[C@@H]1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,0.3,Active,2019.0,O=C1C=C([C@H]2CCC3C2CC[C@@H]2C4CC[C@H](O[C@H]5CC[C@H](O[C@H]6CCCCO6)CO5)CC4CC[C@@H]32)CO1,0.9414,Active,True,0.619
+CHEMBL4597045,CHEMBL4597045,CN(C)CCN1C(=O)c2ccc3c4c(c(NCCc5ccc(O)c(CN(C)C)c5)cc(c24)C1=O)C(=O)N(CCN(C)C)C3=O,0.3,Active,2018.0,O=C1NC(=O)c2cc(NCCc3ccccc3)c3c4c(ccc1c24)C(=O)NC3=O,0.9672,Active,True,0.6
+CHEMBL6142623,CHEMBL6142623,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3ccc(F)c(F)c3)c2)s1,0.3,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9677,Active,True,0.757
+CHEMBL3623292,CHEMBL3623292,C=C1C(=O)O[C@@H]2C[C@]3(C)[C@@H](CCC(C)O)C[C@@]4(C(=O)O[C@@H]5C[C@@H]6[C@@H](CC[C@H](C)O)[C@@H]6C[C@@H]54)[C@@H]3C[C@H]12,0.31,Active,2015.0,C=C1C(=O)O[C@@H]2CC3CC[C@@]4(C(=O)O[C@@H]5C[C@@H]6C[C@@H]6C[C@@H]54)[C@@H]3C[C@H]12,0.8788,Active,True,0.516
+CHEMBL5557847,CHEMBL5557847,Cc1ccc(/C=C2\CC(=O)N(CCCCCCC(=O)NO)C2=O)cc1,0.31,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9171,Active,True,0.466
+CHEMBL4204189,CHEMBL4204189,CCCn1c(/C=C/C(=O)/C=C/c2ccccn2)nc2ccccc21,0.32,Active,2017.0,O=C(/C=C/c1ccccn1)/C=C/c1nc2ccccc2[nH]1,0.9768,Active,True,0.818
+CHEMBL4524741,CHEMBL4524741,Oc1ccc2c(c1)-c1nc(-c3cccc(Cl)c3)cc(-c3ccccc3O)c1C2,0.32,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2718,Not Active,False,0.6
+CHEMBL3600513,CHEMBL3600513,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(C)=O,0.329,Active,2015.0,c1ccc(-c2ccno2)cc1,0.9586,Active,True,0.797
+CHEMBL5563892,CHEMBL5563892,CCOc1ccccc1/C=C1\CC(=O)N(CCCCCCC(=O)NO)C1=O,0.34,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9091,Active,True,0.394
+CHEMBL3600795,CHEMBL3600795,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)c1cccnc1,0.343,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1cccnc1,0.9729,Active,True,0.737
+CHEMBL75167,CHEMBL75167,CCOc1ccc(Cl)cc1-c1cc(Nc2ccc([N+](=O)[O-])cc2)nc(N)n1,0.35,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.8836,Active,True,0.419
+CHEMBL3600503,CHEMBL3600503,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CCN1CCS(=O)(=O)CC1,0.35,Active,2015.0,O=S1(=O)CCN(CC#Cc2cnoc2-c2ccccc2)CC1,0.96,Active,True,0.828
+CHEMBL4452366,CHEMBL4452366,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3cccc(Cl)c3)nc1-2,0.36,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2393,Not Active,False,0.667
+CHEMBL4585164,CHEMBL4585164,Oc1cccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2cccc(O)c2-3)c1,0.36,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6905,Active,True,0.63
+CHEMBL4550321,CHEMBL4550321,Oc1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2cccc(O)c2C3)cc1,0.37,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2374,Not Active,False,0.619
+CHEMBL6173454,CHEMBL6173454,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3ccc(F)cc3)c2)s1,0.37,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9738,Active,True,0.855
+CHEMBL431388,CHEMBL431388,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc1,0.372,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.8461,Active,True,0.595
+CHEMBL5557863,CHEMBL5557863,O=C(CCCCCCN1C(=O)C/C(=C\c2cccc(Cl)c2)C1=O)NO,0.38,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9161,Active,True,0.492
+CHEMBL305688,CHEMBL305688,Cc1ccc(Cl)cc1-c1cc(Nc2cccc(Br)c2)nc(N)n1,0.4,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.9283,Active,True,0.417
+CHEMBL77883,CHEMBL77883,CCOc1ccc(Br)cc1-c1cc(Nc2ccc(C#N)cc2)nc(N)n1,0.4,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.8829,Active,True,0.394
+CHEMBL4579535,CHEMBL4579535,Oc1cccc(-c2cc(-c3ccccc3F)nc3c2Cc2ccc(O)cc2-3)c1,0.4,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0929,Not Active,False,0.609
+CHEMBL5567675,CHEMBL5567675,COc1cccc(/C=C2\CC(=O)N(CCCCCCC(=O)NO)C2=O)c1,0.4,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9306,Active,True,0.438
+CHEMBL5208256,CHEMBL5208256,OC1c2ccccc2-c2nc(-c3ccccc3Cl)cc(-c3ccccc3)c21,0.41,Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5913,Active,True,0.511
+CHEMBL4206557,CHEMBL4206557,CCC(C)n1ccnc1/C=C/C(=O)/C=C/c1nccs1,0.42,Active,2017.0,O=C(/C=C/c1ncc[nH]1)/C=C/c1nccs1,0.9683,Active,True,0.875
+CHEMBL4574251,CHEMBL4574251,Oc1cccc(-c2cc(-c3ccccc3)c3c(n2)-c2cc(O)ccc2C3)c1,0.42,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2616,Not Active,False,0.681
+CHEMBL6148020,CHEMBL6148020,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3cc(F)c(F)c(F)c3)c2)s1,0.42,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9673,Active,True,0.743
+CHEMBL4464787,CHEMBL4464787,Oc1cccc(-c2cc(-c3ccccc3)c3c(n2)-c2c(O)cccc2C3)c1,0.43,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5879,Active,True,0.674
+CHEMBL4581452,CHEMBL4581452,Oc1ccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2cc(O)ccc2-3)cc1,0.43,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1749,Not Active,False,0.578
+CHEMBL5639966,CHEMBL5639966,COc1cc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc(OC)c1OC,0.43,Active,2024.0,c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,0.6461,Active,True,0.47
+CHEMBL5563329,CHEMBL5563329,O=C(CCCCCCN1C(=O)C/C(=C\c2ccc(Cl)c(Cl)c2)C1=O)NO,0.44,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.8871,Active,True,0.443
+CHEMBL5558598,CHEMBL5558598,COC1=C(C)C(=O)C2=C(C1=O)[C@H](CO)N1[C@@H](C#N)[C@@H]3[C@@H](O)c4c(O)c(C)c(OC)c(O)c4[C@H]([C@@H]1C2)N3C,0.448,Active,2024.0,O=C1C=CC(=O)C2=C1C[C@H]1[C@@H]3N[C@@H](Cc4ccccc43)CN1C2,0.9502,Active,True,0.74
+CHEMBL5561081,CHEMBL5561081,COc1ccc(/C=C2\CC(=O)N(CCCCCCC(=O)NO)C2=O)cc1OC,0.45,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9234,Active,True,0.424
+CHEMBL4205097,CHEMBL4205097,CCn1c(/C=C/C(=O)/C=C/c2ccccn2)nc2ccccc21,0.46,Active,2017.0,O=C(/C=C/c1ccccn1)/C=C/c1nc2ccccc2[nH]1,0.974,Active,True,0.81
+CHEMBL5568342,CHEMBL5568342,COc1ccc(Br)cc1/C=C1\CC(=O)N(CCCCCCC(=O)NO)C1=O,0.46,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9139,Active,True,0.366
+CHEMBL396325,CHEMBL396325,COc1cc(CNc2c3ccc(NC(=O)CCN4CCCCC4)cc3nc3cc(NC(=O)CCN4CCCCC4)ccc23)cc(OC)c1,0.47,Active,2007.0,O=C(CCN1CCCCC1)Nc1ccc2c(NCc3ccccc3)c3ccc(NC(=O)CCN4CCCCC4)cc3nc2c1,0.9732,Active,True,0.703
+CHEMBL4462423,CHEMBL4462423,CN(C(=O)CNC(=O)/C=C/c1cccc(Cl)c1)C1CCS(=O)(=O)CC1,0.47,Active,2015.0,O=C(/C=C/c1ccccc1)NCC(=O)NC1CCS(=O)(=O)CC1,0.8561,Active,True,0.364
+CHEMBL4437543,CHEMBL4437543,Oc1ccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2ccc(O)cc2-3)cc1,0.48,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2449,Not Active,False,0.625
+CHEMBL5559632,CHEMBL5559632,O=C(CCCCCCN1C(=O)C/C(=C\c2ccccc2Cl)C1=O)NO,0.48,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9112,Active,True,0.45
+CHEMBL4436093,CHEMBL4436093,Oc1ccc2c(c1)-c1nc(-c3ccc(Cl)cc3)cc(-c3ccccc3O)c1C2,0.49,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2268,Not Active,False,0.587
+CHEMBL3237181,CHEMBL3237181,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Nc3ccc(C(=O)OC(C)C)cc3)n2)n[nH]1,0.499,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9685,Active,True,0.687
+CHEMBL306107,CHEMBL306107,COc1ccc(Cl)cc1-c1cc(Nc2ccc(Cl)cc2)nc(N)n1,0.5,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.898,Active,True,0.689
+CHEMBL74932,CHEMBL74932,CCOc1ccc(Br)cc1-c1cc(Nc2ccc(B(O)O)cc2)nc(N)n1,0.5,Active,2004.0,c1ccc(Nc2cc(-c3ccccc3)ncn2)cc1,0.9323,Active,True,0.394
+CHEMBL5560673,CHEMBL5560673,O=C(CCCCCCN1C(=O)C/C(=C\c2ccccc2)C1=O)NO,0.5,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9337,Active,True,0.596
+CHEMBL5532269,CHEMBL5532269,COc1ccc(/C=C2\CC(=O)N(CCCCCCC(=O)NO)C2=O)cc1,0.5,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9268,Active,True,0.443
+CHEMBL214168,CHEMBL214168,CCCCOC(=O)Nc1ccc(COC(=O)N2CO[C@@H]3[C@H](C)O[C@@H](O[C@H]4C[C@](O)(C(=O)CO)Cc5c(O)c6c(c(O)c54)C(=O)c4c(OC)cccc4C6=O)C[C@@H]32)cc1,0.5012,Active,2006.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1C[C@H]2[C@@H](CO1)OCN2C(=O)OCc1ccccc1,0.9484,Active,True,0.837
+CHEMBL3600799,CHEMBL3600799,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)c1ccc(C(F)(F)F)nc1,0.507,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1cccnc1,0.9591,Active,True,0.731
+CHEMBL4798940,CHEMBL4798940,CC[C@@]1(O)C[C@H](O[C@H]2C[C@H](N(C)C)[C@H](O[C@H]3C[C@H](O)[C@H](O)[C@H](C)O3)[C@H](C)O2)c2c(cc3c(c2O)C(=O)c2c(O)cccc2C3=O)[C@H]1C(=O)OC,0.509,Active,2020.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1CC[C@H](O[C@H]2CCCCO2)CO1,0.957,Active,True,0.843
+CHEMBL4472397,CHEMBL4472397,Oc1cccc(-c2cc(-c3ccccc3)c3c(n2)-c2cccc(O)c2C3)c1,0.52,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3301,Not Active,False,0.667
+CHEMBL4556594,CHEMBL4556594,C=CCC1CN2CCC1CC2[C@H](O)c1ccnc2ccc(-c3cn(-c4ccccc4)nn3)cc12,0.53,Active,2019.0,c1ccc(-n2cc(-c3ccc4nccc(CC5CC6CCN5CC6)c4c3)nn2)cc1,0.8989,Active,True,0.679
+CHEMBL6167572,CHEMBL6167572,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3ccccc3F)c2)s1,0.53,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9587,Active,True,0.711
+CHEMBL4587947,CHEMBL4587947,Oc1ccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2ccc(O)cc2-3)cc1,0.54,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1908,Not Active,False,0.558
+CHEMBL5559467,CHEMBL5559467,O=C(CCCCCCN1C(=O)C/C(=C\c2cccs2)C1=O)NO,0.54,Active,2024.0,O=C1C/C(=C\c2cccs2)C(=O)N1,0.8589,Active,True,0.426
+CHEMBL3600796,CHEMBL3600796,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)c1ccc(C)nc1,0.549,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1cccnc1,0.9745,Active,True,0.76
+CHEMBL1802565,CHEMBL1802565,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccc(F)cc2)cc1,0.55,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.7437,Active,True,0.54
+CHEMBL4537163,CHEMBL4537163,Oc1ccccc1-c1cc(-c2ccc(Cl)cc2)nc2c1Cc1cccc(O)c1-2,0.55,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6277,Active,True,0.578
+CHEMBL4461053,CHEMBL4461053,Oc1ccccc1-c1cc(-c2cccc(Cl)c2)nc2c1Cc1c(O)cccc1-2,0.56,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4227,Not Active,False,0.533
+CHEMBL4472619,CHEMBL4472619,Oc1cccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2c(O)cccc2-3)c1,0.56,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3057,Not Active,False,0.622
+CHEMBL4468527,CHEMBL4468527,Oc1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2cc(O)ccc2C3)cc1,0.57,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1444,Not Active,False,0.674
+CHEMBL4460010,CHEMBL4460010,Oc1cccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2ccc(O)cc2-3)c1,0.57,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.372,Not Active,False,0.609
+CHEMBL5557149,CHEMBL5557149,O=C(CCCCCCN1C(=O)C/C(=C\c2ccc(Cl)cc2)C1=O)NO,0.57,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.8956,Active,True,0.491
+CHEMBL4098134,CHEMBL4098134,CC(C)n1c(/C=C/C(=O)/C=C/C=C/c2nccs2)nc2ccccc21,0.6,Active,2017.0,O=C(/C=C/C=C/c1nccs1)/C=C/c1nc2ccccc2[nH]1,0.9798,Active,True,0.706
+CHEMBL4550224,CHEMBL4550224,Oc1cccc(-c2cc(-c3ccccc3)nc3c2Cc2cc(O)ccc2-3)c1,0.6,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2731,Not Active,False,0.69
+CHEMBL5202431,CHEMBL5202431,CCN1CCN(c2cc(Nc3ncc(C(=O)Nc4ccc(F)cc4N)s3)ncn2)CC1,0.6,Active,2021.0,O=C(Nc1ccccc1)c1cnc(Nc2cc(N3CCNCC3)ncn2)s1,0.8979,Active,True,0.307
+CHEMBL5218518,CHEMBL5218518,CCN1CCN(c2cc(Nc3ncc(C(=O)Nc4ccc(F)cc4N)s3)nc(C)n2)CC1,0.6,Active,2021.0,O=C(Nc1ccccc1)c1cnc(Nc2cc(N3CCNCC3)ncn2)s1,0.9331,Active,True,0.297
+CHEMBL6147695,CHEMBL6147695,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3ccc(F)c(C(F)(F)F)c3)c2)s1,0.6,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9613,Active,True,0.718
+CHEMBL4545151,CHEMBL4545151,Oc1ccccc1-c1cc(-c2ccc(Cl)cc2)nc2c1Cc1c(O)cccc1-2,0.61,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3836,Not Active,False,0.535
+CHEMBL5209303,CHEMBL5209303,Cc1ccc(C(=O)NCc2cccnc2)cc1NS(=O)(=O)c1ccc2c(c1)OCO2,0.61,Active,2022.0,O=C(NCc1cccnc1)c1cccc(NS(=O)(=O)c2ccc3c(c2)OCO3)c1,0.9669,Active,True,0.902
+CHEMBL195541,CHEMBL195541,O=C1c2c(c3c4cc(O)ccc4[nH]c3c3cc4ccccc4cc23)C(=O)N1CCNCCO,0.63,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9442,Active,True,0.4
+CHEMBL396113,CHEMBL396113,Cc1cccc(CNc2c3ccc(NC(=O)CCN4CCC(C)CC4)cc3nc3cc(NC(=O)CCN4CCC(C)CC4)ccc23)c1,0.63,Active,2007.0,O=C(CCN1CCCCC1)Nc1ccc2c(NCc3ccccc3)c3ccc(NC(=O)CCN4CCCCC4)cc3nc2c1,0.9757,Active,True,0.836
+CHEMBL1802577,CHEMBL1802577,COc1ccc(OS(=O)(=O)c2ccc(N3CCNC3=O)cc2)cc1,0.65,Active,2011.0,O=C1NCCN1c1ccc(S(=O)(=O)Oc2ccccc2)cc1,0.9025,Active,True,0.612
+CHEMBL3621402,CHEMBL3621402,COc1ccc(-c2nc3sc(C)nn3c2C(=O)/C=C/c2cc(OC)c(OC)c(OC)c2)cc1,0.65,Active,2014.0,O=C(/C=C/c1ccccc1)c1c(-c2ccccc2)nc2scnn12,0.9386,Active,True,0.705
+CHEMBL4460192,CHEMBL4460192,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3ccc(Cl)cc3)nc1-2,0.65,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2075,Not Active,False,0.558
+CHEMBL5560794,CHEMBL5560794,O=C(CCCCCCN1C(=O)C/C(=C\c2cccc(Br)c2)C1=O)NO,0.65,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9335,Active,True,0.467
+CHEMBL3600508,CHEMBL3600508,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CCNC(=O)c1ccc(C(F)(F)F)nc1,0.655,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1cccnc1,0.9656,Active,True,0.722
+CHEMBL3600798,CHEMBL3600798,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)c1ccc(OC)nc1,0.659,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1cccnc1,0.9694,Active,True,0.731
+CHEMBL3577013,CHEMBL3577013,O=C(/C=C/c1ccnc2ccccc12)/C=C/c1ccnc2ccccc12,0.66,Active,2015.0,O=C(/C=C/c1ccnc2ccccc12)/C=C/c1ccnc2ccccc12,0.9436,Active,True,0.486
+CHEMBL4205315,CHEMBL4205315,Cc1nc(-c2ccncc2)sc1/C=C/C(=O)/C=C/c1nccn1C(C)C,0.66,Active,2017.0,O=C(/C=C/c1ncc[nH]1)/C=C/c1cnc(-c2ccncc2)s1,0.9878,Active,True,0.604
+CHEMBL4457386,CHEMBL4457386,Oc1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2c(O)cccc2C3)cc1,0.66,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4255,Not Active,False,0.628
+CHEMBL5542593,CHEMBL5542593,O=C(CCCCCCN1C(=O)C/C(=C\c2cccc(F)c2)C1=O)NO,0.66,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9065,Active,True,0.459
+CHEMBL5218480,CHEMBL5218480,CN(C)c1ccc(-c2nc(N)nc(Nc3ccccc3F)n2)cc1,0.67,Active,2022.0,c1ccc(Nc2ncnc(-c3ccccc3)n2)cc1,0.8368,Active,True,0.305
+CHEMBL1808813,CHEMBL1808813,C=CCOc1cc2c(cc1OC)[C@@]1(CS[C@@H]3c4c(OC(C)=O)c(C)c5c(c4[C@@H](COC1=O)N1[C@@H]3[C@H]3c4c(cc(C)c(OC)c4OCC=C)C[C@@H]([C@@H]1C#N)N3C)OCO5)N(C(=O)c1cccnc1)CC2,0.68,Active,2011.0,O=C(c1cccnc1)N1CCc2ccccc2[C@@]12CS[C@@H]1c3ccc4c(c3[C@@H](COC2=O)N2C[C@@H]3Cc5ccccc5[C@@H](N3)[C@H]12)OCO4,0.9641,Active,True,0.906
+CHEMBL4209980,CHEMBL4209980,Cn1c(/C=C/C(=O)/C=C/c2ccccn2)nc2ccccc21,0.68,Active,2017.0,O=C(/C=C/c1ccccn1)/C=C/c1nc2ccccc2[nH]1,0.97,Active,True,0.795
+CHEMBL6165961,CHEMBL6165961,CCCCCC(=O)Nc1nc(C)c(-c2ccc(OC)c(S(=O)(=O)NCc3cccc(F)c3)c2)s1,0.68,Active,2025.0,O=S(=O)(NCc1ccccc1)c1cccc(-c2cncs2)c1,0.9719,Active,True,0.747
+CHEMBL6132636,CHEMBL6132636,COc1cc(-c2nc(Nc3ccc4nc(C)cc(N)c4c3)c3sccc3n2)cc(OC)c1OC,0.7,Active,2025.0,c1ccc(-c2nc(Nc3ccc4ncccc4c3)c3sccc3n2)cc1,0.9393,Active,True,0.656
+CHEMBL4526031,CHEMBL4526031,Oc1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccc(O)cc2C3)cc1,0.71,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1501,Not Active,False,0.66
+CHEMBL5189514,CHEMBL5189514,OC1c2ccccc2-c2nc(-c3ccccc3OC(F)(F)F)cc(-c3ccccc3)c21,0.71,Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.7189,Active,True,0.551
+CHEMBL5561907,CHEMBL5561907,Cc1ccccc1/C=C1\CC(=O)N(CCCCCCC(=O)NO)C1=O,0.71,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9321,Active,True,0.426
+CHEMBL4465801,CHEMBL4465801,Oc1cccc(-c2cc(-c3ccccc3)nc3c2Cc2cccc(O)c2-3)c1,0.72,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6131,Active,True,0.69
+CHEMBL231135,CHEMBL231135,CCn1c2ccccc2c2cc(S(=O)(=O)Nc3ccc(OC)nc3OC)ccc21,0.729,Active,2007.0,O=S(=O)(Nc1cccnc1)c1ccc2[nH]c3ccccc3c2c1,0.968,Active,True,0.709
+CHEMBL5563656,CHEMBL5563656,N#Cc1ccccc1/C=C1\CC(=O)N(CCCCCCC(=O)NO)C1=O,0.74,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9306,Active,True,0.429
+CHEMBL434930,CHEMBL434930,CN(C)CCCN1C(=O)c2c(c3c4ccc(O)cc4[nH]c3c3cc4ccccc4cc23)C1=O,0.76,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9774,Active,True,0.486
+CHEMBL239793,CHEMBL239793,Cc1cccc(CNc2c3ccc(NC(=O)CCN4CCCCC4)cc3nc3cc(NC(=O)CCN4CCCCC4)ccc23)c1,0.77,Active,2007.0,O=C(CCN1CCCCC1)Nc1ccc2c(NCc3ccccc3)c3ccc(NC(=O)CCN4CCCCC4)cc3nc2c1,0.9683,Active,True,0.982
+CHEMBL4464008,CHEMBL4464008,Oc1ccc2c(c1)-c1nc(-c3ccccc3Cl)cc(-c3ccccc3O)c1C2,0.77,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2314,Not Active,False,0.614
+CHEMBL1242815,CHEMBL1242815,CC1Cn2c(nc3c2C(=O)C=CC3=O)-c2ccc3ccccc3c21,0.78,Active,2010.0,O=C1C=CC(=O)c2c1nc1n2CCc2c-1ccc1ccccc21,0.9787,Active,True,0.653
+CHEMBL3600791,CHEMBL3600791,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)N1CCOCC1,0.785,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)N1CCOCC1,0.9654,Active,True,0.722
+CHEMBL86236,CHEMBL86236,COc1cccc(C(=O)c2cc(OC)c(OC)c(OC)c2)c1,0.79,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.8946,Active,True,0.684
+CHEMBL3237176,CHEMBL3237176,COC(=O)c1ccc(Nc2nc(Nc3cc(C)[nH]n3)cc(N3CCN(S(C)(=O)=O)CC3)n2)cc1,0.791,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9585,Active,True,0.79
+CHEMBL3237172,CHEMBL3237172,COC(=O)c1ccc(Nc2nc(Nc3cc(C)[nH]n3)cc(N3CCN(C)CC3)n2)cc1,0.798,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.974,Active,True,0.817
+CHEMBL4593424,CHEMBL4593424,Oc1ccccc1-c1cc(-c2ccccc2)nc2c1Cc1c(O)cccc1-2,0.8,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2901,Not Active,False,0.641
+CHEMBL2047407,CHEMBL2047407,CC(=O)OCC1=C(C)C[C@H]([C@@H](C)[C@H]2CC[C@H]3[C@@H]4C[C@H]5O[C@]56[C@@H](O)C=CC(=O)[C@]6(C)[C@H]4CC[C@]23C)OC1=O,0.8,Active,2024.0,O=C1C=CC[C@H](C[C@H]2CC[C@@H]3C2CC[C@@H]2C4C(=O)C=CC[C@]45O[C@@H]5C[C@@H]32)O1,0.9101,Active,True,0.625
+CHEMBL2316631,CHEMBL2316631,COc1ccc(CCc2cccc3c2Nc2ccccc2S3(=O)=O)cc1,0.81,Active,2013.0,O=S1(=O)c2ccccc2Nc2c(CCc3ccccc3)cccc21,0.8527,Active,True,0.455
+CHEMBL4468070,CHEMBL4468070,Oc1cccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2cc(O)ccc2-3)c1,0.81,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3441,Not Active,False,0.63
+CHEMBL5284130,CHEMBL5284130,c1cn2cc(-c3ccc4ncn(C5CCCCC5)c4c3)nc(-c3ccc4ncn(C5CCCCC5)c4c3)c2n1,0.81,Active,2023.0,c1cn2cc(-c3ccc4ncn(C5CCCCC5)c4c3)nc(-c3ccc4ncn(C5CCCCC5)c4c3)c2n1,0.8411,Active,True,0.247
+CHEMBL3612687,CHEMBL3612687,Oc1ccc(-c2cc(-c3cccs3)nc3c2COc2ccccc2-3)cc1,0.83,Active,2015.0,c1ccc(-c2cc(-c3cccs3)nc3c2COc2ccccc2-3)cc1,0.9293,Active,True,0.761
+CHEMBL4302771,CHEMBL4302771,Cc1cccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)c1,0.83,Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9388,Active,True,0.583
+CHEMBL4589426,CHEMBL4589426,Oc1ccccc1-c1cc(-c2ccccc2Cl)nc2c1Cc1c(O)cccc1-2,0.83,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3448,Not Active,False,0.561
+CHEMBL339379,CHEMBL339379,O=C(O)c1cn2c3c(c(N4CCNCC4)c(F)cc3c1=O)Oc1ccc3ccccc3c1-2,0.84,Active,1998.0,O=c1ccn2c3c(c(N4CCNCC4)ccc13)Oc1ccc3ccccc3c1-2,0.9611,Active,True,0.794
+CHEMBL3612680,CHEMBL3612680,Oc1cccc(-c2cc(-c3cccs3)nc3c2COc2ccccc2-3)c1,0.86,Active,2015.0,c1ccc(-c2cc(-c3cccs3)nc3c2COc2ccccc2-3)cc1,0.9891,Active,True,0.766
+CHEMBL4300995,CHEMBL4300995,Clc1cccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)c1,0.86,Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9562,Active,True,0.583
+CHEMBL4557248,CHEMBL4557248,Oc1ccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2c(O)cccc2C3)cc1,0.86,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5974,Active,True,0.574
+CHEMBL4514519,CHEMBL4514519,Oc1ccc2c(c1)-c1nc(-c3cccc(F)c3)cc(-c3ccccc3O)c1C2,0.86,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1526,Not Active,False,0.588
+CHEMBL5589812,CHEMBL5589812,COc1ccc2c(c1)c1ncc3ccccc3c1n2CCCC(=O)NO,0.86,Active,2024.0,c1ccc2c(c1)cnc1c3ccccc3[nH]c21,0.9346,Active,True,0.485
+CHEMBL5647136,CHEMBL5647136,COc1cc(OC)cc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)c1,0.88,Active,2024.0,c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,0.6294,Active,True,0.418
+CHEMBL3621403,CHEMBL3621403,COc1cc(/C=C/C(=O)c2c(-c3ccc(F)cc3)nc3sc(C)nn23)cc(OC)c1OC,0.89,Active,2014.0,O=C(/C=C/c1ccccc1)c1c(-c2ccccc2)nc2scnn12,0.9627,Active,True,0.714
+CHEMBL3237169,CHEMBL3237169,COC(=O)c1ccc(Nc2nc(Nc3cc(C)[nH]n3)cc(N3CCN(C)CC3)n2)cc1Cl,0.9,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9646,Active,True,0.629
+CHEMBL4300633,CHEMBL4300633,Fc1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9,Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9174,Active,True,0.586
+CHEMBL5532327,CHEMBL5532327,O=C(CCCCCCN1C(=O)C/C(=C\c2cccc(I)c2)C1=O)NO,0.91,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9014,Active,True,0.459
+CHEMBL4436739,CHEMBL4436739,Oc1cccc(-c2cc(-c3ccccc3Cl)nc3c2Cc2c(O)cccc2-3)c1,0.92,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3994,Not Active,False,0.622
+CHEMBL5566842,CHEMBL5566842,CN(C)c1ccc(/C=C2\CC(=O)N(CCCCCCC(=O)NO)C2=O)cc1,0.92,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9438,Active,True,0.443
+CHEMBL4782013,CHEMBL4782013,Cc1ccc(/C=N/NC(=S)Nc2ccc(C(=O)NCCc3c[nH]c4ccc(Cl)cc34)cc2)nc1,0.925,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9519,Active,True,0.679
+CHEMBL3237167,CHEMBL3237167,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Nc3ccc(S(N)(=O)=O)cc3)n2)n[nH]1,0.926,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9498,Active,True,0.597
+CHEMBL4300618,CHEMBL4300618,COc1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.93,Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9301,Active,True,0.586
+CHEMBL4476855,CHEMBL4476855,Oc1cccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2cccc(O)c2-3)c1,0.94,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4767,Not Active,False,0.63
+CHEMBL3600509,CHEMBL3600509,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CCNC(=O)c1ccc2ccccc2c1,0.977,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1ccc2ccccc2c1,0.984,Active,True,0.809
+CHEMBL3633708,CHEMBL3633708,CC1CCCCN1C(=O)C1=Cc2cc(Br)ccc2S1(=O)=O,0.98,Active,2015.0,O=C(C1=Cc2ccccc2S1(=O)=O)N1CCCCC1,0.9466,Active,True,0.681
+CHEMBL76274,CHEMBL76274,COc1ccc(Cl)cc1-c1cc(Nc2ccc3c[nH]nc3c2)nc(N)n1,1.0,Active,2004.0,c1ccc(-c2cc(Nc3ccc4c[nH]nc4c3)ncn2)cc1,0.894,Active,True,0.518
+CHEMBL4467398,CHEMBL4467398,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3ccccc3)nc1-2,1.0,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1404,Not Active,False,0.58
+CHEMBL3633357,CHEMBL3633357,COc1cc(-c2nccc3[nH]c(-c4cccc5ccn(S(=O)(=O)c6ccccc6)c45)nc23)cc(OC)c1OC,1.029,Active,2015.0,O=S(=O)(c1ccccc1)n1ccc2cccc(-c3nc4c(-c5ccccc5)nccc4[nH]3)c21,0.9853,Active,True,0.803
+CHEMBL3633707,CHEMBL3633707,O=C(C1=Cc2cc(Br)ccc2S1(=O)=O)N1CCCCC1,1.03,Active,2015.0,O=C(C1=Cc2ccccc2S1(=O)=O)N1CCCCC1,0.9592,Active,True,0.973
+CHEMBL5561055,CHEMBL5561055,COc1cc(/C=C2\CC(=O)N(CCCCCCC(=O)NO)C2=O)cc(OC)c1OC,1.03,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9248,Active,True,0.385
+CHEMBL4568864,CHEMBL4568864,COc1cc(Cn2cc(C(=O)c3c(-c4ccccc4)nc4ccccn34)nn2)cc(OC)c1OC,1.04,Active,2019.0,O=C(c1cn(Cc2ccccc2)nn1)c1c(-c2ccccc2)nc2ccccn12,0.9749,Active,True,0.9
+CHEMBL3349342,CHEMBL3349342,COc1cc(F)c(F)c(Nc2ccc(I)cc2F)c1NS(=O)(=O)C1(CC(O)CO)CC1,1.0568,Active,,O=S(=O)(Nc1ccccc1Nc1ccccc1)C1CC1,0.5983,Active,True,0.305
+CHEMBL3360010,CHEMBL3360010,COc1ccc(/C(=C\c2ccc(OC(C)=O)c(OC)c2)C(=O)O[C@H]2c3cc4c(cc3[C@@H](c3cc(OC)c(OC)c(OC)c3)[C@H]3C(=O)OC[C@@H]32)OCO4)cc1OC,1.06,Active,2015.0,O=C(O[C@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)/C(=C/c1ccccc1)c1ccccc1,0.8797,Active,True,0.581
+CHEMBL4520600,CHEMBL4520600,Oc1cccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2ccc(O)cc2-3)c1,1.06,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.291,Not Active,False,0.622
+CHEMBL4794238,CHEMBL4794238,Cc1ccc(/C=N/NC(=S)Nc2ccc(C(=O)NCCc3c[nH]c4ccc(C)cc34)cc2)nc1,1.064,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9715,Active,True,0.716
+CHEMBL4282367,CHEMBL4282367,COc1ccc(OC)c(-c2nc(C(=O)N[C@@H]3c4cc5c(cc4[C@@H](c4cc(OC)c(OC)c(OC)c4)[C@H]4C(=O)OC[C@@H]43)OCO5)cc3c2[nH]c2ccccc23)c1,1.07,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9702,Active,True,0.772
+CHEMBL4776318,CHEMBL4776318,CONC(=O)c1ccccc1Nc1cc(Nc2cnn3c2CCC3)ncc1Cl,1.07,Active,2020.0,c1ccc(Nc2ccnc(Nc3cnn4c3CCC4)c2)cc1,0.9681,Active,True,0.949
+CHEMBL4290717,CHEMBL4290717,O=C(/C=C\Nc1ccc2ncccc2c1)c1c(-c2ccccc2)nc2ccccn12,1.076,Active,2017.0,O=C(/C=C\Nc1ccc2ncccc2c1)c1c(-c2ccccc2)nc2ccccn12,0.9759,Active,True,0.789
+CHEMBL366132,CHEMBL366132,Cc1cc(C2(c3ccccc3)C(=O)Nc3ccccc32)c(NS(=O)(=O)c2ccc(C(C)(C)C)cc2)cc1O,1.08,Active,2004.0,O=C1Nc2ccccc2C1(c1ccccc1)c1ccccc1NS(=O)(=O)c1ccccc1,0.8968,Active,True,0.586
+CHEMBL365550,CHEMBL365550,CN1C(=O)c2c(c3c4ccccc4[nH]c3c3cc4ccccc4cc23)C1=O,1.1,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.919,Active,True,0.644
+CHEMBL195531,CHEMBL195531,O=C1c2c(c3c4ccc(O)cc4[nH]c3c3cc4ccccc4cc23)C(=O)N1CCNCCO,1.11,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9528,Active,True,0.4
+CHEMBL4218527,CHEMBL4218527,O=C(/C=C/c1ccccn1)/C=C/c1nccs1,1.13,Active,2017.0,O=C(/C=C/c1ccccn1)/C=C/c1nccs1,0.9707,Active,True,0.727
+CHEMBL4292956,CHEMBL4292956,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=O)c3cc5c([nH]c6ccccc65)c(-c5ccc(F)c(F)c5)n3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,1.14,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9718,Active,True,0.802
+CHEMBL4448171,CHEMBL4448171,Oc1cccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2cccc(O)c2-3)c1,1.14,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.7858,Active,True,0.58
+CHEMBL4442563,CHEMBL4442563,Oc1ccc(-c2cc(-c3ccc(C(F)(F)F)cc3)nc3c2Cc2cc(O)ccc2-3)cc1,1.14,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0835,Not Active,False,0.625
+CHEMBL5618891,CHEMBL5618891,O=C(CCCCCCC(=O)Nc1ccc2ncnc(Nc3cccc(Cl)c3)c2c1)NO,1.18,Active,2023.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.9724,Active,True,0.421
+CHEMBL354952,CHEMBL354952,CCOC(=O)C1(N)CSC2=C1C(=O)c1cccnc1C2=O,1.2,Active,2004.0,O=C1C2=C(SCC2)C(=O)c2ncccc21,0.9636,Active,True,0.382
+CHEMBL1222879,CHEMBL1222879,COc1ccc2c(C3(c4c[nH]c5cc(OC)ccc45)C(=O)Nc4ccccc43)c[nH]c2c1,1.2,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.9348,Active,True,0.362
+CHEMBL3237164,CHEMBL3237164,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Nc3ccc([N+](=O)[O-])cc3)n2)n[nH]1,1.2,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9657,Active,True,0.814
+CHEMBL3394483,CHEMBL3394483,Cc1cc(Cl)n2nc3nc4ccccc4cc3c2n1,1.2,Active,2015.0,c1ccc2nc3nn4cccnc4c3cc2c1,0.1126,Not Active,False,0.592
+CHEMBL4554005,CHEMBL4554005,Oc1ccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2cc(O)ccc2-3)cc1,1.2,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2156,Not Active,False,0.696
+CHEMBL4450686,CHEMBL4450686,O=C(/C=C/C=C/c1ccnc2ccccc12)/C=C/C=C/c1ccnc2ccccc12,1.2,Active,2016.0,O=C(/C=C/C=C/c1ccnc2ccccc12)/C=C/C=C/c1ccnc2ccccc12,0.9633,Active,True,0.526
+CHEMBL4557131,CHEMBL4557131,CCC(CC)n1ccnc1/C=C/C=C/C(=O)/C=C/C=C/c1nccn1C(CC)CC,1.21,Active,2016.0,O=C(/C=C/C=C/c1ncc[nH]1)/C=C/C=C/c1ncc[nH]1,0.9777,Active,True,0.811
+CHEMBL5555580,CHEMBL5555580,O=C(CCCCCCN1C(=O)C/C(=C\c2ccc(C(F)(F)F)cc2)C1=O)NO,1.22,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.8734,Active,True,0.467
+CHEMBL1095626,CHEMBL1095626,COC(=O)N1CCC(n2ncc3c(N4CCOCC4)nc(-c4ccc(N)cc4)nc32)CC1,1.25,Active,2009.0,c1ccc(-c2nc(N3CCOCC3)c3cnn(C4CCNCC4)c3n2)cc1,0.8312,Active,True,0.316
+CHEMBL4579022,CHEMBL4579022,Oc1ccc(-c2cc(-c3ccccc3F)nc3c2Cc2cc(O)ccc2-3)cc1,1.26,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0392,Not Active,False,0.565
+CHEMBL1241450,CHEMBL1241450,CCn1c(-c2cccnc2)nc2c1C(=O)C=CC2=O,1.27,Active,2010.0,O=C1C=CC(=O)c2[nH]c(-c3cccnc3)nc21,0.9775,Active,True,0.732
+CHEMBL3237166,CHEMBL3237166,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Nc3ccc(C#N)cc3)n2)n[nH]1,1.27,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9429,Active,True,0.6
+CHEMBL4568817,CHEMBL4568817,Oc1ccc(-c2cc(-c3ccccc3)nc3c2Cc2c(O)cccc2-3)cc1,1.28,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2374,Not Active,False,0.619
+CHEMBL4473063,CHEMBL4473063,Oc1cccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2cc(O)ccc2-3)c1,1.28,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3616,Not Active,False,0.644
+CHEMBL4285823,CHEMBL4285823,O=C(/C=C\Nc1ccc2[nH]ccc2c1)c1c(-c2ccc(Cl)cc2)nc2ccccn12,1.288,Active,2017.0,O=C(/C=C\Nc1ccc2[nH]ccc2c1)c1c(-c2ccccc2)nc2ccccn12,0.9811,Active,True,0.698
+CHEMBL1254322,CHEMBL1254322,CO[C@@H]1CC=C2NN(c3ccccn3)C(=O)CC[C@]2(c2ccccc2)O1,1.29,Active,2010.0,O=C1CC[C@]2(c3ccccc3)OCCC=C2NN1c1ccccn1,0.981,Active,True,0.69
+CHEMBL356034,CHEMBL356034,N[C@H]1CC[C@H](Nc2nc(NCC3CC3)c3ncn(C4CCCC4)c3n2)CC1,1.3,Active,2001.0,c1nc2c(NCC3CC3)nc(NC3CCCCC3)nc2n1C1CCCC1,0.6124,Active,True,0.304
+CHEMBL600001,CHEMBL600001,O=c1c2c(OCC3CS3)cc(OCC3CS3)cc2oc2ccc3ccccc3c12,1.32,Active,2010.0,O=c1c2c(OCC3CS3)cc(OCC3CS3)cc2oc2ccc3ccccc3c12,0.9795,Active,True,0.788
+CHEMBL3237165,CHEMBL3237165,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Nc3cccc([N+](=O)[O-])c3)n2)n[nH]1,1.34,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.953,Active,True,0.667
+CHEMBL5559591,CHEMBL5559591,CC(C)c1ccc(/C=C2\CC(=O)N(CCCCCCC(=O)NO)C2=O)cc1,1.35,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9213,Active,True,0.443
+CHEMBL4466360,CHEMBL4466360,Oc1ccc(-c2cc(-c3ccccc3)nc3c2Cc2ccc(O)cc2-3)cc1,1.38,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1444,Not Active,False,0.674
+CHEMBL4580433,CHEMBL4580433,Oc1ccccc1-c1cc(-c2ccccc2C(F)(F)F)nc2c1Cc1c(O)cccc1-2,1.38,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.591,Active,True,0.533
+CHEMBL150261,CHEMBL150261,N[C@H]1CC[C@H](Nc2nc(NCc3ccccc3)c3ncn(C4CCCC4)c3n2)CC1,1.4,Active,2001.0,c1ccc(CNc2nc(NC3CCCCC3)nc3c2ncn3C2CCCC2)cc1,0.4777,Not Active,False,0.403
+CHEMBL3360012,CHEMBL3360012,COc1ccc(/C=C(/C(=O)O[C@H]2c3cc4c(cc3[C@@H](c3cc(OC)c(OC)c(OC)c3)[C@H]3C(=O)OC[C@@H]32)OCO4)c2ccc(OC)c(OC)c2)cc1OC,1.4,Active,2015.0,O=C(O[C@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)/C(=C/c1ccccc1)c1ccccc1,0.8944,Active,True,0.625
+CHEMBL4467775,CHEMBL4467775,Oc1cccc2c1-c1nc(-c3ccccc3)cc(-c3ccccc3)c1C2,1.4,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5316,Active,True,0.585
+CHEMBL4561804,CHEMBL4561804,Oc1ccccc1-c1cc(-c2ccc(F)cc2)nc2c1Cc1cccc(O)c1-2,1.4,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4602,Not Active,False,0.578
+CHEMBL3633709,CHEMBL3633709,CC1CCCN(C(=O)C2=Cc3cc(Br)ccc3S2(=O)=O)C1,1.41,Active,2015.0,O=C(C1=Cc2ccccc2S1(=O)=O)N1CCCCC1,0.9405,Active,True,0.739
+CHEMBL4287407,CHEMBL4287407,COc1ccccc1-c1nc(C(=O)N[C@@H]2c3cc4c(cc3[C@@H](c3cc(OC)c(OC)c(OC)c3)[C@H]3C(=O)OC[C@@H]32)OCO4)cc2c1[nH]c1ccccc12,1.41,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9781,Active,True,0.807
+CHEMBL4593353,CHEMBL4593353,Oc1cccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2cc(O)ccc2-3)c1,1.41,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2263,Not Active,False,0.717
+CHEMBL4457773,CHEMBL4457773,C[C@@H]1CN(c2nc(-c3cnc(N)cc3C(F)(F)F)cc(N3CCOCC3)n2)C[C@H](C)O1,1.41,Active,2016.0,c1cncc(-c2cc(N3CCOCC3)nc(N3CCOCC3)n2)c1,0.9313,Active,True,0.78
+CHEMBL4439733,CHEMBL4439733,Oc1cccc(-c2cc(-c3cccc(C(F)(F)F)c3)nc3c2Cc2cc(O)ccc2-3)c1,1.42,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0997,Not Active,False,0.592
+CHEMBL4529972,CHEMBL4529972,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)c3c(n2)-c2ccc(O)cc2C3)cc1,1.43,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1882,Not Active,False,0.619
+CHEMBL4791066,CHEMBL4791066,Cc1ccc(/C=N/NC(=S)Nc2ccc(C(=O)NCCc3c(C)[nH]c4ccccc34)cc2)nc1,1.439,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9723,Active,True,0.649
+CHEMBL4517752,CHEMBL4517752,Oc1ccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2cc(O)ccc2-3)cc1,1.44,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1598,Not Active,False,0.702
+CHEMBL4800566,CHEMBL4800566,Cc1ccc(/C=N/NC(=S)Nc2ccc(C(=O)NCCc3c[nH]c4ccccc34)cc2)nc1,1.458,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9704,Active,True,0.841
+CHEMBL4561113,CHEMBL4561113,Oc1cccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2c(O)cccc2-3)c1,1.49,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4157,Not Active,False,0.622
+CHEMBL5558731,CHEMBL5558731,O=C(CCCCCN1C(=O)C/C(=C\c2ccccc2)C1=O)NO,1.49,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9337,Active,True,0.596
+CHEMBL3098181,CHEMBL3098181,COc1c(C)c2c(c(O)c1C/C=C(\C)CCC(=O)OC[C@@H]1O[C@H](n3cnc4c(N)ncnc43)[C@@H](O)[C@H]1O)C(=O)OC2,1.5,Active,2014.0,O=C(CCC=CCc1ccc2c(c1)C(=O)OC2)OC[C@H]1CC[C@@H](n2cnc3cncnc32)O1,0.9181,Active,True,1.0
+CHEMBL4436738,CHEMBL4436738,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3ccccc3Cl)nc1-2,1.51,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2082,Not Active,False,0.543
+CHEMBL4445347,CHEMBL4445347,Oc1cccc(-c2cc(-c3cccc(C(F)(F)F)c3)nc3c2Cc2ccc(O)cc2-3)c1,1.54,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1041,Not Active,False,0.596
+CHEMBL2204711,CHEMBL2204711,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2C(=O)c1ccc(C)c(O)c1,1.543,Active,2012.0,O=C1Cc2cc3n(c(=O)c2CO1)Cc1c-3nc2ccccc2c1C(=O)c1ccccc1,0.9761,Active,True,0.778
+CHEMBL5087868,CHEMBL5087868,CCn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCN(CCCNc4ccc([N+](=O)[O-])c(C(F)(F)F)c4)CC3)cc21,1.56,Active,2021.0,O=c1cc[nH]c2cc(N3CCN(CCCNc4ccccc4)CC3)ccc12,0.9124,Active,True,0.738
+CHEMBL5558617,CHEMBL5558617,O=C(CCCCCCCN1C(=O)C/C(=C\c2ccccc2)C1=O)NO,1.56,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9335,Active,True,0.596
+CHEMBL4459233,CHEMBL4459233,Oc1cccc(-c2cc(-c3ccccc3)nc3c2Cc2ccc(O)cc2-3)c1,1.57,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.271,Not Active,False,0.683
+CHEMBL4462425,CHEMBL4462425,Oc1ccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2cc(O)ccc2-3)cc1,1.59,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1479,Not Active,False,0.605
+CHEMBL4461075,CHEMBL4461075,Oc1cccc(-c2cc(-c3ccc(C(F)(F)F)cc3)nc3c2Cc2cc(O)ccc2-3)c1,1.59,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.117,Not Active,False,0.592
+CHEMBL423582,CHEMBL423582,N[C@H]1CC[C@H](Nc2nc(NCc3cccc(I)c3)c3ncn(C4CCCC4)c3n2)CC1,1.6,Active,2001.0,c1ccc(CNc2nc(NC3CCCCC3)nc3c2ncn3C2CCCC2)cc1,0.6526,Active,True,0.338
+CHEMBL2204715,CHEMBL2204715,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2C(=O)c1ccc(OC)cc1,1.61,Active,2012.0,O=C1Cc2cc3n(c(=O)c2CO1)Cc1c-3nc2ccccc2c1C(=O)c1ccccc1,0.978,Active,True,0.788
+CHEMBL4592704,CHEMBL4592704,Oc1ccc2c(c1)Cc1c(-c3ccccc3)cc(-c3ccccc3O)nc1-2,1.62,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0148,Not Active,False,0.638
+CHEMBL4462208,CHEMBL4462208,Oc1cccc(-c2cc(-c3ccccc3F)nc3c2Cc2cc(O)ccc2-3)c1,1.62,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0914,Not Active,False,0.617
+CHEMBL4533894,CHEMBL4533894,Oc1cccc(-c2cc(-c3cccc(C(F)(F)F)c3)nc3c2Cc2c(O)cccc2-3)c1,1.62,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1076,Not Active,False,0.596
+CHEMBL4560339,CHEMBL4560339,Oc1ccc2c(c1)-c1nc(-c3cccc(C(F)(F)F)c3)cc(-c3ccccc3O)c1C2,1.63,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1543,Not Active,False,0.545
+CHEMBL3128007,CHEMBL3128007,CN1C/C(=C\c2ccnn2C)C(=O)/C(=C/c2ccnn2C)C1,1.64,Active,2014.0,O=C1/C(=C/c2ccn[nH]2)CNC/C1=C\c1ccn[nH]1,0.8506,Active,True,0.714
+CHEMBL4548033,CHEMBL4548033,Oc1ccc(-c2cc(-c3cccc(Cl)c3)c3c(n2)-c2cccc(O)c2C3)cc1,1.64,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3697,Not Active,False,0.578
+CHEMBL2204716,CHEMBL2204716,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2C(=O)c1ccc(Cl)cc1,1.68,Active,2012.0,O=C1Cc2cc3n(c(=O)c2CO1)Cc1c-3nc2ccccc2c1C(=O)c1ccccc1,0.9643,Active,True,0.8
+CHEMBL4276747,CHEMBL4276747,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=O)c3cc5c([nH]c6ccccc65)c(-c5ccccc5)n3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,1.68,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9803,Active,True,0.881
+CHEMBL103508,CHEMBL103508,O=C(/C=C/c1ccccc1)N[C@@H](CSCCCC(=O)NO)C(=O)NCc1ccccc1,1.7,Active,2004.0,O=C(/C=C/c1ccccc1)NCC(=O)NCc1ccccc1,0.9553,Active,True,0.678
+CHEMBL2204712,CHEMBL2204712,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2C(=O)c1ccc(C)c(C)c1,1.7,Active,2012.0,O=C1Cc2cc3n(c(=O)c2CO1)Cc1c-3nc2ccccc2c1C(=O)c1ccccc1,0.9758,Active,True,0.8
+CHEMBL4449090,CHEMBL4449090,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3cccc(C(F)(F)F)c3)nc1-2,1.72,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1479,Not Active,False,0.536
+CHEMBL5556260,CHEMBL5556260,O=C(CCCCCCN1C(=O)C/C(=C\c2ccccc2O)C1=O)NO,1.72,Active,2024.0,O=C1C/C(=C\c2ccccc2)C(=O)N1,0.9384,Active,True,0.441
+CHEMBL4441450,CHEMBL4441450,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)c3c(n2)-c2cc(O)ccc2C3)cc1,1.74,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2068,Not Active,False,0.595
+CHEMBL5639130,CHEMBL5639130,COc1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,1.74,Active,2024.0,c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,0.518,Active,True,0.431
+CHEMBL4456806,CHEMBL4456806,Oc1ccc(-c2cc(-c3cccc(C(F)(F)F)c3)nc3c2Cc2c(O)cccc2-3)cc1,1.75,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0912,Not Active,False,0.566
+CHEMBL4563382,CHEMBL4563382,CCCC(C)n1ccnc1/C=C/C=C/C(=O)/C=C/C=C/c1nccn1C(C)CCC,1.75,Active,2016.0,O=C(/C=C/C=C/c1ncc[nH]1)/C=C/C=C/c1ncc[nH]1,0.9748,Active,True,0.825
+CHEMBL4277631,CHEMBL4277631,COc1ccc(Cn2cc(C(=O)N[C@H]3c4cc5c(cc4[C@@H](c4cc(OC)c(OC)c(OC)c4)[C@H]4C(=O)OC[C@@H]43)OCO5)nn2)cc1,1.76,Active,2018.0,O=C(N[C@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cn(Cc2ccccc2)nn1,0.9697,Active,True,0.808
+CHEMBL2047410,CHEMBL2047410,CC1=C(C)C(=O)O[C@@H]([C@@H](C)[C@H]2CC[C@H]3[C@@H]4C[C@H]5O[C@]56[C@@H](O)C=CC(=O)[C@]6(C)[C@H]4CC[C@]23C)C1,1.8,Active,2015.0,O=C1C=CC[C@H](C[C@H]2CC[C@@H]3C2CC[C@@H]2C4C(=O)C=CC[C@]45O[C@@H]5C[C@@H]32)O1,0.8809,Active,True,0.688
+CHEMBL4574426,CHEMBL4574426,Oc1cccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2c(O)cccc2-3)c1,1.8,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5135,Active,True,0.588
+CHEMBL4515778,CHEMBL4515778,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)c3c(n2)-c2cccc(O)c2C3)cc1,1.81,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3067,Not Active,False,0.591
+CHEMBL4520611,CHEMBL4520611,Oc1ccc(-c2cc(-c3ccccc3F)nc3c2Cc2c(O)cccc2-3)cc1,1.81,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0419,Not Active,False,0.578
+CHEMBL4452241,CHEMBL4452241,Oc1cccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2ccc(O)cc2-3)c1,1.83,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5296,Active,True,0.571
+CHEMBL4517114,CHEMBL4517114,Oc1ccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2c(O)cccc2-3)cc1,1.84,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1801,Not Active,False,0.591
+CHEMBL4455750,CHEMBL4455750,Oc1ccc2c(c1)-c1nc(-c3ccccc3O)cc(-c3ccccc3)c1C2,1.87,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0134,Not Active,False,0.652
+CHEMBL4462232,CHEMBL4462232,Oc1ccccc1-c1cc(-c2cccc(C(F)(F)F)c2)nc2c1Cc1c(O)cccc1-2,1.87,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2067,Not Active,False,0.562
+CHEMBL4441876,CHEMBL4441876,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2c(O)cccc2-3)cc1,1.88,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3067,Not Active,False,0.591
+CHEMBL4449764,CHEMBL4449764,Oc1cccc(-c2cc(-c3ccccc3F)nc3c2Cc2cccc(O)c2-3)c1,1.88,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2273,Not Active,False,0.617
+CHEMBL4436459,CHEMBL4436459,Oc1ccc(-c2cc(-c3cccc(C(F)(F)F)c3)nc3c2Cc2cc(O)ccc2-3)cc1,1.9,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0749,Not Active,False,0.547
+CHEMBL4748698,CHEMBL4748698,Cc1[nH]c2ccccc2c1CCNC(=O)c1ccc(NC(=S)N/N=C/c2ccc(Br)cn2)cc1,1.902,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9679,Active,True,0.632
+CHEMBL315222,CHEMBL315222,COc1ccc(O)c(C(=O)c2cc(OC)c(OC)c(OC)c2)c1,1.903,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9087,Active,True,0.5
+CHEMBL4442138,CHEMBL4442138,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2cc(O)ccc2-3)cc1,1.91,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1882,Not Active,False,0.619
+CHEMBL4452212,CHEMBL4452212,Oc1ccccc1-c1cc(-c2ccc(Cl)cc2)c2c(n1)-c1c(O)cccc1C2,1.95,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2019,Not Active,False,0.578
+CHEMBL3115668,CHEMBL3115668,COc1ccc(CS(=O)(=O)c2cc3cnc(Nc4ccc(N5CCN(C)CC5)cc4)nc3n(C3CCCC3)c2=O)cc1O,2.0,Active,2014.0,O=c1c(S(=O)(=O)Cc2ccccc2)cc2cnc(Nc3ccc(N4CCNCC4)cc3)nc2n1C1CCCC1,0.9736,Active,True,0.707
+CHEMBL4543641,CHEMBL4543641,Oc1ccccc1-c1cc(-c2ccccc2C(F)(F)F)nc2c1Cc1cccc(O)c1-2,2.0,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.8454,Active,True,0.565
+CHEMBL4077042,CHEMBL4077042,COc1ccc(C(=O)/C=C/c2ccc(OCCCN3CCOCC3)c(OC)c2)cc1,2.02,Active,2017.0,O=C(/C=C/c1ccc(OCCCN2CCOCC2)cc1)c1ccccc1,0.9539,Active,True,0.909
+CHEMBL4531570,CHEMBL4531570,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3ccccc3C(F)(F)F)nc1-2,2.02,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4757,Not Active,False,0.559
+CHEMBL4589350,CHEMBL4589350,Oc1cccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2cc(O)ccc2C3)c1,2.03,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5,Active,True,0.615
+CHEMBL4583287,CHEMBL4583287,Oc1cccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2c(O)cccc2-3)c1,2.03,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4745,Not Active,False,0.622
+CHEMBL4594013,CHEMBL4594013,Oc1cccc(-c2cc(-c3ccccc3F)nc3c2Cc2c(O)cccc2-3)c1,2.03,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0872,Not Active,False,0.622
+CHEMBL4441689,CHEMBL4441689,Oc1ccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2c(O)cccc2-3)cc1,2.04,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1962,Not Active,False,0.565
+CHEMBL2204710,CHEMBL2204710,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2C(=O)c1cc(OC)ccc1OC,2.061,Active,2012.0,O=C1Cc2cc3n(c(=O)c2CO1)Cc1c-3nc2ccccc2c1C(=O)c1ccccc1,0.9751,Active,True,0.712
+CHEMBL4465452,CHEMBL4465452,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3ccc(C(F)(F)F)cc3)nc1-2,2.09,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1554,Not Active,False,0.577
+CHEMBL99988,CHEMBL99988,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc1N,2.1,Active,2014.0,O=C(c1ccccc1)c1ccccc1,0.9745,Active,True,0.561
+CHEMBL4454534,CHEMBL4454534,Oc1ccc(-c2cc(-c3cccc(Cl)c3)c3c(n2)-c2cc(O)ccc2C3)cc1,2.1,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2515,Not Active,False,0.638
+CHEMBL2204709,CHEMBL2204709,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2C(=O)c1cc(OC)c(OC)c(OC)c1,2.11,Active,2012.0,O=C1Cc2cc3n(c(=O)c2CO1)Cc1c-3nc2ccccc2c1C(=O)c1ccccc1,0.9823,Active,True,0.765
+CHEMBL4438644,CHEMBL4438644,Oc1ccc(-c2cc(-c3ccc(C(F)(F)F)cc3)nc3c2Cc2c(O)cccc2-3)cc1,2.11,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0848,Not Active,False,0.56
+CHEMBL5188462,CHEMBL5188462,OC1c2ccccc2-c2nc(-c3ccc(Br)cc3)cc(-c3ccccc3)c21,2.11,Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.9188,Active,True,0.521
+CHEMBL5426837,CHEMBL5426837,O=c1cc(-c2ccccc2)oc2cc(OCC(O)CNCCN3CCOCC3)cc(O)c12,2.11,Active,2023.0,O=c1cc(-c2ccccc2)oc2cc(OCCCNCCN3CCOCC3)ccc12,0.8443,Active,True,0.857
+CHEMBL445923,CHEMBL445923,O=C1c2c(c3c4cc(O)ccc4[nH]c3c3cc4ccccc4cc23)C(=O)N1C(CO)CO,2.13,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9469,Active,True,0.381
+CHEMBL9940,CHEMBL9940,CN(C)CCNC(=O)c1cccc2cc3ccccc3nc12,2.15,Active,1999.0,c1ccc2nc3ccccc3cc2c1,0.5359,Active,True,0.339
+CHEMBL4564407,CHEMBL4564407,Oc1ccc(-c2cc(-c3cccc(C(F)(F)F)c3)nc3c2Cc2ccc(O)cc2-3)cc1,2.15,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0772,Not Active,False,0.588
+CHEMBL4583886,CHEMBL4583886,Oc1cccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2ccc(O)cc2-3)c1,2.17,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2465,Not Active,False,0.625
+CHEMBL550004,CHEMBL550004,COc1ccc2[nH]cc(C3(c4c[nH]c5ccc(OC)cc45)C(=O)Nc4ccccc43)c2c1,2.2,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.914,Active,True,0.368
+CHEMBL4755727,CHEMBL4755727,Cc1ccc(/C=N/NC(=S)NC2CCC(C(=O)NCCc3c[nH]c4ccccc34)CC2)nc1,2.217,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)C1CCC(NC(=S)N/N=C/c2ccccn2)CC1,0.9154,Active,True,0.654
+CHEMBL4571079,CHEMBL4571079,Oc1cccc(-c2cc(-c3ccc(C(F)(F)F)cc3)nc3c2Cc2cccc(O)c2-3)c1,2.22,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3339,Not Active,False,0.592
+CHEMBL3237188,CHEMBL3237188,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Nc3ccc(Cl)cc3)n2)n[nH]1,2.24,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9554,Active,True,0.594
+CHEMBL4300413,CHEMBL4300413,COc1ccccc1N1CCN(CCc2ccc(COc3ccc4c(c3)CCCC4)cc2)CC1,2.24,Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9068,Active,True,0.6
+CHEMBL239791,CHEMBL239791,O=C(CCN1CCCCC1)Nc1ccc2c(NCc3ccc(F)c(F)c3)c3ccc(NC(=O)CCN4CCCCC4)cc3nc2c1,2.25,Active,2007.0,O=C(CCN1CCCCC1)Nc1ccc2c(NCc3ccccc3)c3ccc(NC(=O)CCN4CCCCC4)cc3nc2c1,0.9694,Active,True,0.981
+CHEMBL4544498,CHEMBL4544498,Oc1ccc(-c2cc(-c3cccc(Cl)c3)c3c(n2)-c2ccc(O)cc2C3)cc1,2.25,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2212,Not Active,False,0.711
+CHEMBL4445877,CHEMBL4445877,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2ccc(O)cc2-3)cc1,2.25,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2068,Not Active,False,0.595
+CHEMBL191680,CHEMBL191680,CN1C(=O)c2c(c3c4ccccc4n(CC(O)CO)c3c3cc4ccccc4cc23)C1=O,2.31,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.8768,Active,True,0.312
+CHEMBL4442850,CHEMBL4442850,Oc1ccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2cc(O)ccc2-3)cc1,2.31,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3403,Not Active,False,0.603
+CHEMBL4588510,CHEMBL4588510,Oc1ccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2ccc(O)cc2-3)cc1,2.34,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.155,Not Active,False,0.595
+CHEMBL5641866,CHEMBL5641866,Cc1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,2.34,Active,2024.0,c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,0.6001,Active,True,0.458
+CHEMBL4530850,CHEMBL4530850,Oc1cccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2ccc(O)cc2C3)c1,2.35,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4738,Not Active,False,0.617
+CHEMBL4450655,CHEMBL4450655,Oc1ccccc1-c1cc(-c2ccc(F)cc2)nc2c1Cc1c(O)cccc1-2,2.36,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2308,Not Active,False,0.535
+CHEMBL4277161,CHEMBL4277161,COc1cc([C@@H]2c3cc4c(cc3[C@H](NC(=O)c3cn(Cc5ccc(Cl)cc5)nn3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,2.37,Active,2018.0,O=C(N[C@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cn(Cc2ccccc2)nn1,0.9587,Active,True,0.81
+CHEMBL4549959,CHEMBL4549959,Oc1cccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2c(O)cccc2-3)c1,2.37,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.244,Not Active,False,0.622
+CHEMBL4572299,CHEMBL4572299,O=C(Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1)C(O)(CSc1ccccc1C(F)(F)F)C(F)(F)F,2.382,Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.834,Active,True,0.562
+CHEMBL86016,CHEMBL86016,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)c(O)c1,2.406,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9031,Active,True,0.5
+CHEMBL4283665,CHEMBL4283665,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=O)c3cc5c([nH]c6ccccc65)c(-c5cccc(Cl)c5)n3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,2.41,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9742,Active,True,0.822
+CHEMBL4472011,CHEMBL4472011,CC(C)n1ccnc1/C=C/C=C/C(=O)/C=C/C=C/c1nccn1C(C)C,2.45,Active,2016.0,O=C(/C=C/C=C/c1ncc[nH]1)/C=C/C=C/c1ncc[nH]1,0.9831,Active,True,0.794
+CHEMBL2375474,CHEMBL2375474,CCCCCc1cn(C2CC(C)(C)OC3=C2C(=O)c2ccccc2C3=O)nn1,2.48,Active,2014.0,O=C1C2=C(C(=O)c3ccccc31)C(n1ccnn1)CCO2,0.9522,Active,True,0.7
+CHEMBL3600507,CHEMBL3600507,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CCNC(=O)c1ccc(C(F)(F)F)cc1,2.48,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1ccccc1,0.9634,Active,True,0.718
+CHEMBL4514341,CHEMBL4514341,Oc1ccc(-c2cc(-c3ccccc3)nc3c2Cc2cc(O)ccc2-3)cc1,2.48,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1501,Not Active,False,0.66
+CHEMBL4450616,CHEMBL4450616,Oc1ccccc1-c1cc(-c2ccccc2)c2c(n1)-c1cccc(O)c1C2,2.49,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0315,Not Active,False,0.641
+CHEMBL5639316,CHEMBL5639316,CN(C)c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,2.49,Active,2024.0,c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,0.6664,Active,True,0.423
+CHEMBL4466145,CHEMBL4466145,Oc1cccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2cc(O)ccc2-3)c1,2.5,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5,Active,True,0.58
+CHEMBL3622212,CHEMBL3622212,CCCSc1cc2c(c3nsnc13)C(=O)c1ccccc1C2=O,2.55,Active,2015.0,O=C1c2ccccc2C(=O)c2c1ccc1nsnc21,0.9643,Active,True,0.75
+CHEMBL396326,CHEMBL396326,CN(C)c1ccc(Nc2c3ccc(NC(=O)CCN4CCCCC4)cc3nc3cc(NC(=O)CCN4CCCCC4)ccc23)cc1,2.57,Active,2007.0,O=C(CCN1CCCCC1)Nc1ccc2c(Nc3ccccc3)c3ccc(NC(=O)CCN4CCCCC4)cc3nc2c1,0.9742,Active,True,0.98
+CHEMBL1739368,CHEMBL1739368,NCCNC(=O)C(CN)(Cc1ccc2ccccc2c1)Cc1ccc2ccccc2c1,2.57,Active,2012.0,c1ccc2cc(CCCc3ccc4ccccc4c3)ccc2c1,0.8174,Active,True,0.322
+CHEMBL225928,CHEMBL225928,CN(CCCl)CCN/N=N/c1ccc2ncnc(Nc3cccc(Cl)c3)c2c1,2.6,Active,2007.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.8903,Active,True,0.762
+CHEMBL3581241,CHEMBL3581241,C=C1C(=O)O[C@H]2[C@H]1[C@H](OC(=O)[C@@]1(C)O[C@H]1C)[C@H](OC(C)=O)/C(C(=O)OC)=C\[C@H]1O[C@H]1[C@]1(C)O[C@H]21,2.6,Active,2015.0,C=C1C(=O)O[C@H]2[C@H]1[C@H](OC(=O)C1CO1)C/C=C\[C@H]1O[C@H]1C1O[C@@H]12,0.9662,Active,True,0.754
+CHEMBL4290293,CHEMBL4290293,O=C(/C=C\Nc1ccc2cc[nH]c2c1)c1c(-c2ccc(Cl)cc2)nc2ccccn12,2.63,Active,2017.0,O=C(/C=C\Nc1ccc2cc[nH]c2c1)c1c(-c2ccccc2)nc2ccccn12,0.9746,Active,True,0.698
+CHEMBL3237184,CHEMBL3237184,COc1cccc(Nc2nc(Nc3cc(C)[nH]n3)cc(N3CCN(C)CC3)n2)c1,2.65,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9667,Active,True,0.551
+CHEMBL4293940,CHEMBL4293940,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=O)c3cc5c([nH]c6ccccc65)c(-c5ccc(Cl)cc5)n3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,2.65,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.975,Active,True,0.82
+CHEMBL5542769,CHEMBL5542769,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)CCCCCO[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@H](C)O1,2.67,Active,2024.0,O=C(CCCCCO[C@H]1CCCCO1)N[C@@H]1CCO[C@@H](O[C@H]2CCCc3cc4c(cc32)C(=O)c2ccccc2C4=O)C1,0.9627,Active,True,0.905
+CHEMBL4440731,CHEMBL4440731,CCC(C)n1ccnc1/C=C/C=C/C(=O)/C=C/C=C/c1nccn1C(C)CC,2.69,Active,2016.0,O=C(/C=C/C=C/c1ncc[nH]1)/C=C/C=C/c1ncc[nH]1,0.9764,Active,True,0.816
+CHEMBL566515,CHEMBL566515,COc1ccccc1-n1c(-c2cc(O)ccc2C)cn2c3c(=O)[nH]c(=O)n(C)c3nc12,2.7,Active,2013.0,O=c1[nH]c(=O)c2c(nc3n(-c4ccccc4)c(-c4ccccc4)cn23)[nH]1,0.9707,Active,True,0.486
+CHEMBL4450284,CHEMBL4450284,CC(F)(F)c1cccc(NC(=O)c2c(O)n(-c3ccccc3)c(=S)n(-c3ccccc3)c2=O)c1,2.7,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.8044,Active,True,0.5
+CHEMBL4440703,CHEMBL4440703,Oc1cccc2c1Cc1c(-c3ccccc3)cc(-c3ccccc3)nc1-2,2.71,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3589,Not Active,False,0.658
+CHEMBL4435011,CHEMBL4435011,Oc1ccccc1-c1cc(-c2ccccc2F)nc2c1Cc1c(O)cccc1-2,2.71,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0743,Not Active,False,0.561
+CHEMBL4473912,CHEMBL4473912,Oc1cccc(-c2cc(-c3cccc(C(F)(F)F)c3)nc3c2Cc2cccc(O)c2-3)c1,2.77,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2903,Not Active,False,0.592
+CHEMBL4519359,CHEMBL4519359,Oc1ccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2ccc(O)cc2-3)cc1,2.78,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3549,Not Active,False,0.559
+CHEMBL3605304,CHEMBL3605304,CC[C@H]1CN2CCc3cc(OC)c(OC)cc3[C@@H]2C[C@@H]1C[C@@H]1c2cc(OC)c(OC)cc2CCN1C(=S)SCC(=O)Nc1ccc(Br)cc1,2.796,Active,2015.0,O=C(CSC(=S)N1CCc2ccccc2[C@H]1C[C@@H]1CCN2CCc3ccccc3[C@@H]2C1)Nc1ccccc1,0.9636,Active,True,0.709
+CHEMBL4438850,CHEMBL4438850,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2cccc(O)c2-3)cc1,2.8,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4922,Not Active,False,0.6
+CHEMBL4475893,CHEMBL4475893,Oc1ccc2c(c1)-c1nc(-c3ccc(C(F)(F)F)cc3)cc(-c3ccccc3O)c1C2,2.8,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1618,Not Active,False,0.653
+CHEMBL4452975,CHEMBL4452975,Oc1ccccc1-c1cc(-c2cccc(Cl)c2)c2c(n1)-c1c(O)cccc1C2,2.82,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2598,Not Active,False,0.578
+CHEMBL4518288,CHEMBL4518288,Oc1ccc2c(c1)-c1nc(-c3ccccc3C(F)(F)F)cc(-c3ccccc3O)c1C2,2.86,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5059,Active,True,0.574
+CHEMBL445599,CHEMBL445599,C=C(C)[C@H](CC=C(C)C)C[C@]12C[C@H](CC=C(C)C)C(C)(C)[C@](CC=C(C)C)(C(=O)C(C(=O)c3ccc(O)c(O)c3)=C1O)C2=O,2.87,Active,2020.0,O=C(C1=CC2CCCC(C1=O)C2=O)c1ccccc1,0.777,Active,True,0.253
+CHEMBL3605306,CHEMBL3605306,CCOC(=O)c1ccc(NC(=O)CSC(=S)N2CCc3cc(OC)c(OC)cc3[C@H]2C[C@H]2C[C@H]3c4cc(OC)c(OC)cc4CCN3C[C@@H]2CC)cc1,2.898,Active,2015.0,O=C(CSC(=S)N1CCc2ccccc2[C@H]1C[C@@H]1CCN2CCc3ccccc3[C@@H]2C1)Nc1ccccc1,0.9636,Active,True,0.707
+CHEMBL3621404,CHEMBL3621404,COc1cc(/C=C/C(=O)c2c(-c3ccc(Cl)cc3)nc3sc(C)nn23)cc(OC)c1OC,2.91,Active,2014.0,O=C(/C=C/c1ccccc1)c1c(-c2ccccc2)nc2scnn12,0.9592,Active,True,0.726
+CHEMBL4470279,CHEMBL4470279,Oc1cccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2cc(O)ccc2-3)c1,2.94,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2762,Not Active,False,0.63
+CHEMBL4284554,CHEMBL4284554,COc1cc(OC)c(-c2c(/C=C/C(=O)/C=C/c3ccc(F)c(F)c3)nc3ccccn23)c(OC)c1,2.97,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.9431,Active,True,0.382
+CHEMBL4547818,CHEMBL4547818,Oc1ccc(-c2cc(-c3ccc(C(F)(F)F)cc3)nc3c2Cc2ccc(O)cc2-3)cc1,2.98,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0883,Not Active,False,0.711
+CHEMBL2204713,CHEMBL2204713,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2C(=O)c1ccc(O)cc1,2.99,Active,2012.0,O=C1Cc2cc3n(c(=O)c2CO1)Cc1c-3nc2ccccc2c1C(=O)c1ccccc1,0.9692,Active,True,0.825
+CHEMBL3115853,CHEMBL3115853,N#Cc1cc2cnc(Nc3ccccn3)nc2n(C2CCCC2)c1=O,3.0,Active,2014.0,O=c1ccc2cnc(Nc3ccccn3)nc2n1C1CCCC1,0.8824,Active,True,0.721
+CHEMBL4291050,CHEMBL4291050,COc1cc(Cn2cc(C(=O)c3cccnc3Nc3ccc(F)cc3)nn2)cc(OC)c1,3.0,Active,2017.0,O=C(c1cn(Cc2ccccc2)nn1)c1cccnc1Nc1ccccc1,0.9707,Active,True,0.781
+CHEMBL5071506,CHEMBL5071506,O=C(O)c1cn(C2CC2)c2cc(N3CCN(CCCNc4ccc([N+](=O)[O-])c(C(F)(F)F)c4)CC3)c(F)cc2c1=O,3.0,Active,2021.0,O=c1ccn(C2CC2)c2cc(N3CCN(CCCNc4ccccc4)CC3)ccc12,0.9554,Active,True,0.918
+CHEMBL3237187,CHEMBL3237187,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Nc3cccc(Cl)c3)n2)n[nH]1,3.09,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9567,Active,True,0.522
+CHEMBL4067264,CHEMBL4067264,COc1ccc(-c2cn3c(C(=O)NCc4cn(Cc5ccc(OC)c(OC)c5)nn4)csc3n2)cc1,3.09,Active,2017.0,O=C(NCc1cn(Cc2ccccc2)nn1)c1csc2nc(-c3ccccc3)cn12,0.9517,Active,True,0.676
+CHEMBL3633363,CHEMBL3633363,COc1cc(-c2nccc3c2NC(c2cccc4cc[nH]c24)N3)cc(OC)c1OC,3.1,Active,2015.0,c1ccc(-c2nccc3c2NC(c2cccc4cc[nH]c24)N3)cc1,0.9662,Active,True,0.53
+CHEMBL4288711,CHEMBL4288711,COc1ccc(Cn2cc(C(=O)c3cccnc3Nc3ccc(F)cc3)nn2)cc1OC,3.1,Active,2017.0,O=C(c1cn(Cc2ccccc2)nn1)c1cccnc1Nc1ccccc1,0.9665,Active,True,0.721
+CHEMBL4748558,CHEMBL4748558,Cc1ccc(/C=N/NC(=S)NCCc2c[nH]c3ccccc23)nc1,3.128,Active,2021.0,S=C(NCCc1c[nH]c2ccccc12)N/N=C/c1ccccn1,0.775,Active,True,0.781
+CHEMBL4464369,CHEMBL4464369,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3cccc(F)c3)nc1-2,3.13,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1432,Not Active,False,0.673
+CHEMBL65633,CHEMBL65633,COc1cc(N2C(=O)C(O)C2c2ccc3c(c2)OCO3)cc(OC)c1OC,3.159,Active,2004.0,O=C1CC(c2ccc3c(c2)OCO3)N1c1ccccc1,0.832,Active,True,0.654
+CHEMBL4077613,CHEMBL4077613,Cc1nc(C(F)(F)F)c(/C=C/C(=O)/C=C/C=C/c2ccncc2F)s1,3.16,Active,2017.0,O=C(/C=C/C=C/c1ccncc1)/C=C/c1cncs1,0.9678,Active,True,0.655
+CHEMBL4285124,CHEMBL4285124,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=O)c3cc5c([nH]c6ccccc65)c(-c5cccc(Oc6ccccc6)c5)n3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,3.17,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2cccc(Oc3ccccc3)c2)n1,0.9642,Active,True,0.824
+CHEMBL4447067,CHEMBL4447067,Oc1cccc(-c2cc(-c3ccc(C(F)(F)F)cc3)nc3c2Cc2ccc(O)cc2-3)c1,3.18,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1226,Not Active,False,0.667
+CHEMBL4762286,CHEMBL4762286,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N(C)C)[C@H](O[C@H]2C[C@H](O)[C@H](O)[C@H](C)O2)[C@H](C)O1,3.204,Active,2020.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1CC[C@H](O[C@H]2CCCCO2)CO1,0.965,Active,True,0.821
+CHEMBL4470104,CHEMBL4470104,Oc1cccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2c(O)cccc2C3)c1,3.21,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.7428,Active,True,0.604
+CHEMBL4443663,CHEMBL4443663,Oc1cccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2cc(O)ccc2-3)c1,3.21,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2943,Not Active,False,0.711
+CHEMBL4759622,CHEMBL4759622,COc1ccc2[nH]cc(CCNC(=O)c3ccc(NC(=S)N/N=C/c4ccc(C)cn4)cc3)c2c1,3.217,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9639,Active,True,0.662
+CHEMBL4445268,CHEMBL4445268,Oc1cccc(-c2cc(-c3cccc(Cl)c3)c3c(n2)-c2cc(O)ccc2C3)c1,3.22,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3361,Not Active,False,0.638
+CHEMBL4063940,CHEMBL4063940,CCCCCCCOc1cc(O)cc2oc(-c3ccc4c(c3)OC(c3ccc(O)c(OC)c3)C(CO)O4)c(O)c(=O)c12,3.23,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.7339,Active,True,0.512
+CHEMBL82914,CHEMBL82914,COc1cc(C(=O)c2ccccc2N)cc(OC)c1OC,3.249,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9823,Active,True,0.605
+CHEMBL4451609,CHEMBL4451609,Oc1ccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2ccc(O)cc2C3)cc1,3.25,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2878,Not Active,False,0.6
+CHEMBL4084821,CHEMBL4084821,COc1ccc(C(=O)/C=C/c2ccc(OCCCN3CC(C)OC(C)C3)c(OC)c2)cc1,3.27,Active,2017.0,O=C(/C=C/c1ccc(OCCCN2CCOCC2)cc1)c1ccccc1,0.9523,Active,True,0.738
+CHEMBL4572497,CHEMBL4572497,Oc1cccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2ccc(O)cc2-3)c1,3.28,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3361,Not Active,False,0.638
+CHEMBL4548131,CHEMBL4548131,Oc1cccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2cccc(O)c2-3)c1,3.3,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5524,Active,True,0.63
+CHEMBL2375476,CHEMBL2375476,CCC(C)(O)c1cn(C2CC(C)(C)OC3=C2C(=O)c2ccccc2C3=O)nn1,3.36,Active,2014.0,O=C1C2=C(C(=O)c3ccccc31)C(n1ccnn1)CCO2,0.9397,Active,True,0.431
+CHEMBL4283468,CHEMBL4283468,COc1ccc(OC)c(-c2c(/C=C/C(=O)/C=C/c3ccccc3)nc3ccccn23)c1,3.38,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.9286,Active,True,0.389
+CHEMBL4561222,CHEMBL4561222,Oc1ccccc1-c1cc(-c2cccc(C(F)(F)F)c2)nc2c1Cc1cccc(O)c1-2,3.38,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5,Active,True,0.531
+CHEMBL4598259,CHEMBL4598259,CN(C)CCCN1C(=O)c2ccc3c4c(c(NCCCCNc5cc6c7c(ccc8c7c5C(=O)N(CCCN(C)C)C8=O)C(=O)N(CCCN(C)C)C6=O)cc(c24)C1=O)C(=O)N(CCCN(C)C)C3=O,3.39,Active,2018.0,O=C1NC(=O)c2cc(NCCCCNc3cc4c5c(ccc6c5c3C(=O)NC6=O)C(=O)NC4=O)c3c4c(ccc1c24)C(=O)NC3=O,0.9687,Active,True,0.977
+CHEMBL1813167,CHEMBL1813167,COc1cc(C(=O)c2cc3cc(F)ccc3[nH]2)cc(OC)c1OC,3.42,Active,2011.0,O=C(c1ccccc1)c1cc2ccccc2[nH]1,0.9763,Active,True,0.654
+CHEMBL610920,CHEMBL610920,O=c1c2c(OCC3CO3)cc(OCC3CO3)cc2oc2ccc3ccccc3c12,3.44,Active,2010.0,O=c1c2c(OCC3CO3)cc(OCC3CO3)cc2oc2ccc3ccccc3c12,0.9814,Active,True,0.784
+CHEMBL4554637,CHEMBL4554637,Oc1ccccc1-c1cc(-c2ccc(C(F)(F)F)cc2)nc2c1Cc1c(O)cccc1-2,3.46,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2097,Not Active,False,0.54
+CHEMBL4469068,CHEMBL4469068,Oc1cccc(-c2cc(-c3cccc(Cl)c3)nc3c2Cc2cccc(O)c2-3)c1,3.48,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6343,Active,True,0.63
+CHEMBL4574583,CHEMBL4574583,Oc1ccc2c(c1)-c1nc(-c3ccccc3)cc(-c3ccccc3)c1C2,3.49,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1684,Not Active,False,0.63
+CHEMBL4541214,CHEMBL4541214,Oc1ccc2c(c1)-c1nc(-c3ccc(F)cc3)cc(-c3ccccc3O)c1C2,3.49,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1396,Not Active,False,0.587
+CHEMBL551943,CHEMBL551943,O=C1Nc2ccccc2C1(c1c[nH]c2ccc(Br)cc12)c1c[nH]c2ccc(Br)cc12,3.6,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.9512,Active,True,0.357
+CHEMBL1223017,CHEMBL1223017,COc1ccc2[nH]cc(C3(c4c[nH]c5ccc(OC)cc45)C(=O)Nc4ccc(F)cc43)c2c1,3.6,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.8919,Active,True,0.35
+CHEMBL4748269,CHEMBL4748269,Cc1[nH]c2ccccc2c1CCNC(=O)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,3.627,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9629,Active,True,0.739
+CHEMBL4101026,CHEMBL4101026,COc1ccc(Cn2cc(CNC(=O)c3csc4nc(-c5ccccc5)cn34)nn2)cc1OC,3.631,Active,2017.0,O=C(NCc1cn(Cc2ccccc2)nn1)c1csc2nc(-c3ccccc3)cn12,0.9637,Active,True,0.739
+CHEMBL3622217,CHEMBL3622217,CC(C)(C)c1ccc(CSc2cc3c(c4nsnc24)C(=O)c2ccccc2C3=O)cc1,3.66,Active,2015.0,O=C1c2ccccc2C(=O)c2c1cc(SCc1ccccc1)c1nsnc21,0.9557,Active,True,0.714
+CHEMBL4286813,CHEMBL4286813,COc1cc(OC)c(-c2c(/C=C/C(=O)/C=C/c3ccccc3)nc3ccccn23)cc1OC,3.71,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.9723,Active,True,0.444
+CHEMBL5647066,CHEMBL5647066,O=[N+]([O-])c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,3.81,Active,2024.0,c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,0.5647,Active,True,0.407
+CHEMBL4474958,CHEMBL4474958,Oc1ccc2c(c1)Cc1c(-c3ccccc3)cc(-c3ccccc3)nc1-2,3.82,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.168,Not Active,False,0.617
+CHEMBL4554537,CHEMBL4554537,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3ccccc3F)nc1-2,3.82,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0512,Not Active,False,0.532
+CHEMBL4063172,CHEMBL4063172,COc1cc(/C=C/C(=O)c2ccccc2OC)ccc1OCCCN1CC(C)OC(C)C1,3.87,Active,2017.0,O=C(/C=C/c1ccc(OCCCN2CCOCC2)cc1)c1ccccc1,0.9583,Active,True,0.646
+CHEMBL3263403,CHEMBL3263403,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc1NC(=O)/C=C/c1ccc(F)cc1,3.9,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9853,Active,True,0.473
+CHEMBL4544600,CHEMBL4544600,Oc1cccc(-c2cc(-c3ccc(Cl)cc3)c3c(n2)-c2cccc(O)c2C3)c1,3.94,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4351,Not Active,False,0.609
+CHEMBL4575587,CHEMBL4575587,Oc1ccccc1-c1cc(-c2cccc(F)c2)nc2c1Cc1c(O)cccc1-2,3.94,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2243,Not Active,False,0.533
+CHEMBL4082103,CHEMBL4082103,CCCOc1cc(O)cc2oc(-c3ccc4c(c3)OC(c3ccc(O)c(OC)c3)C(CO)O4)c(O)c(=O)c12,3.95,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.5735,Active,True,0.532
+CHEMBL4474837,CHEMBL4474837,Oc1ccc2c(c1)-c1nc(-c3ccccc3O)cc(-c3ccccc3Cl)c1C2,3.99,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0684,Not Active,False,0.614
+CHEMBL4284096,CHEMBL4284096,COc1ccc(/C=C/C(=O)/C=C/c2nc3ccccn3c2-c2ccc(OC)c(OC)c2)cc1,4.0,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.9346,Active,True,0.452
+CHEMBL4588519,CHEMBL4588519,Oc1ccccc1-c1cc(-c2ccccc2Cl)c2c(n1)-c1cccc(O)c1C2,4.03,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1127,Not Active,False,0.561
+CHEMBL4591339,CHEMBL4591339,Oc1cccc(-c2cc(-c3ccc(Cl)cc3)c3c(n2)-c2c(O)cccc2C3)c1,4.07,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6568,Active,True,0.617
+CHEMBL4573135,CHEMBL4573135,Oc1ccc2c(c1)-c1nc(-c3ccccc3F)cc(-c3ccccc3O)c1C2,4.07,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.052,Not Active,False,0.614
+CHEMBL4791703,CHEMBL4791703,COc1ccc(/C=N/NC(=S)Nc2ccc(C(=O)NCCc3c(C)[nH]c4ccccc34)cc2)nc1,4.085,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9592,Active,True,0.623
+CHEMBL4741810,CHEMBL4741810,COc1ccc2[nH]cc(CCNC(=O)c3ccc(NC(=S)N/N=C/c4ccccn4)cc3)c2c1,4.128,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9619,Active,True,0.766
+CHEMBL4436965,CHEMBL4436965,Oc1ccc(-c2cc(-c3ccccc3)nc3c2Cc2cccc(O)c2-3)cc1,4.13,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4255,Not Active,False,0.628
+CHEMBL3289139,CHEMBL3289139,Cc1ccc2cc(-c3cccs3)nc(N3CCNCC3)c2c1,4.15,Active,2014.0,c1csc(-c2cc3ccccc3c(N3CCNCC3)n2)c1,0.1564,Not Active,False,0.787
+CHEMBL3422777,CHEMBL3422777,FC(F)(F)c1ccc(-c2nc3ccccc3c3c2[nH]c2ccccc23)cc1,4.19,Active,2015.0,c1ccc(-c2nc3ccccc3c3c2[nH]c2ccccc23)cc1,0.3729,Not Active,False,0.667
+CHEMBL4280117,CHEMBL4280117,COc1ccc(OC)c(-c2c(/C=C/C(=O)/C=C/c3ccc(F)c(F)c3)nc3ccccn23)c1,4.19,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.9249,Active,True,0.391
+CHEMBL3326469,CHEMBL3326469,COc1cc(-c2cccc3[nH]c(-c4c[nH]c5ccccc45)nc23)cc(OC)c1OC,4.2,Active,2014.0,c1ccc(-c2cccc3[nH]c(-c4c[nH]c5ccccc45)nc23)cc1,0.9296,Active,True,0.729
+CHEMBL4780890,CHEMBL4780890,C=CCn1c(=O)/c(=C/c2cccc(Cl)c2Cl)[nH]c(=O)/c1=C/c1ccccc1OC,4.2,Active,2016.0,O=c1[nH]/c(=C\c2ccccc2)c(=O)[nH]/c1=C\c1ccccc1,0.9433,Active,True,0.667
+CHEMBL4798380,CHEMBL4798380,COc1ccc(/C=N/NC(=S)Nc2ccc(C(=O)NCCc3c[nH]c4ccc(OC)cc34)cc2)nc1,4.218,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9585,Active,True,0.684
+CHEMBL4092361,CHEMBL4092361,CCCCOc1cc(O)cc2oc(-c3ccc4c(c3)OC(c3ccc(O)c(OC)c3)C(CO)O4)c(O)c(=O)c12,4.22,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.6174,Active,True,0.525
+CHEMBL87016,CHEMBL87016,COc1cc(C(=O)c2cccc(N)c2)cc(OC)c1OC,4.224,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9848,Active,True,0.667
+CHEMBL5640028,CHEMBL5640028,Brc1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,4.25,Active,2024.0,c1ccc(-c2nc(-c3ccc(-c4nc(-c5nnc(-c6ccncc6)o5)c[nH]4)cc3)no2)cc1,0.5947,Active,True,0.458
+CHEMBL6146122,CHEMBL6146122,Cc1ccc2c(c1)C(O)(Cc1nnn[nH]1)C(=O)C2Cc1ccccc1,4.26,Active,2024.0,O=C1C(Cc2ccccc2)c2ccccc2C1Cc1nnn[nH]1,0.7912,Active,True,0.273
+CHEMBL3263404,CHEMBL3263404,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc1NC(=O)/C=C/c1ccc(C(F)(F)F)cc1,4.3,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9779,Active,True,0.492
+CHEMBL3400659,CHEMBL3400659,CCC(C)C(=O)O[C@@]12[C@H](OC(=O)c3ccccc3)[C@@H](C)[C@@]3(O)[C@@H](C=C(CO)C[C@]4(O)C(=O)C(C)=C[C@@H]34)[C@@H]1C2(C)C,4.3,Active,2015.0,O=C(O[C@@H]1CC2[C@@H]3C=CC(=O)C3CC=C[C@H]2[C@@H]2CC21)c1ccccc1,0.9691,Active,True,0.766
+CHEMBL4071579,CHEMBL4071579,CCCCCOc1cc(O)cc2oc(-c3ccc4c(c3)OC(c3ccc(O)c(OC)c3)C(CO)O4)c(O)c(=O)c12,4.3,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.688,Active,True,0.519
+CHEMBL4561573,CHEMBL4561573,O=C1/C(=C/c2ccccc2F)CN(Cc2cn(Cc3cccc(Cl)c3)nn2)C/C1=C\c1ccccc1F,4.3,Active,2016.0,O=C1/C(=C/c2ccccc2)CN(Cc2cn(Cc3ccccc3)nn2)C/C1=C\c1ccccc1,0.4457,Not Active,False,0.721
+CHEMBL4080929,CHEMBL4080929,CCCCCCOc1cc(O)cc2oc(-c3ccc4c(c3)OC(c3ccc(O)c(OC)c3)C(CO)O4)c(O)c(=O)c12,4.31,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.7168,Active,True,0.512
+CHEMBL4288861,CHEMBL4288861,O=C(Nc1cccc(S(F)(F)(F)(F)F)c1)c1ccc(Sc2ccc(O)cc2)cc1,4.35,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.7116,Active,True,0.382
+CHEMBL1254477,CHEMBL1254477,CO[C@@H]1CC=C2N(c3ccc(C)cc3)C(=O)C[C@]2(c2ccccc2)O1,4.4,Active,2010.0,O=C1C[C@]2(c3ccccc3)OCCC=C2N1c1ccccc1,0.8569,Active,True,0.673
+CHEMBL1806535,CHEMBL1806535,c1ccc(-c2cc(-c3cccnc3)c3c(n2)-c2ccccc2OC3)nc1,4.4,Active,2011.0,c1ccc(-c2cc(-c3cccnc3)c3c(n2)-c2ccccc2OC3)nc1,0.8549,Active,True,0.804
+CHEMBL4475466,CHEMBL4475466,Oc1ccc2c(c1)Cc1c(-c3ccccc3Cl)cc(-c3ccccc3O)nc1-2,4.43,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.062,Not Active,False,0.551
+CHEMBL4444735,CHEMBL4444735,Oc1cccc(-c2cc(-c3ccc(Cl)cc3)nc3c2Cc2ccc(O)cc2-3)c1,4.43,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3909,Not Active,False,0.622
+CHEMBL4280722,CHEMBL4280722,Cc1cc(Nc2nc(Cc3ccccc3)nc3ccccc23)n[nH]1,4.44,Active,2018.0,c1ccc(Cc2nc(Nc3cc[nH]n3)c3ccccc3n2)cc1,0.9598,Active,True,0.674
+CHEMBL194145,CHEMBL194145,CN(C)CCOc1ccc2c(c1)[nH]c1c3cc4ccccc4cc3c3c(c21)C(=O)N(C)C3=O,4.5,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9629,Active,True,0.419
+CHEMBL4472101,CHEMBL4472101,Oc1ccccc1-c1cc(-c2ccc(C(F)(F)F)cc2)nc2c1Cc1cccc(O)c1-2,4.5,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5,Active,True,0.542
+CHEMBL3622213,CHEMBL3622213,CC(C)Sc1cc2c(c3nsnc13)C(=O)c1ccccc1C2=O,4.53,Active,2015.0,O=C1c2ccccc2C(=O)c2c1ccc1nsnc21,0.9619,Active,True,0.659
+CHEMBL4062904,CHEMBL4062904,COc1cc(Cn2cc(CNC(=O)c3csc4nc(-c5ccccc5)cn34)nn2)cc(OC)c1OC,4.607,Active,2017.0,O=C(NCc1cn(Cc2ccccc2)nn1)c1csc2nc(-c3ccccc3)cn12,0.9638,Active,True,0.704
+CHEMBL4100113,CHEMBL4100113,CCOc1cc(O)cc2oc(-c3ccc4c(c3)OC(c3ccc(O)c(OC)c3)C(CO)O4)c(O)c(=O)c12,4.61,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.5309,Active,True,0.545
+CHEMBL4586416,CHEMBL4586416,Oc1ccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2cc(O)ccc2C3)cc1,4.65,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3093,Not Active,False,0.6
+CHEMBL363859,CHEMBL363859,CN(C)CCn1c2ccccc2c2c3c(c4cc5ccccc5cc4c21)C(=O)N(C)C3=O,4.7,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9083,Active,True,0.358
+CHEMBL193731,CHEMBL193731,CN1C(=O)c2c(c3c4ccc(O)cc4[nH]c3c3cc4ccccc4cc23)C1=O,4.7,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9549,Active,True,0.491
+CHEMBL3287780,CHEMBL3287780,C#CCn1nc(-n2cc(COc3cc(C(F)(F)F)nc(N)n3)nn2)c2ccc(C(F)(F)F)nc21,4.7,Active,2014.0,c1cnc2[nH]nc(-n3cc(COc4ccncn4)nn3)c2c1,0.5916,Active,True,0.506
+CHEMBL4284286,CHEMBL4284286,N#Cc1ccc(NC(=O)c2ccc(S(=O)(=O)c3cccc(C(F)(F)F)c3)cc2)cc1C(F)(F)F,4.7,Active,2017.0,O=C(Nc1ccccc1)c1ccc(S(=O)(=O)c2ccccc2)cc1,0.3972,Not Active,False,0.485
+CHEMBL4532318,CHEMBL4532318,O=C(Nc1cccc(OC(F)(F)F)c1)c1c(O)n(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,4.7,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.8697,Active,True,0.538
+CHEMBL5180464,CHEMBL5180464,NC(=O)/C=C/c1ccc(COc2ccc(-c3nc4c(C(N)=O)cccc4[nH]3)cc2)cc1,4.7,Active,2022.0,c1ccc(COc2ccc(-c3nc4ccccc4[nH]3)cc2)cc1,0.9265,Active,True,0.606
+CHEMBL4278573,CHEMBL4278573,COc1ccc(-c2nc3ccccn3c2C(=O)/C=C\Nc2ccc3ncccc3c2)cc1,4.72,Active,2017.0,O=C(/C=C\Nc1ccc2ncccc2c1)c1c(-c2ccccc2)nc2ccccn12,0.9817,Active,True,0.81
+CHEMBL4443930,CHEMBL4443930,Oc1ccc2c(c1)Cc1c(-c3ccccc3O)cc(-c3ccc(F)cc3)nc1-2,4.76,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1372,Not Active,False,0.547
+CHEMBL82915,CHEMBL82915,COc1cc(C(=O)c2cc(N(C)C)ccc2N)cc(OC)c1OC,4.784,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9887,Active,True,0.574
+CHEMBL4457370,CHEMBL4457370,Nc1cc(C(F)(F)F)c(-c2cc(N3CCOCC3)nc(N3C[C@@H]4OCCO[C@@H]4C3)n2)cn1,4.81,Active,2016.0,c1cncc(-c2cc(N3CCOCC3)nc(N3C[C@@H]4OCCO[C@@H]4C3)n2)c1,0.9685,Active,True,1.0
+CHEMBL4455368,CHEMBL4455368,Oc1ccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2ccc(O)cc2-3)cc1,4.83,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1719,Not Active,False,0.612
+CHEMBL4278484,CHEMBL4278484,COc1ccc(-c2c(/C=C/C(=O)/C=C/c3ccc(F)c(F)c3)nc3ccccn23)cc1OC,4.87,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.9457,Active,True,0.446
+CHEMBL4072575,CHEMBL4072575,COc1ccc(Cn2cc(CNC(=O)c3csc4nc(-c5ccccc5)cn34)nn2)cc1O,4.897,Active,2017.0,O=C(NCc1cn(Cc2ccccc2)nn1)c1csc2nc(-c3ccccc3)cn12,0.9674,Active,True,0.732
+CHEMBL591920,CHEMBL591920,CC(=O)Nc1ccc(C2N[C@H](C(=O)Nc3ccc(-c4ccccc4)cc3)CS2)cc1,5.0,Active,2010.0,O=C(Nc1ccc(-c2ccccc2)cc1)[C@@H]1CSC(c2ccccc2)N1,0.9248,Active,True,0.74
+CHEMBL1222878,CHEMBL1222878,COc1cccc2[nH]cc(C3(c4c[nH]c5cccc(OC)c45)C(=O)Nc4ccccc43)c12,5.0,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.9304,Active,True,0.345
+CHEMBL3115669,CHEMBL3115669,COc1ccc(CS(=O)(=O)c2cc3cnc(Nc4ccc(N5CCN(C)CC5)cc4)nc3n(C3CCCC3)c2=O)cc1[N+](=O)[O-],5.0,Active,2014.0,O=c1c(S(=O)(=O)Cc2ccccc2)cc2cnc(Nc3ccc(N4CCNCC4)cc3)nc2n1C1CCCC1,0.9313,Active,True,0.696
+CHEMBL3627832,CHEMBL3627832,O=c1c2ccc(Cl)cc2sc2c(N3CCNCC3)nc3ccccc3c12,5.01,Active,2015.0,O=c1c2ccccc2sc2c(N3CCNCC3)nc3ccccc3c12,0.8378,Active,True,0.758
+CHEMBL4532378,CHEMBL4532378,Oc1cccc(-c2cc(-c3ccc(C(F)(F)F)cc3)nc3c2Cc2c(O)cccc2-3)c1,5.01,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1292,Not Active,False,0.583
+CHEMBL3110281,CHEMBL3110281,N#Cc1cccc(-c2cn(CCCCCn3cccc(O)c3=S)nn2)c1,5.03,Active,2013.0,S=c1ccccn1CCCCCn1cc(-c2ccccc2)nn1,0.5795,Active,True,0.305
+CHEMBL3237185,CHEMBL3237185,COc1ccc(Nc2nc(Nc3cc(C)[nH]n3)cc(N3CCN(C)CC3)n2)cc1,5.05,Active,2014.0,c1ccc(Nc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1,0.9647,Active,True,0.625
+CHEMBL4282763,CHEMBL4282763,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=O)c3cc5c([nH]c6ccccc65)c(-c5ccc(F)cc5)n3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,5.07,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9774,Active,True,0.83
+CHEMBL3263720,CHEMBL3263720,COc1cc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc(NC(=O)/C=C/c2ccc(C(F)(F)F)cc2)c1OC,5.1,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9761,Active,True,0.517
+CHEMBL4282066,CHEMBL4282066,N#Cc1ccc(NC(=O)c2ccc(Sc3cccc(C(F)(F)F)c3)cc2)cc1C(F)(F)F,5.12,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.4399,Not Active,False,0.478
+CHEMBL4743015,CHEMBL4743015,Cc1[nH]c2ccccc2c1CCNC(=O)c1ccc(NC(=S)N/N=C/c2ccc(Cl)cn2)cc1,5.217,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9523,Active,True,0.632
+CHEMBL1163737,CHEMBL1163737,CCOC(=O)c1cc2cc(Nc3ncnc4cc(OCCCN5CCCCC5C)c(OC)cc34)ccc2s1,5.32,Active,2010.0,c1nc(Nc2ccc3sccc3c2)c2ccc(OCCCN3CCCCC3)cc2n1,0.9659,Active,True,0.812
+CHEMBL4453922,CHEMBL4453922,Oc1ccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2c(O)cccc2-3)cc1,5.34,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3524,Not Active,False,0.549
+CHEMBL4758578,CHEMBL4758578,CCC1=C(O)c2c(oc(-c3ccc(OC(=O)/C=C/c4ccccc4)c4ccccc34)cc2=O)C(CC)(CC)C1=O,5.4,Active,2016.0,O=C1C=Cc2c(oc(-c3ccc(OC(=O)/C=C/c4ccccc4)c4ccccc34)cc2=O)C1,0.9716,Active,True,0.809
+CHEMBL4128735,CHEMBL4128735,C/C1=C/C=C/C(=O)O[C@@H](C=O)C/C(C)=C/COCC/C=C/C(=O)C1,5.41,Active,2018.0,O=C1/C=C/CCOC/C=C/CCOC(=O)/C=C/C=CC1,0.9311,Active,True,0.661
+CHEMBL4582494,CHEMBL4582494,CC(C)Oc1cccc(NC(=O)c2c(O)n(-c3ccccc3)c(=S)n(-c3ccccc3)c2=O)c1,5.5,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.9257,Active,True,0.581
+CHEMBL344746,CHEMBL344746,C[C@H](Nc1nc(N[C@H]2CC[C@H](N)CC2)nc2c1ncn2C1CCCC1)c1ccccc1,5.6,Active,2001.0,c1ccc(CNc2nc(NC3CCCCC3)nc3c2ncn3C2CCCC2)cc1,0.7787,Active,True,0.321
+CHEMBL362948,CHEMBL362948,CN1C(=O)c2c(c3c4ccc(O[Si](C)(C)C(C)(C)C)cc4[nH]c3c3cc4ccccc4cc23)C1=O,5.6,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9317,Active,True,0.426
+CHEMBL564411,CHEMBL564411,Cn1cc(C2(c3cn(C)c4ccccc34)C(=O)Nc3ccccc32)c2ccccc21,5.6,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.8277,Active,True,0.4
+CHEMBL4293357,CHEMBL4293357,O=C(Nc1cc(C(F)(F)F)cc(C(F)(F)F)c1)c1ccc(Sc2ccc(O)cc2)cc1,5.6,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.523,Active,True,0.362
+CHEMBL4473767,CHEMBL4473767,O=C(Nc1cccc(F)c1)c1c(O)n(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,5.6,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.8745,Active,True,0.516
+CHEMBL4286594,CHEMBL4286594,COc1ccc(/C=C/C(=O)/C=C/c2nc3ccccn3c2-c2cc(OC)c(OC)cc2OC)cc1,5.63,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.9601,Active,True,0.431
+CHEMBL4574336,CHEMBL4574336,Oc1cccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2cccc(O)c2C3)c1,5.63,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5379,Active,True,0.609
+CHEMBL4744350,CHEMBL4744350,Cc1[nH]c2ccccc2c1CCNC(=O)c1ccc(NC(=S)N/N=C/c2ccc(C(=O)O)cn2)cc1,5.655,Active,2021.0,O=C(NCCc1c[nH]c2ccccc12)c1ccc(NC(=S)N/N=C/c2ccccn2)cc1,0.9634,Active,True,0.64
+CHEMBL4460226,CHEMBL4460226,Oc1ccccc1-c1cc(-c2ccccc2Cl)c2c(n1)-c1c(O)cccc1C2,5.67,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3296,Not Active,False,0.605
+CHEMBL4278221,CHEMBL4278221,COc1cc([C@@H]2c3cc4c(cc3[C@H](NC(=O)c3cn(Cc5cccc(Oc6ccccc6)c5)nn3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,5.677,Active,2018.0,O=C(N[C@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cn(Cc2cccc(Oc3ccccc3)c2)nn1,0.9661,Active,True,0.713
+CHEMBL4462115,CHEMBL4462115,CCOc1cccc(NC(=O)c2c(O)n(-c3ccccc3)c(=S)n(-c3ccccc3)c2=O)c1,5.7,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.9544,Active,True,0.587
+CHEMBL4286126,CHEMBL4286126,O=C(Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1)c1ccc(Sc2ccc(O)cc2)cc1,5.74,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.8114,Active,True,0.433
+CHEMBL1163731,CHEMBL1163731,CCOC(=O)c1cc2cc(Nc3ncnc4cc(OC)c(OCCCN5CCN(C)CC5)cc34)ccc2s1,5.756,Active,2010.0,c1nc(Nc2ccc3sccc3c2)c2cc(OCCCN3CCNCC3)ccc2n1,0.9685,Active,True,1.0
+CHEMBL4469014,CHEMBL4469014,Oc1ccc(-c2cc(-c3cccc(F)c3)nc3c2Cc2cccc(O)c2-3)cc1,5.78,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3687,Not Active,False,0.574
+CHEMBL5196257,CHEMBL5196257,CCN1CCN(c2cc(Nc3ncc(C(=O)Nc4ccccc4N)s3)ncn2)CC1,5.79,Active,2021.0,O=C(Nc1ccccc1)c1cnc(Nc2cc(N3CCNCC3)ncn2)s1,0.931,Active,True,0.326
+CHEMBL5219197,CHEMBL5219197,CCN1CCN(c2cc(Nc3ncc(C(=O)Nc4ccccc4N)s3)nc(C)n2)CC1,5.79,Active,2021.0,O=C(Nc1ccccc1)c1cnc(Nc2cc(N3CCNCC3)ncn2)s1,0.9553,Active,True,0.319
+CHEMBL3287782,CHEMBL3287782,CCCCCCCCCCn1nc(-n2cc(COc3cc(C(F)(F)F)nc(N)n3)nn2)c2ccc(C(F)(F)F)nc21,5.8,Active,2014.0,c1cnc2[nH]nc(-n3cc(COc4ccncn4)nn3)c2c1,0.6617,Active,True,0.526
+CHEMBL4518652,CHEMBL4518652,Oc1ccc(-c2cc(-c3ccccc3Cl)c3c(n2)-c2cccc(O)c2C3)cc1,5.84,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4075,Not Active,False,0.578
+CHEMBL4285488,CHEMBL4285488,O=C(Nc1cccc(C(F)(F)F)c1)c1ccc(Sc2ccc(O)cc2)cc1,5.95,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.3753,Not Active,False,0.365
+CHEMBL3612673,CHEMBL3612673,Oc1ccccc1-c1cc(-c2cccs2)nc2c1COc1ccccc1-2,5.97,Active,2015.0,c1ccc(-c2cc(-c3cccs3)nc3c2COc2ccccc2-3)cc1,0.9641,Active,True,0.727
+CHEMBL4290694,CHEMBL4290694,O=C(Nc1cccc(S(F)(F)(F)(F)F)c1)c1ccc(S(=O)(=O)c2ccc(O)cc2)cc1,6.01,Active,2017.0,O=C(Nc1ccccc1)c1ccc(S(=O)(=O)c2ccccc2)cc1,0.5877,Active,True,0.359
+CHEMBL4581409,CHEMBL4581409,Oc1ccccc1-c1cc(-c2cccc(Cl)c2)c2c(n1)-c1cccc(O)c1C2,6.01,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0922,Not Active,False,0.545
+CHEMBL4586490,CHEMBL4586490,Oc1ccc(-c2cc(-c3cccc(Cl)c3)c3c(n2)-c2c(O)cccc2C3)cc1,6.04,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.5404,Active,True,0.587
+CHEMBL1254557,CHEMBL1254557,COc1cc(OC)cc(N2C(=O)C[C@]3(c4ccccc4)O[C@H](OC)CC=C23)c1,6.1,Active,2010.0,O=C1C[C@]2(c3ccccc3)OCCC=C2N1c1ccccc1,0.9234,Active,True,0.66
+CHEMBL3409626,CHEMBL3409626,CC#CC(=O)N1Cc2ccccc2[C@@H](OCc2ccccc2)[C@@H]1CO,6.16,Active,2015.0,c1ccc(CO[C@H]2CNCc3ccccc32)cc1,0.8884,Active,True,0.632
+CHEMBL4078620,CHEMBL4078620,COc1ccc(-c2cn3c(C(=O)NCc4cn(Cc5ccc(OC)c(O)c5)nn4)csc3n2)cc1,6.165,Active,2017.0,O=C(NCc1cn(Cc2ccccc2)nn1)c1csc2nc(-c3ccccc3)cn12,0.9587,Active,True,0.671
+CHEMBL589881,CHEMBL589881,NC1=NC2C=CC=NC(c3ccc(Cl)cc3)=C2N1,6.2,Active,2010.0,C1=CC2N=CNC2=C(c2ccccc2)N=C1,0.902,Active,True,0.5
+CHEMBL3263401,CHEMBL3263401,COc1cccc(/C=C/C(=O)Nc2cc(C(=O)c3cc(OC)c(OC)c(OC)c3)ccc2OC)c1,6.2,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9802,Active,True,0.679
+CHEMBL4437354,CHEMBL4437354,Oc1cccc(-c2cc(-c3cccc(Cl)c3)c3c(n2)-c2ccc(O)cc2C3)c1,6.29,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2943,Not Active,False,0.711
+CHEMBL2262586,CHEMBL2262586,C[C@]12CC[C@H](OC(=O)COc3ccccc3)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)/C(=N/O)CC[C@@H]12,6.3,Active,2011.0,N=C1CC[C@@H]2C1CC[C@@H]1C3CC[C@H](OC(=O)COc4ccccc4)CC3=CC[C@@H]21,0.9755,Active,True,0.79
+CHEMBL3263398,CHEMBL3263398,COc1ccc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc1NC(=O)/C=C/c1cc(OC)c(OC)c(OC)c1,6.3,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9742,Active,True,0.52
+CHEMBL3287781,CHEMBL3287781,CCCCCCCCn1nc(-n2cc(COc3cc(C(F)(F)F)nc(N)n3)nn2)c2ccc(C(F)(F)F)nc21,6.3,Active,2014.0,c1cnc2[nH]nc(-n3cc(COc4ccncn4)nn3)c2c1,0.6524,Active,True,0.526
+CHEMBL3622214,CHEMBL3622214,O=C1c2ccccc2C(=O)c2c1cc(SCc1ccccc1)c1nsnc21,6.35,Active,2015.0,O=C1c2ccccc2C(=O)c2c1cc(SCc1ccccc1)c1nsnc21,0.9601,Active,True,0.791
+CHEMBL4555717,CHEMBL4555717,CC(O)(CSc1ccccc1OC(F)(F)F)C(=O)Nc1ccc([N+](=O)[O-])cc1C(F)(F)F,6.3625,Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.3665,Not Active,False,0.609
+CHEMBL3622215,CHEMBL3622215,O=C1c2ccccc2C(=O)c2c1cc(SCc1ccccc1Cl)c1nsnc21,6.38,Active,2015.0,O=C1c2ccccc2C(=O)c2c1cc(SCc1ccccc1)c1nsnc21,0.9498,Active,True,0.633
+CHEMBL5191634,CHEMBL5191634,OC1c2ccccc2-c2nc(-c3ccccc3Br)cc(-c3ccccc3)c21,6.48,Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.8329,Active,True,0.511
+CHEMBL4757229,CHEMBL4757229,CC[C@@]1(O)C[C@H](O[C@H]2C[C@H](N(C)C)[C@H](O)[C@H](C)O2)c2c(cc3c(c2O)C(=O)c2c(OC)cccc2C3=O)[C@H]1C(=O)OC,6.492,Active,2020.0,O=C1c2ccccc2C(=O)c2cc3c(cc21)CCC[C@@H]3O[C@H]1CCCCO1,0.9233,Active,True,0.719
+CHEMBL4460751,CHEMBL4460751,O=C(Nc1cccc(OC(F)F)c1)c1c(O)n(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,6.5,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.9035,Active,True,0.547
+CHEMBL2348433,CHEMBL2348433,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=S)NC(=O)c3ccc5ccccc5c3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O,6.55,Active,2013.0,O=C(NC(=S)N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1ccc2ccccc2c1,0.9845,Active,True,0.855
+CHEMBL4465156,CHEMBL4465156,O=C(/C=C/C=C/c1cccnc1)/C=C/C=C/c1cccnc1,6.55,Active,2016.0,O=C(/C=C/C=C/c1cccnc1)/C=C/C=C/c1cccnc1,0.9639,Active,True,0.625
+CHEMBL4548366,CHEMBL4548366,CS(=O)(=O)N1CCN(c2nc(-c3cnc(N)cc3C(F)(F)F)cc(N3CCOCC3)n2)CC1,6.56,Active,2016.0,c1cncc(-c2cc(N3CCOCC3)nc(N3CCNCC3)n2)c1,0.7965,Active,True,0.672
+CHEMBL1199799,CHEMBL1199799,CC(=O)Nc1cccc(-c2ccc(-c3ccnc(NC(=O)Nc4cc(C(F)(F)F)cc(C(F)(F)F)c4)n3)cn2)c1,6.57,Active,2010.0,O=C(Nc1ccccc1)Nc1nccc(-c2ccc(-c3ccccc3)nc2)n1,0.9006,Active,True,0.398
+CHEMBL3263410,CHEMBL3263410,COc1cc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc(NC(=O)/C=C/c2cc(OC)c(OC)c(OC)c2)c1OC,6.6,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9517,Active,True,0.5
+CHEMBL4064551,CHEMBL4064551,COc1ccc(Cn2cc(CNC(=O)c3csc4nc(-c5ccc(Cl)cc5)cn34)nn2)cc1OC,6.668,Active,2017.0,O=C(NCc1cn(Cc2ccccc2)nn1)c1csc2nc(-c3ccccc3)cn12,0.9412,Active,True,0.627
+CHEMBL3621762,CHEMBL3621762,O=C1c2ccccc2C(=O)c2c1cc(Cl)c1nsnc21,6.68,Active,2015.0,O=C1c2ccccc2C(=O)c2c1ccc1nsnc21,0.8717,Active,True,0.614
+CHEMBL3263719,CHEMBL3263719,COc1cc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc(NC(=O)/C=C/c2ccc(F)cc2)c1OC,6.7,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9811,Active,True,0.474
+CHEMBL3353783,CHEMBL3353783,c1ccc(-c2cc(-c3cccs3)c3c(n2)-c2ccccc2C3)nc1,6.7,Active,2015.0,c1ccc(-c2cc(-c3cccs3)c3c(n2)-c2ccccc2C3)nc1,0.0496,Not Active,False,0.822
+CHEMBL4471860,CHEMBL4471860,COC(C)(C)CCC[C@@](C)(O)[C@H]1CC[C@]2(C)[C@@H]1[C@H](O)C[C@@H]1[C@@]3(C)CC[C@H](OC(=O)c4ccc(F)cc4F)C(C)(C)[C@@H]3CC[C@]12C,6.7,Active,2019.0,O=C(O[C@H]1CCC2[C@@H](CCC3C4CCC[C@H]4CC[C@@H]32)C1)c1ccccc1,0.1206,Not Active,False,0.89
+CHEMBL4442758,CHEMBL4442758,CS(=O)(=O)N1CCN(c2ccc(Nc3nc(-c4cnc(N)cc4C(F)(F)F)cc(N4CCOCC4)n3)cc2)CC1,6.71,Active,2016.0,c1cncc(-c2cc(N3CCOCC3)nc(Nc3ccc(N4CCNCC4)cc3)n2)c1,0.9057,Active,True,0.704
+CHEMBL4278172,CHEMBL4278172,O=C(Nc1ccc(S(F)(F)(F)(F)F)cc1)c1ccc(Sc2ccc(O)cc2)cc1,6.76,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.8294,Active,True,0.358
+CHEMBL4168235,CHEMBL4168235,COc1cc2c(Nc3ccc(C#N)cc3)ncnc2cc1OCCCN1CCC(c2ccccc2)CC1,6.79,Active,2017.0,c1ccc(Nc2ncnc3cc(OCCCN4CCC(c5ccccc5)CC4)ccc23)cc1,0.0745,Not Active,False,0.797
+CHEMBL190928,CHEMBL190928,CN1C(=O)c2c(c3c4cc(O)ccc4[nH]c3c3cc4ccccc4cc23)C1=O,6.8,Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.9437,Active,True,0.491
+CHEMBL3104250,CHEMBL3104250,C/C(=N\NC(=O)c1cccc(S(=O)(=O)N2CCOCC2)c1)c1cc(Cl)ccc1O,6.85,Active,2016.0,O=C(NN=Cc1ccccc1)c1cccc(S(=O)(=O)N2CCOCC2)c1,0.8297,Active,True,0.594
+CHEMBL4529403,CHEMBL4529403,O=C(Nc1cccc([N+](=O)[O-])c1)c1c(O)n(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,6.9,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.8725,Active,True,0.492
+CHEMBL4101074,CHEMBL4101074,COc1cc(C2Oc3cc(-c4oc5cc(O)cc(OC)c5c(=O)c4O)ccc3OC2CO)ccc1O,6.95,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.3219,Not Active,False,0.592
+CHEMBL389938,CHEMBL389938,c1ccc(-c2ccc(CN3CC4CCC(C3)N4Cc3ccc(-c4ccccc4)cc3)cc2)cc1,7.0,Active,2007.0,c1ccc(-c2ccc(CN3CC4CCC(C3)N4Cc3ccc(-c4ccccc4)cc3)cc2)cc1,0.7199,Active,True,0.806
+CHEMBL5413619,CHEMBL5413619,CC(C)(C)c1cc(C(C)(C)C)c2oc(=O)c(-c3csc(-n4nc(-c5ccccc5)cc4N)n3)cc2c1,7.0,Active,2024.0,O=c1oc2ccccc2cc1-c1csc(-n2ccc(-c3ccccc3)n2)n1,0.6715,Active,True,0.27
+CHEMBL596707,CHEMBL596707,CCC(=O)OC1=CC2=C3c4ccc(OC(=O)CC)cc4OCC3(O)CC2=CC1=O,7.1,Active,2010.0,O=C1C=CC2=C3c4ccccc4OCC3CC2=C1,0.8674,Active,True,0.259
+CHEMBL87464,CHEMBL87464,COc1cc(C(=O)c2ccccc2O)cc(OC)c1OC,7.103,Active,2002.0,O=C(c1ccccc1)c1ccccc1,0.9636,Active,True,0.575
+CHEMBL3417450,CHEMBL3417450,C=C(C)[C@@H]1CC[C@]2(C(=O)O)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](NC(=O)C6CCCCN6)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]12,7.31,Active,2015.0,O=C(N[C@H]1CCC2[C@@H](CCC3C4CCC5CCC[C@@H]5[C@H]4CC[C@@H]32)C1)C1CCCCN1,0.9336,Active,True,0.783
+CHEMBL1631245,CHEMBL1631245,CO[C@@H]1CC=C2NN(c3cncnc3)C(=O)C[C@]2(c2ccccc2)O1,7.33,Active,2010.0,O=C1C[C@]2(c3ccccc3)OCCC=C2NN1c1cncnc1,0.9647,Active,True,0.667
+CHEMBL594366,CHEMBL594366,O=C1c2ccccc2C(=O)c2c1ccc1nsnc21,7.41,Active,2015.0,O=C1c2ccccc2C(=O)c2c1ccc1nsnc21,0.7849,Active,True,0.512
+CHEMBL3600794,CHEMBL3600794,CCNC(=O)c1noc(-c2cc(C(C)C)c(O)cc2O)c1C#CC(C)(C)NC(=O)c1ccc(C(F)(F)F)cc1,7.46,Active,2015.0,O=C(NCC#Cc1cnoc1-c1ccccc1)c1ccccc1,0.9584,Active,True,0.812
+CHEMBL4556544,CHEMBL4556544,C=CCOc1cc(/C=C/C(=O)Nc2cc(OC)c(OC)c(OC)c2)ccc1N/C=C\C(=O)c1cc(N)c(OC)c(OC)c1,7.48,Active,2019.0,O=C(/C=C/c1ccc(N/C=C\C(=O)c2ccccc2)cc1)Nc1ccccc1,0.9382,Active,True,0.493
+CHEMBL1223089,CHEMBL1223089,O=C1Nc2ccc(F)cc2C1(c1c[nH]c2ccc([N+](=O)[O-])cc12)c1c[nH]c2ccc([N+](=O)[O-])cc12,7.5,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.8884,Active,True,0.383
+CHEMBL4483393,CHEMBL4483393,CCOC(=O)C1(C(=O)OCC)Cc2cc(OCc3ccccc3)cc(OCc3ccccc3)c2C=N1,7.5,Active,2016.0,C1=NCCc2cc(OCc3ccccc3)cc(OCc3ccccc3)c21,0.8439,Active,True,0.342
+CHEMBL4564564,CHEMBL4564564,O=C1/C(=C/c2ccccc2F)CN(Cc2cn(Cc3ccccc3Cl)nn2)C/C1=C\c1ccccc1F,7.5,Active,2016.0,O=C1/C(=C/c2ccccc2)CN(Cc2cn(Cc3ccccc3)nn2)C/C1=C\c1ccccc1,0.4657,Not Active,False,0.597
+CHEMBL3622216,CHEMBL3622216,O=C1c2ccccc2C(=O)c2c1cc(SCc1ccc(Cl)cc1)c1nsnc21,7.51,Active,2015.0,O=C1c2ccccc2C(=O)c2c1cc(SCc1ccccc1)c1nsnc21,0.9611,Active,True,0.653
+CHEMBL4757627,CHEMBL4757627,CCN(CC)CCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccc(Cl)cc12,7.56,Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.0924,Not Active,False,0.698
+CHEMBL4581453,CHEMBL4581453,CC(O)(CSc1ccccc1C(F)(F)F)C(=O)Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1,7.57,Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.8128,Active,True,0.65
+CHEMBL4574367,CHEMBL4574367,C[C@](O)(CSc1ccccc1C(F)(F)F)C(=O)Nc1ccc(C#N)c(C(F)(F)F)c1,7.69,Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.1225,Not Active,False,0.709
+CHEMBL1817927,CHEMBL1817927,O=C(c1ccc(-c2nc3ccccc3c(=O)[nH]2)cc1)N1CCN(S(=O)(=O)Cc2ccccc2)CC1,7.7,Active,2011.0,O=C(c1ccc(-c2nc3ccccc3c(=O)[nH]2)cc1)N1CCN(S(=O)(=O)Cc2ccccc2)CC1,0.8672,Active,True,0.737
+CHEMBL3417455,CHEMBL3417455,C=C(C)[C@@H]1CC[C@]2(C(=O)O)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](NC(=O)CCCC6CCNCC6)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]12,7.7,Active,2015.0,O=C(CCCC1CCNCC1)N[C@H]1CCC2[C@@H](CCC3C4CCC5CCC[C@@H]5[C@H]4CC[C@@H]32)C1,0.9656,Active,True,0.926
+CHEMBL4483683,CHEMBL4483683,CC(O)(CSc1ccccc1C(F)(F)F)C(=O)Nc1ccc(C#N)c(C(F)(F)F)c1,7.73,Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.1225,Not Active,False,0.709
+CHEMBL4278216,CHEMBL4278216,N#Cc1ccc(NC(=O)c2ccc(Sc3ccc(O)cc3)cc2)cc1C(F)(F)F,7.77,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.3887,Not Active,False,0.475
+CHEMBL3263411,CHEMBL3263411,COc1ccc(/C=C/C(=O)Nc2cc(C(=O)c3cc(OC)c(OC)c(OC)c3)cc(OC)c2OC)cc1OC,7.8,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9703,Active,True,0.638
+CHEMBL4461057,CHEMBL4461057,COc1cc(NC(=O)c2c(O)n(-c3ccccc3)c(=S)n(-c3ccccc3)c2=O)ccc1F,7.8,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.9426,Active,True,0.597
+CHEMBL4577193,CHEMBL4577193,O=C(Nc1cccc(C(F)F)c1)c1c(O)n(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,7.8,Active,2020.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.8874,Active,True,0.492
+CHEMBL259181,CHEMBL259181,OC[C@H](Cc1ccccc1)Nc1nc(Oc2ccc3c(c2)CCC3)nc2c1ncn2Cc1ccc(-c2ccccc2)cc1,7.8624,Active,,c1ccc(CCNc2nc(Oc3ccc4c(c3)CCC4)nc3c2ncn3Cc2ccc(-c3ccccc3)cc2)cc1,0.871,Active,True,0.284
+CHEMBL3263721,CHEMBL3263721,COc1cc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc(NC(=O)/C=C/c2cc(F)c(F)c(F)c2)c1OC,7.9,Active,2014.0,O=C(/C=C/c1ccccc1)Nc1cccc(C(=O)c2ccccc2)c1,0.9694,Active,True,0.448
+CHEMBL461199,CHEMBL461199,CC1(c2cc(-c3ccc(/C=C/C(=O)O)cc3Cl)ccc2O)CCCCC1,8.0,Active,2008.0,c1ccc(-c2cccc(C3CCCCC3)c2)cc1,0.4269,Not Active,False,0.673
+CHEMBL1222953,CHEMBL1222953,O=C1Nc2ccccc2C1(c1c[nH]c2ccc([N+](=O)[O-])cc12)c1c[nH]c2ccc([N+](=O)[O-])cc12,8.0,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.9134,Active,True,0.431
+CHEMBL1270950,CHEMBL1270950,CCCCCCCCCCCCCCCC[C@]1(C)C[C@@](C)(CC(=O)OC)OO1,8.0,Active,2010.0,C1COOC1,0.6418,Active,True,0.426
+CHEMBL564247,CHEMBL564247,C#CCn1cc(C(=O)NC(CC(=O)NC2CCCCC2)c2ccccc2)c(=O)c2cc(F)c(Cl)nc21,8.03,Active,2009.0,O=C(CC(NC(=O)c1c[nH]c2ncccc2c1=O)c1ccccc1)NC1CCCCC1,0.9547,Active,True,0.797
+CHEMBL1222880,CHEMBL1222880,O=C1Nc2ccccc2C1(c1c[nH]c2ccc(Cl)cc12)c1c[nH]c2ccc(Cl)cc12,8.1,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.898,Active,True,0.379
+CHEMBL1254478,CHEMBL1254478,CO[C@@H]1CC=C2N(c3ccc([N+](=O)[O-])cc3)C(=O)C[C@]2(c2ccccc2)O1,8.1,Active,2010.0,O=C1C[C@]2(c3ccccc3)OCCC=C2N1c1ccccc1,0.897,Active,True,0.639
+CHEMBL1254712,CHEMBL1254712,CO[C@@H]1CC=C2N(c3cc(Cl)cc(Cl)c3)C(=O)C[C@]2(c2ccccc2)O1,8.17,Active,2010.0,O=C1C[C@]2(c3ccccc3)OCCC=C2N1c1ccccc1,0.8602,Active,True,0.66
+CHEMBL604932,CHEMBL604932,CC(=O)OC1=CC2=C3c4ccc(OC(C)=O)cc4OCC3(O)CC2=CC1=O,8.2,Active,2010.0,O=C1C=CC2=C3c4ccccc4OCC3CC2=C1,0.8551,Active,True,0.275
+CHEMBL3100138,CHEMBL3100138,O=c1c2cccnc2n(-c2ccc(F)cc2)c(=O)n1-c1nc2ccc([N+](=O)[O-])cc2s1,8.3,Active,2014.0,O=c1c2cccnc2n(-c2ccccc2)c(=O)n1-c1nc2ccccc2s1,0.8278,Active,True,0.456
+CHEMBL3360001,CHEMBL3360001,COc1ccc(/C(=C\c2ccc(OC)c(OC)c2)C(=O)O[C@H]2c3cc4c(cc3[C@@H](c3cc(OC)c(OC)c(OC)c3)[C@H]3C(=O)OC[C@@H]32)OCO4)cc1,8.32,Active,2015.0,O=C(O[C@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)/C(=C/c1ccccc1)c1ccccc1,0.9126,Active,True,0.602
+CHEMBL4287880,CHEMBL4287880,COc1ccc(-c2c(/C=C/C(=O)/C=C/c3ccc(F)c(F)c3)nc3ccccn23)c(OC)c1,8.46,Active,2018.0,O=C(/C=C/c1ccccc1)/C=C/c1nc2ccccn2c1-c1ccccc1,0.8994,Active,True,0.372
+CHEMBL1164162,CHEMBL1164162,CCOC(=O)c1cc2cc(Nc3ncnc4cc(OC)c(OCCCN5CCN(CC)CC5)cc34)ccc2s1,8.529,Active,2010.0,c1nc(Nc2ccc3sccc3c2)c2cc(OCCCN3CCNCC3)ccc2n1,0.9685,Active,True,1.0
+CHEMBL4280587,CHEMBL4280587,COc1cc(Cn2cc(C(=O)N[C@H]3c4cc5c(cc4[C@@H](c4cc(OC)c(OC)c(OC)c4)[C@H]4C(=O)OC[C@@H]43)OCO5)nn2)cc(OC)c1OC,8.545,Active,2018.0,O=C(N[C@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cn(Cc2ccccc2)nn1,0.9552,Active,True,0.784
+CHEMBL4293315,CHEMBL4293315,O=C(Nc1ccc(C(F)(F)F)cc1)c1ccc(Sc2ccc(O)cc2)cc1,8.55,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.4532,Not Active,False,0.348
+CHEMBL372678,CHEMBL372678,COc1cc(-c2cc(-c3ccc4c(c3)OCO4)[nH]n2)cc(OC)c1OC,8.56,Active,2005.0,c1ccc(-c2cc(-c3ccc4c(c3)OCO4)[nH]n2)cc1,0.9005,Active,True,0.614
+CHEMBL5204389,CHEMBL5204389,NC(=O)c1ccc(COc2ccc(-c3nc4c(C(N)=O)cccc4[nH]3)cc2)cc1,8.56,Active,2022.0,c1ccc(COc2ccc(-c3nc4ccccc4[nH]3)cc2)cc1,0.9156,Active,True,0.567
+CHEMBL4565386,CHEMBL4565386,COC(C)(C)CCC[C@@](C)(O)[C@H]1CC[C@]2(C)[C@@H]1[C@H](O)C[C@@H]1[C@@]3(C)CC[C@H](OC(=O)c4cccc(F)c4)C(C)(C)[C@@H]3CC[C@]12C,8.6,Active,2019.0,O=C(O[C@H]1CCC2[C@@H](CCC3C4CCC[C@H]4CC[C@@H]32)C1)c1ccccc1,0.1449,Not Active,False,0.76
+CHEMBL557057,CHEMBL557057,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,8.7,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.8928,Active,True,0.373
+CHEMBL4586417,CHEMBL4586417,O=C1/C(=C/c2ccccc2F)CN(Cc2cn(Cc3ccc(F)cc3)nn2)C/C1=C\c1ccccc1F,8.7,Active,2016.0,O=C1/C(=C/c2ccccc2)CN(Cc2cn(Cc3ccccc3)nn2)C/C1=C\c1ccccc1,0.5349,Active,True,0.556
+CHEMBL4572778,CHEMBL4572778,CC(O)(CSc1cccc(C(F)(F)F)c1)C(=O)Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1,8.73,Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.827,Active,True,0.576
+CHEMBL4280424,CHEMBL4280424,COc1cc([C@@H]2c3cc4c(cc3[C@@H](NC(=O)c3cc5c([nH]c6ccccc65)c(-c5ccc(C)cc5)n3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC,8.74,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9768,Active,True,0.839
+CHEMBL4552599,CHEMBL4552599,CC(O)(CSc1ccccc1C(F)(F)F)C(=O)Nc1ccc(C(F)(F)F)cc1,8.76,Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.4699,Not Active,False,0.516
+CHEMBL4741952,CHEMBL4741952,CC(C)N(CCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccc(Cl)cc12)C(C)C,8.78,Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.0632,Not Active,False,0.703
+CHEMBL4586050,CHEMBL4586050,c1ccc(COc2ccc(Nc3ncnc4cc5c(cc34)OCCOCCOCCOCCO5)cc2)cc1,8.798,Active,2019.0,c1ccc(COc2ccc(Nc3ncnc4cc5c(cc34)OCCOCCOCCOCCO5)cc2)cc1,0.0424,Not Active,False,1.0
+CHEMBL4782390,CHEMBL4782390,COc1cccc(Nc2nc(-c3ccncc3)nc3c2CC(N)CC3)c1,8.8,Active,2020.0,c1ccc(Nc2nc(-c3ccncc3)nc3c2CCCC3)cc1,0.9408,Active,True,0.342
+CHEMBL4520064,CHEMBL4520064,FC(F)(F)c1ccc(COc2ccc(Nc3ncnc4cc5c(cc34)OCCOCCOCCOCCO5)cc2)cc1,8.803,Active,2019.0,c1ccc(COc2ccc(Nc3ncnc4cc5c(cc34)OCCOCCOCCOCCO5)cc2)cc1,0.0561,Not Active,False,1.0
+CHEMBL4291847,CHEMBL4291847,O=C(Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1)c1ccc(S(=O)(=O)c2ccc(O)cc2)cc1,8.85,Active,2017.0,O=C(Nc1ccccc1)c1ccc(S(=O)(=O)c2ccccc2)cc1,0.4551,Not Active,False,0.433
+CHEMBL3237729,CHEMBL3237729,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(-c2ccc(F)cc2)nn1)C(F)(F)F,8.9,Active,2014.0,C1=CC(OCc2cn(-c3ccccc3)nn2)Oc2ccccc21,0.1246,Not Active,False,0.7
+CHEMBL4444354,CHEMBL4444354,CC(O)(CSc1cc(C(F)(F)F)cc(C(F)(F)F)c1)C(=O)Nc1cccc(C(F)(F)C(F)(F)F)c1,8.9,Active,2019.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.7636,Active,True,0.673
+CHEMBL4476636,CHEMBL4476636,C=CCOc1cc(/C=C/C(=O)Nc2cc(OC)c(OC)c(OC)c2)ccc1N/C=C\C(=O)c1ccc(OC)c([N+](=O)[O-])c1,8.91,Active,2019.0,O=C(/C=C/c1ccc(N/C=C\C(=O)c2ccccc2)cc1)Nc1ccccc1,0.8924,Active,True,0.427
+CHEMBL5277715,CHEMBL5277715,CCOC(=O)C1CCN(Cc2cc(=O)oc3cc(OCc4ccc([N+](=O)[O-])cc4)ccc23)CC1,8.95,Active,2021.0,O=c1cc(CN2CCCCC2)c2ccc(OCc3ccccc3)cc2o1,0.7258,Active,True,0.341
+CHEMBL604371,CHEMBL604371,C=CCOC1=CC2=C3c4ccc(OCC=C)cc4OCC3(O)CC2=CC1=O,9.1,Active,2010.0,O=C1C=CC2=C3c4ccccc4OCC3CC2=C1,0.9455,Active,True,0.254
+CHEMBL4280595,CHEMBL4280595,COc1ccc(-c2nc(C(=O)N[C@@H]3c4cc5c(cc4[C@@H](c4cc(OC)c(OC)c(OC)c4)[C@H]4C(=O)OC[C@@H]43)OCO5)cc3c2[nH]c2ccccc23)cc1OC,9.16,Active,2018.0,O=C(N[C@@H]1c2cc3c(cc2[C@@H](c2ccccc2)[C@H]2C(=O)OC[C@@H]21)OCO3)c1cc2c([nH]c3ccccc32)c(-c2ccccc2)n1,0.9612,Active,True,0.83
+CHEMBL4129422,CHEMBL4129422,COc1ccc(COC[C@@H]2C/C(C)=C/COCC/C=C/C(=O)C/C(C)=C\C=C\C(=O)O2)cc1,9.21,Active,2018.0,O=C1/C=C/CCOC/C=C/C[C@@H](COCc2ccccc2)OC(=O)/C=C/C=C\C1,0.9685,Active,True,1.0
+CHEMBL3100136,CHEMBL3100136,COc1ccc2nc(-n3c(=O)c4cccnc4n(-c4ccc(F)cc4)c3=O)sc2c1,9.3,Active,2014.0,O=c1c2cccnc2n(-c2ccccc2)c(=O)n1-c1nc2ccccc2s1,0.9244,Active,True,0.571
+CHEMBL3110287,CHEMBL3110287,Oc1cccn(CCCCCn2cc(-c3ccccc3)nn2)c1=S,9.33,Active,2013.0,S=c1ccccn1CCCCCn1cc(-c2ccccc2)nn1,0.5308,Active,True,0.313
+CHEMBL1223016,CHEMBL1223016,COc1cccc2[nH]cc(C3(c4c[nH]c5cccc(OC)c45)C(=O)Nc4ccc(F)cc43)c12,9.4,Active,2010.0,O=C1Nc2ccccc2C1(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,0.9181,Active,True,0.319
+CHEMBL4543686,CHEMBL4543686,CC(O)(CSc1cc(C(F)(F)F)cc(C(F)(F)F)c1)C(=O)Nc1cccc(S(F)(F)(F)(F)F)c1,9.4,Active,2019.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.7384,Active,True,0.679
+CHEMBL3633234,CHEMBL3633234,Cn1c(=O)/c(=C/c2ccccc2)[nH]c(=O)/c1=C/c1ccccc1,9.4,Active,2016.0,O=c1[nH]/c(=C\c2ccccc2)c(=O)[nH]/c1=C\c1ccccc1,0.9599,Active,True,0.426
+CHEMBL4571856,CHEMBL4571856,Cc1ccc(/C=C2\CN(Cc3cn(Cc4ccccc4F)nn3)C/C(=C\c3ccc(C)cc3)C2=O)cc1,9.5,Active,2016.0,O=C1/C(=C/c2ccccc2)CN(Cc2cn(Cc3ccccc3)nn2)C/C1=C\c1ccccc1,0.4711,Not Active,False,0.708
+CHEMBL4555821,CHEMBL4555821,Cc1ccc(N(C(=O)c2c(C)noc2C)C(C(=O)NC2CCCCC2)c2ccncc2)cc1,9.529,Active,2019.0,O=C(NC1CCCCC1)C(c1ccncc1)N(C(=O)c1cnoc1)c1ccccc1,0.9622,Active,True,0.618
+CHEMBL4546618,CHEMBL4546618,Oc1ccccc1-c1cc(-c2ccccc2)c2c(n1)-c1c(O)cccc1C2,9.61,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1193,Not Active,False,0.634
+CHEMBL4074333,CHEMBL4074333,CCCCCCCOc1ccc(C2Oc3cc(-c4oc5cc(O)cc(OCCCCCCC)c5c(=O)c4O)ccc3OC2CO)cc1OC,9.7,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.869,Active,True,0.459
+CHEMBL4286508,CHEMBL4286508,O=C(Nc1cccc(C(F)(F)F)c1)c1ccc(Sc2cccc(C(F)(F)F)c2)cc1,9.89,Active,2017.0,O=C(Nc1ccccc1)c1ccc(Sc2ccccc2)cc1,0.4851,Not Active,False,0.364
+CHEMBL1817930,CHEMBL1817930,O=C(c1ccc(-c2nc3ccccc3c(=O)[nH]2)cc1)N1CCN(S(=O)(=O)c2cccc3ccccc23)CC1,9.9,Active,2011.0,O=C(c1ccc(-c2nc3ccccc3c(=O)[nH]2)cc1)N1CCN(S(=O)(=O)c2cccc3ccccc23)CC1,0.9101,Active,True,0.8
+CHEMBL4525071,CHEMBL4525071,Oc1ccccc1-c1cc(-c2ccccc2F)nc2c1Cc1cccc(O)c1-2,9.9,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.2187,Not Active,False,0.605
+CHEMBL4283984,CHEMBL4283984,O=C(Nc1cc(C(F)(F)F)cc(C(F)(F)F)c1)c1ccc(S(=O)(=O)c2ccc(O)cc2)cc1,9.92,Active,2017.0,O=C(Nc1ccccc1)c1ccc(S(=O)(=O)c2ccccc2)cc1,0.4061,Not Active,False,0.356
+CHEMBL4562030,CHEMBL4562030,Oc1ccccc1-c1cc(-c2cccc(F)c2)nc2c1Cc1cccc(O)c1-2,9.97,Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4403,Not Active,False,0.565
+CHEMBL3263722,CHEMBL3263722,COc1cc(C(=O)c2cc(OC)c(OC)c(OC)c2)cc(N)c1OC,10.0,Active,2014.0,O=C(c1ccccc1)c1ccccc1,0.934,Active,True,0.561
+CHEMBL4077509,CHEMBL4077509,CCCOc1ccc(C2Oc3cc(-c4oc5cc(O)cc(OCCC)c5c(=O)c4O)ccc3OC2CO)cc1OC,10.0,Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.7843,Active,True,0.476
+CHEMBL4864771,CHEMBL4864771,Cc1cc(/N=c2\ssnc2Cl)n(Cc2ccccc2)n1,10.0,Active,2021.0,c1ccc(Cn2nccc2/N=c2/cnss2)cc1,0.2215,Not Active,False,0.42
+CHEMBL3289128,CHEMBL3289128,Cc1ccc2c(N3CCNCC3)nc(-c3cccs3)cc2c1,10.005,Active,2014.0,c1csc(-c2cc3ccccc3c(N3CCNCC3)n2)c1,0.1666,Not Active,False,0.787
+CHEMBL4090510,CHEMBL4090510,COc1cccc(NC(=O)c2c(O)n(-c3ccccc3)c(=S)n(-c3ccccc3)c2=O)c1,10.05,Active,2018.0,O=C(Nc1ccccc1)c1cn(-c2ccccc2)c(=S)n(-c2ccccc2)c1=O,0.9593,Active,True,0.702
+CHEMBL3288861,CHEMBL3288861,c1csc(-c2cc3ccccc3c(N3CCNCC3)n2)c1,12.925,Active,2014.0,c1csc(-c2cc3ccccc3c(N3CCNCC3)n2)c1,0.1138,Not Active,False,0.767
+CHEMBL3327385,CHEMBL3327385,COc1cc([C@H](CC=C(C)C)OC(=O)C=C(C)C)c(OC)c2c1/C(=N/O)C=C/C2=N\O,13.7,Active,2014.0,N=C1C=CC(=N)c2ccccc21,0.8118,Active,True,0.441
+CHEMBL3288865,CHEMBL3288865,CCN1CCN(c2nc(-c3cccs3)cc3ccccc23)CC1,46.61,Not Active,2014.0,c1csc(-c2cc3ccccc3c(N3CCNCC3)n2)c1,0.2347,Not Active,True,0.717
+CHEMBL3288867,CHEMBL3288867,c1csc(-c2cc3ccccc3c(N3CCOCC3)n2)c1,47.03,Not Active,2014.0,c1csc(-c2cc3ccccc3c(N3CCOCC3)n2)c1,0.0629,Not Active,True,0.786
+CHEMBL184812,CHEMBL184812,CCCCCCCCCCCCCCCCCCNC(=O)CN1C(=O)CSC1c1ccc(N(C)C)c2ccccc12,50.0,Not Active,2004.0,O=C1CSC(c2cccc3ccccc23)N1,0.3311,Not Active,True,0.635
+CHEMBL253291,CHEMBL253291,O=C(O)c1cn2c3c(c(F)c(F)cc3c1=O)Oc1ccccc1-2,50.0,Not Active,2008.0,O=c1ccn2c3c(cccc13)Oc1ccccc1-2,0.703,Active,False,0.656
+CHEMBL1189270,CHEMBL1189270,N[C@H]1CCN(c2c(F)cc3c(=O)c(C(=O)O)cn4c3c2Oc2nc(O)ncc2-4)C1,50.0,Not Active,2008.0,O=c1ccn2c3c(c(N4CCCC4)ccc13)Oc1ncncc1-2,0.9285,Active,False,0.725
+CHEMBL609871,CHEMBL609871,Cc1ccc(S(=O)(=O)N2Cc3ccccc3OC[C@@H]2C)cc1,50.0,Not Active,2010.0,O=S(=O)(c1ccccc1)N1CCOc2ccccc2C1,0.1505,Not Active,True,0.68
+CHEMBL594079,CHEMBL594079,Cc1ccc(S(=O)(=O)N2Cc3ccccc3OC[C@@H]2CC(C)C)cc1,50.0,Not Active,2010.0,O=S(=O)(c1ccccc1)N1CCOc2ccccc2C1,0.1776,Not Active,True,0.731
+CHEMBL603420,CHEMBL603420,Cc1ccc(S(=O)(=O)N2Cc3ccccc3OC[C@@H]2C(C)C)cc1,50.0,Not Active,2010.0,O=S(=O)(c1ccccc1)N1CCOc2ccccc2C1,0.1751,Not Active,True,0.642
+CHEMBL596132,CHEMBL596132,CCC(C)[C@H]1COc2ccccc2CN1S(=O)(=O)c1ccc(C)cc1,50.0,Not Active,2010.0,O=S(=O)(c1ccccc1)N1CCOc2ccccc2C1,0.223,Not Active,True,0.655
+CHEMBL605729,CHEMBL605729,COc1cccc2c1OC[C@H](Cc1ccc(OCCN3CCCC3)cc1)N(S(=O)(=O)c1ccc(C)cc1)C2,50.0,Not Active,2010.0,O=S(=O)(c1ccccc1)N1Cc2ccccc2OC[C@@H]1Cc1ccc(OCCN2CCCC2)cc1,0.0594,Not Active,True,0.985
+CHEMBL595585,CHEMBL595585,COc1ccc2c(c1)OC[C@H](Cc1ccc(OCCN3CCCC3)cc1)N(S(=O)(=O)c1ccc(C)cc1)C2,50.0,Not Active,2010.0,O=S(=O)(c1ccccc1)N1Cc2ccccc2OC[C@@H]1Cc1ccc(OCCN2CCCC2)cc1,0.0616,Not Active,True,0.984
+CHEMBL1817874,CHEMBL1817874,CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(-c3nc4ccccc4c(=O)[nH]3)cc2)CC1,50.0,Not Active,2011.0,O=C(c1ccc(-c2nc3ccccc3c(=O)[nH]2)cc1)N1CCNCC1,0.3638,Not Active,True,0.661
+CHEMBL1928404,CHEMBL1928404,C=CC(C)(C)c1ccc2c3c(c[nH]c13)C[C@@H](CO)NC(=O)[C@H]([C@@H](C)CC)N2,50.0,Not Active,2011.0,O=C1CNc2cccc3[nH]cc(c23)CCN1,0.7969,Active,False,0.529
+CHEMBL2403522,CHEMBL2403522,CS(=O)(=O)c1ccc(C2=C(c3ccc(F)cc3)C(=O)O/C2=C\c2cccc3ccccc23)cc1,50.0,Not Active,2013.0,O=C1O/C(=C\c2cccc3ccccc23)C(c2ccccc2)=C1c1ccccc1,0.0952,Not Active,True,0.717
+CHEMBL2408843,CHEMBL2408843,c1ccc(-c2nnc(CCc3c[nH]c4ccccc34)o2)nc1,50.0,Not Active,2013.0,c1ccc(-c2nnc(CCc3c[nH]c4ccccc34)o2)nc1,0.0537,Not Active,True,0.647
+CHEMBL2407735,CHEMBL2407735,Nc1ccccc1NC(=O)c1ccc(CNC2=NC(=O)C(Cc3ccccc3)N2)cc1,50.0,Not Active,2013.0,O=C(Nc1ccccc1)c1ccc(CNC2=NC(=O)C(Cc3ccccc3)N2)cc1,0.3844,Not Active,True,0.754
+CHEMBL3109418,CHEMBL3109418,CC(=O)O[C@]1(C)CCC(=C(C)C)C(=O)[C@@H]2O[C@@]2(C)C[C@H]2C[C@H](C)[C@@](O)(CC1)O2,50.0,Not Active,2014.0,C=C1CCCCCC2CC[C@H](CC3O[C@H]3C1=O)O2,0.0835,Not Active,True,0.609
+CHEMBL3288869,CHEMBL3288869,Nc1nc(-c2cccs2)cc2ccccc12,50.0,Not Active,2014.0,c1csc(-c2cc3ccccc3cn2)c1,0.1738,Not Active,True,0.558
+CHEMBL3289125,CHEMBL3289125,Cc1cccc2c(N=[N+]=[N-])nc(-c3cccs3)cc12,50.0,Not Active,2014.0,c1csc(-c2cc3ccccc3cn2)c1,0.2953,Not Active,True,0.362
+CHEMBL3289134,CHEMBL3289134,Cc1ccc2c(N3CCOCC3)nc(-c3cccs3)cc2c1,50.0,Not Active,2014.0,c1csc(-c2cc3ccccc3c(N3CCOCC3)n2)c1,0.0869,Not Active,True,0.804
+CHEMBL3289136,CHEMBL3289136,Cc1ccc2c(NCc3ccccc3)nc(-c3cccs3)cc2c1,50.0,Not Active,2014.0,c1ccc(CNc2nc(-c3cccs3)cc3ccccc23)cc1,0.4107,Not Active,True,0.509
+CHEMBL3353779,CHEMBL3353779,c1ccc(-c2cc(-c3ccsc3)nc3c2Cc2ccccc2-3)cc1,50.0,Not Active,2015.0,c1ccc(-c2cc(-c3ccsc3)nc3c2Cc2ccccc2-3)cc1,0.0854,Not Active,True,0.9
+CHEMBL3327380,CHEMBL3327380,COc1cc([C@H](O)CC=C(C)C)c(OC)c2c1/C(=N/O)C=C/C2=N\O,50.0,Not Active,2014.0,N=C1C=CC(=N)c2ccccc21,0.8042,Active,False,0.288
+CHEMBL3597709,CHEMBL3597709,c1ccc(-c2cc(-c3ccncc3)c3c(n2)-c2ccccc2C3)cc1,50.0,Not Active,2015.0,c1ccc(-c2cc(-c3ccncc3)c3c(n2)-c2ccccc2C3)cc1,0.0823,Not Active,True,0.756
+CHEMBL3597723,CHEMBL3597723,Oc1cccc(-c2cc(-c3ccncc3)c3c(n2)-c2ccccc2C3)c1,50.0,Not Active,2015.0,c1ccc(-c2cc(-c3ccncc3)c3c(n2)-c2ccccc2C3)cc1,0.141,Not Active,True,0.804
+CHEMBL3597730,CHEMBL3597730,Oc1ccc(-c2cc(-c3ccncc3)c3c(n2)-c2ccccc2C3)cc1,50.0,Not Active,2015.0,c1ccc(-c2cc(-c3ccncc3)c3c(n2)-c2ccccc2C3)cc1,0.0283,Not Active,True,0.778
+CHEMBL4069355,CHEMBL4069355,Cn1cc(C(=O)C(=O)N2CCCCC2)c2cc(-c3ccc4ccccc4c3)ccc21,50.0,Not Active,2017.0,O=C(C(=O)N1CCCCC1)c1c[nH]c2ccc(-c3ccc4ccccc4c3)cc12,0.1727,Not Active,True,0.812
+CHEMBL4128913,CHEMBL4128913,O=C(Cn1cc(C(=O)C(=O)NC2CC2)c2ccccc21)Nc1nc(-c2ccccc2)cs1,50.0,Not Active,2017.0,O=C(Cn1cc(C(=O)C(=O)NC2CC2)c2ccccc21)Nc1nc(-c2ccccc2)cs1,0.4378,Not Active,True,0.692
+CHEMBL4128398,CHEMBL4128398,COc1ccc(CN(C(=O)Nc2ccc(Cl)c(C(F)(F)F)c2)n2cnnc2)cc1OC,50.0,Not Active,2018.0,O=C(Nc1ccccc1)N(Cc1ccccc1)n1cnnc1,0.5864,Active,False,0.387
+CHEMBL4129783,CHEMBL4129783,N#Cc1ccc(CN(C(=O)Nc2ccccc2)n2cnnc2)cc1,50.0,Not Active,2018.0,O=C(Nc1ccccc1)N(Cc1ccccc1)n1cnnc1,0.1572,Not Active,True,0.556
+CHEMBL4128418,CHEMBL4128418,CCc1ccc(NC(=O)N(Cc2ccc(OC)c(OC)c2)n2cnnc2)cc1,50.0,Not Active,2018.0,O=C(Nc1ccccc1)N(Cc1ccccc1)n1cnnc1,0.5625,Active,False,0.467
+CHEMBL4301115,CHEMBL4301115,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9466,Active,False,0.698
+CHEMBL4300908,CHEMBL4300908,Cc1ccccc1N1CCN(CCc2ccc(COc3ccc4c(c3)CCCC4)cc2)CC1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9415,Active,False,0.621
+CHEMBL4302265,CHEMBL4302265,CCOc1ccccc1N1CCN(CCc2ccc(COc3ccc4c(c3)CCCC4)cc2)CC1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9425,Active,False,0.617
+CHEMBL4300900,CHEMBL4300900,Fc1ccccc1N1CCN(CCc2ccc(COc3ccc4c(c3)CCCC4)cc2)CC1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9316,Active,False,0.621
+CHEMBL4300619,CHEMBL4300619,Fc1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)c(F)c1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9022,Active,False,0.557
+CHEMBL4303010,CHEMBL4303010,Clc1ccccc1N1CCN(CCc2ccc(COc3ccc4c(c3)CCCC4)cc2)CC1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9549,Active,False,0.632
+CHEMBL4300620,CHEMBL4300620,Clc1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9306,Active,False,0.586
+CHEMBL4300102,CHEMBL4300102,Cc1ccc(Cl)cc1N1CCN(CCc2ccc(COc3ccc4c(c3)CCCC4)cc2)CC1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9319,Active,False,0.54
+CHEMBL4302772,CHEMBL4302772,FC(F)(F)c1ccccc1N1CCN(CCc2ccc(COc3ccc4c(c3)CCCC4)cc2)CC1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9654,Active,False,0.59
+CHEMBL4301547,CHEMBL4301547,FC(F)(F)c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,50.0,Not Active,2018.0,c1ccc(N2CCN(CCc3ccc(COc4ccc5c(c4)CCCC5)cc3)CC2)cc1,0.9045,Active,False,0.557
+CHEMBL4289055,CHEMBL4289055,C=C(C(=O)O)[C@H]1C[C@@]2(C)C(=C1C(=O)O)CCC[C@@H]2C,50.0,Not Active,2018.0,C1=C2CCCCC2CC1,0.0853,Not Active,True,0.431
+CHEMBL4276895,CHEMBL4276895,C=C(C(=O)O)[C@H]1C[C@@]2(C)C(=C1C=O)CCC[C@@H]2C,50.0,Not Active,2018.0,C1=C2CCCCC2CC1,0.06,Not Active,True,0.407
+CHEMBL4288261,CHEMBL4288261,C=C(C(=O)O)[C@H](CC(=O)OCC)C[C@@]1(C)C(=O)CCC[C@@H]1C,50.0,Not Active,2018.0,O=C1CCCCC1,0.2953,Not Active,True,0.323
+CHEMBL4514155,CHEMBL4514155,Oc1ccccc1N1CCN(CC(O)COc2ccc(O)c3ccccc23)CC1,50.0,Not Active,2020.0,c1ccc(N2CCN(CCCOc3cccc4ccccc34)CC2)cc1,0.8685,Active,False,0.348
+CHEMBL4439984,CHEMBL4439984,COc1cc(O)ccc1N1CCN(CC(O)COc2ccc(O)c3ccccc23)CC1,50.0,Not Active,2020.0,c1ccc(N2CCN(CCCOc3cccc4ccccc34)CC2)cc1,0.8142,Active,False,0.342
+CHEMBL4571834,CHEMBL4571834,COC(C)(C)CCC[C@@](C)(O)[C@H]1CC[C@]2(C)[C@@H]1[C@H](O)C[C@@H]1[C@@]3(C)CC[C@H](OC(=O)c4cc(C)cc(C)c4)C(C)(C)[C@@H]3CC[C@]12C,50.0,Not Active,2019.0,O=C(O[C@H]1CCC2[C@@H](CCC3C4CCC[C@H]4CC[C@@H]32)C1)c1ccccc1,0.1419,Not Active,True,0.884
+CHEMBL4553693,CHEMBL4553693,COC(C)(C)CCC[C@@](C)(O)[C@H]1CC[C@]2(C)[C@@H]1[C@H](OC(=O)/C=C/c1ccc(Cl)cc1)C[C@@H]1[C@@]3(C)CC[C@H](OC(=O)/C=C/c4ccc(Cl)cc4)C(C)(C)[C@@H]3CC[C@]12C,50.0,Not Active,2019.0,O=C(/C=C/c1ccccc1)O[C@H]1CCC2[C@@H](CCC3C4CCC[C@H]4[C@H](OC(=O)/C=C/c4ccccc4)C[C@@H]32)C1,0.0902,Not Active,True,0.779
+CHEMBL4452319,CHEMBL4452319,COC(C)(C)CCC[C@@](C)(O)[C@H]1CC[C@]2(C)[C@@H]1[C@H](OC(=O)/C=C/c1ccccc1)C[C@@H]1[C@@]3(C)CC[C@H](OC(=O)/C=C/c4ccccc4)C(C)(C)[C@@H]3CC[C@]12C,50.0,Not Active,2019.0,O=C(/C=C/c1ccccc1)O[C@H]1CCC2[C@@H](CCC3C4CCC[C@H]4[C@H](OC(=O)/C=C/c4ccccc4)C[C@@H]32)C1,0.0688,Not Active,True,0.873
+CHEMBL4540062,CHEMBL4540062,Oc1ccc2c(c1)Cc1c(-c3cccc(Cl)c3)cc(-c3ccccc3O)nc1-2,50.0,Not Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0459,Not Active,True,0.681
+CHEMBL4470653,CHEMBL4470653,Oc1ccc2c(c1)Cc1c(-c3ccc(Cl)cc3)cc(-c3ccccc3O)nc1-2,50.0,Not Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.0322,Not Active,True,0.569
+CHEMBL4542194,CHEMBL4542194,Oc1ccc2c(c1)-c1nc(-c3ccccc3O)cc(-c3ccc(Cl)cc3)c1C2,50.0,Not Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.035,Not Active,True,0.587
+CHEMBL4446482,CHEMBL4446482,Oc1cccc(-c2cc(-c3ccc(Cl)cc3)c3c(n2)-c2ccc(O)cc2C3)c1,50.0,Not Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.339,Not Active,True,0.63
+CHEMBL4443385,CHEMBL4443385,Oc1ccc(-c2cc(-c3ccc(Cl)cc3)c3c(n2)-c2c(O)cccc2C3)cc1,50.0,Not Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4922,Not Active,True,0.6
+CHEMBL4454396,CHEMBL4454396,Oc1ccc(-c2cc(-c3ccc(F)cc3)nc3c2Cc2cccc(O)c2-3)cc1,50.0,Not Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3561,Not Active,True,0.6
+CHEMBL4461526,CHEMBL4461526,Oc1ccc(-c2cc(-c3ccccc3C(F)(F)F)nc3c2Cc2cccc(O)c2-3)cc1,50.0,Not Active,2019.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6308,Active,False,0.54
+CHEMBL4442474,CHEMBL4442474,CCCCC/C=C/C1=C(CO)[C@@H]2OC(C)(C)[C@@H](O)C[C@@]23O[C@H]3[C@@H]1O,50.0,Not Active,2019.0,C1=C[C@@H]2OCCC[C@@]23O[C@H]3C1,0.6881,Active,False,0.254
+CHEMBL5187608,CHEMBL5187608,OC1c2ccccc2-c2nc(-c3ccccc3F)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.1964,Not Active,True,0.511
+CHEMBL5206014,CHEMBL5206014,OC1c2ccccc2-c2nc(-c3cccc(F)c3)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4872,Not Active,True,0.542
+CHEMBL5178962,CHEMBL5178962,OC1c2ccccc2-c2nc(-c3ccc(F)cc3)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6287,Active,False,0.451
+CHEMBL5188609,CHEMBL5188609,OC1c2ccccc2-c2nc(-c3cccc(Cl)c3)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.7409,Active,False,0.489
+CHEMBL5179030,CHEMBL5179030,OC1c2ccccc2-c2nc(-c3ccccc3C(F)(F)F)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.73,Active,False,0.489
+CHEMBL5207666,CHEMBL5207666,OC1c2ccccc2-c2nc(-c3cccc(C(F)(F)F)c3)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.3992,Not Active,True,0.51
+CHEMBL5202650,CHEMBL5202650,OC1c2ccccc2-c2nc(-c3cccc(OC(F)(F)F)c3)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4789,Not Active,True,0.538
+CHEMBL5208490,CHEMBL5208490,OC1c2ccccc2-c2nc(-c3ccc(OC(F)(F)F)cc3)cc(-c3ccccc3)c21,50.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.6514,Active,False,0.574
+CHEMBL5542545,CHEMBL5542545,CC1(C)C(=O)N(c2ccc(C#N)c(C(F)(F)F)c2)C(=O)N1CCNc1ccc2ccncc2c1,50.0,Not Active,2024.0,O=C1CN(CCNc2ccc3ccncc3c2)C(=O)N1c1ccccc1,0.1145,Not Active,True,0.761
+CHEMBL5624712,CHEMBL5624712,N#Cc1ccc(N2C(=O)CN(CCCN3C(=O)c4ccccc4C3=O)C2=S)cc1C(F)(F)F,50.0,Not Active,2023.0,O=C1c2ccccc2C(=O)N1CCCN1CC(=O)N(c2ccccc2)C1=S,0.0548,Not Active,True,0.964
+CHEMBL5625131,CHEMBL5625131,CC1(C)C(=O)N(c2ccc(C#N)c(C(F)(F)F)c2)C(=S)N1CCCN1C(=O)c2ccccc2C1=O,50.0,Not Active,2023.0,O=C1c2ccccc2C(=O)N1CCCN1CC(=O)N(c2ccccc2)C1=S,0.0612,Not Active,True,0.897
+CHEMBL5630801,CHEMBL5630801,N#Cc1ccc(N2C(=O)CN(CCCN3CCCc4ccccc43)C2=S)cc1C(F)(F)F,50.0,Not Active,2023.0,O=C1CN(CCCN2CCCc3ccccc32)C(=S)N1c1ccccc1,0.0597,Not Active,True,0.932
+CHEMBL4742080,CHEMBL4742080,NCCCCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccc(Cl)cc12,50.29,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.0945,Not Active,True,0.742
+CHEMBL4637040,CHEMBL4637040,COC1=C(OC)C23C(=C/C1=N\OC(=O)C1CC1)C[C@H](C)[C@@]2(C)Cc1cc(OC)c(OC)c(OC)c13,50.5,Not Active,2020.0,O=C(O/N=C1/C=CC23C(=C1)CCC2Cc1ccccc13)C1CC1,0.9595,Active,False,0.844
+CHEMBL3628018,CHEMBL3628018,CCOC(=O)[C@H]1[C@H](C(=O)OCC)C12C(=O)Nc1ccc(Br)cc12,50.73,Not Active,2015.0,O=C1Nc2ccccc2C12CC2,0.9373,Active,False,0.812
+CHEMBL4528674,CHEMBL4528674,CNC(=O)c1ccc(N2C(=S)N(c3cccc(S(F)(F)(F)(F)F)c3)C(=O)C2(C)C)cc1F,51.1,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.2926,Not Active,True,0.362
+CHEMBL1834038,CHEMBL1834038,c1ccc2c(Cc3nsc(Cc4c[nH]c5ccccc45)n3)c[nH]c2c1,51.2,Not Active,2011.0,c1ccc2c(Cc3nsc(Cc4c[nH]c5ccccc45)n3)c[nH]c2c1,0.2124,Not Active,True,0.413
+CHEMBL251711,CHEMBL251711,N#Cc1ccc(Cn2cncc2CN2CCCN(C3c4ccccc4CCc4ccccc43)CC2)cc1,51.3,Not Active,2007.0,c1ccc(Cn2cncc2CN2CCCN(C3c4ccccc4CCc4ccccc43)CC2)cc1,0.6817,Active,False,0.927
+CHEMBL1210002,CHEMBL1210002,Oc1ccc(C2C/C(=N\NC(=S)N3CCCC3)c3ccc(O)cc3O2)cc1,51.7,Not Active,2010.0,S=C(N/N=C1\CC(c2ccccc2)Oc2ccccc21)N1CCCC1,0.0496,Not Active,True,0.979
+CHEMBL4874832,CHEMBL4874832,CSc1ccc(-c2nc3ccccn3c2Sc2ccccc2)cc1,52.1,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.0516,Not Active,True,0.651
+CHEMBL4454826,CHEMBL4454826,COc1c2c(c(C)c3c1C(=O)OC3)O[C@@]1(C)C[C@]3(O)OC[C@]4(C)O[C@@]5(OC)C[C@@H](OC(C)=O)[C@](C)([C@H]1C2)[C@]43O5,53.0,Not Active,2019.0,O=C1OCc2cc3c(cc21)C[C@H]1C(CC2OCC4OC5CCC1[C@@]24O5)O3,0.824,Active,False,0.286
+CHEMBL4871524,CHEMBL4871524,C[C@]12CCC(=O)C=C1C[C@@H](/C=C/C=C/C=C/[C@@H]1CC3=CC(=O)CC[C@]3(C)[C@H]3CC[C@]4(C)C(=O)CC[C@H]4[C@H]13)[C@@H]1[C@@H]2CC[C@]2(C)C(=O)CC[C@@H]12,53.6,Not Active,2021.0,O=C1C=C2C[C@@H](/C=C/C=C/C=C/[C@@H]3CC4=CC(=O)CCC4[C@H]4CCC5C(=O)CC[C@H]5[C@H]34)[C@H]3[C@@H]4CCC(=O)C4CC[C@@H]3C2CC1,0.7775,Active,False,0.38
+CHEMBL6083141,CHEMBL6083141,Cc1nc([N+](=O)[O-])c(N2CCN(CCCBr)CC2)n1Cc1ccccc1,53.7,Not Active,2024.0,c1ccc(Cn2cncc2N2CCNCC2)cc1,0.6472,Active,False,0.348
+CHEMBL3397578,CHEMBL3397578,COc1cc(-c2cc(COCc3cn(Cc4cc(C)cnc4N4CCOCC4)nn3)on2)cc(OC)c1OC,54.7,Not Active,2015.0,c1ccc(-c2cc(COCc3cn(Cc4cccnc4N4CCOCC4)nn3)on2)cc1,0.0552,Not Active,True,0.865
+CHEMBL5290699,CHEMBL5290699,CC(C)C[C@@H]1NC(=O)CNC(=O)[C@@H]2CCCN2C(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CO)NC1=O,54.9,Not Active,2021.0,O=C1CNC(=O)CNC(=O)CNC(=O)[C@@H]2CCCN2C(=O)CNC(=O)CNC(=O)CN1,0.901,Active,False,0.412
+CHEMBL3394488,CHEMBL3394488,CCN(CC)CCCNc1cc(C)nc2c3cc4ccccc4nc3nn12,56.2,Not Active,2015.0,c1ccc2nc3nn4cccnc4c3cc2c1,0.5361,Active,False,0.475
+CHEMBL4873046,CHEMBL4873046,Clc1ccc2nc(-c3ccccc3)c(Sc3ccccc3)n2c1,56.3,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.0549,Not Active,True,0.744
+CHEMBL3087068,CHEMBL3087068,C=C/C(C)=C\CC/C(C)=C/c1cc(C(=O)Nc2ccc(C)cc2)co1,56.5,Not Active,2013.0,O=C(Nc1ccccc1)c1ccoc1,0.7498,Active,False,0.261
+CHEMBL4079877,CHEMBL4079877,CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](OCCO)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)\C=C/C=C/C=C/1C,57.3,Not Active,2017.0,O=C1CCC=CCC(=O)C[C@@H](CCC2CCCCC2)OC(=O)[C@@H]2CCCCN2C(=O)C(=O)C2CCC[C@@H](CC/C=C/C=C/C=C\CCC1)O2,0.9685,Active,False,1.0
+CHEMBL1209937,CHEMBL1209937,CCCCNC(=S)N/N=C1\CC(c2ccc(O)cc2)Oc2cc(O)ccc21,57.7,Not Active,2010.0,N=C1CC(c2ccccc2)Oc2ccccc21,0.4158,Not Active,True,0.613
+CHEMBL4866877,CHEMBL4866877,Cc1ccc(-c2nc3ccc(C)cn3c2Sc2ccccc2)cc1,57.7,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.0557,Not Active,True,0.744
+CHEMBL1276573,CHEMBL1276573,CCOC(=O)Cc1csc(N(NC(=O)c2csc(-c3ccccc3)n2)C(C)=O)n1,58.14,Not Active,2010.0,O=C(NNc1nccs1)c1csc(-c2ccccc2)n1,0.6545,Active,False,0.379
+CHEMBL610497,CHEMBL610497,COc1cccc(C2(O)c3ccccc3Oc3ccccc32)c1,59.0,Not Active,2010.0,c1ccc(C2c3ccccc3Oc3ccccc32)cc1,0.1767,Not Active,True,0.623
+CHEMBL599837,CHEMBL599837,CN(C)C(=O)c1ccc2c(c1)Oc1ccccc1C2(O)c1ccccc1,59.0,Not Active,2010.0,c1ccc(C2c3ccccc3Oc3ccccc32)cc1,0.4146,Not Active,True,0.627
+CHEMBL3087060,CHEMBL3087060,C=C/C(C)=C\CC/C(C)=C/c1cc(C(=O)OC)co1,59.3,Not Active,2013.0,c1ccoc1,0.2967,Not Active,True,0.242
+CHEMBL4531214,CHEMBL4531214,COc1ccc(/C=C2\CN(Cc3cn(Cc4ccc(F)cc4)nn3)C/C(=C\c3ccc(OC)cc3)C2=O)cc1,59.4,Not Active,2016.0,O=C1/C(=C/c2ccccc2)CN(Cc2cn(Cc3ccccc3)nn2)C/C1=C\c1ccccc1,0.4817,Not Active,True,0.708
+CHEMBL3621337,CHEMBL3621337,Cc1nn2c(C=O)c(-c3ccc(F)cc3)nc2s1,59.46,Not Active,2014.0,c1ccc(-c2cn3ncsc3n2)cc1,0.6235,Active,False,0.569
+CHEMBL191757,CHEMBL191757,C=CCn1c2ccccc2c2c3c(c4cc5ccccc5cc4c21)C(=O)N(C)C3=O,59.7,Not Active,2005.0,O=C1NC(=O)c2c1c1cc3ccccc3cc1c1[nH]c3ccccc3c21,0.7652,Active,False,0.312
+CHEMBL3394485,CHEMBL3394485,Cc1cc(NCCN(C)C)n2nc3nc4ccccc4cc3c2n1,59.9,Not Active,2015.0,c1ccc2nc3nn4cccnc4c3cc2c1,0.4184,Not Active,True,0.5
+CHEMBL3087058,CHEMBL3087058,C=C/C(C)=C\CC/C(C)=C/c1cc(C(=O)O)co1,60.1,Not Active,2013.0,c1ccoc1,0.3087,Not Active,True,0.295
+CHEMBL1209936,CHEMBL1209936,CC(C)NC(=S)N/N=C1\CC(c2ccc(O)cc2)Oc2cc(O)ccc21,60.4,Not Active,2010.0,N=C1CC(c2ccccc2)Oc2ccccc21,0.2114,Not Active,True,0.679
+CHEMBL1163980,CHEMBL1163980,CCOC(=O)c1cc2cc(Nc3ncnc4cc(OCCCN5CCCC5)c(OC)cc34)ccc2s1,61.85,Not Active,2010.0,c1nc(Nc2ccc3sccc3c2)c2ccc(OCCCN3CCCC3)cc2n1,0.951,Active,False,1.0
+CHEMBL3422772,CHEMBL3422772,COc1ccc(-c2nc3ccccc3c3c2[nH]c2ccccc23)cc1,61.99,Not Active,2015.0,c1ccc(-c2nc3ccccc3c3c2[nH]c2ccccc23)cc1,0.0883,Not Active,True,0.805
+CHEMBL1210001,CHEMBL1210001,CCCN(CCC)C(=S)N/N=C1\CC(c2ccc(O)cc2)Oc2cc(O)ccc21,62.1,Not Active,2010.0,N=C1CC(c2ccccc2)Oc2ccccc21,0.3347,Not Active,True,0.684
+CHEMBL4590042,CHEMBL4590042,O=C1OCC[C@@H]1NC(=S)SCCOc1ccccc1,63.78,Not Active,2019.0,O=C1OCC[C@@H]1NC(=S)SCCOc1ccccc1,0.1353,Not Active,True,0.709
+CHEMBL4545843,CHEMBL4545843,C=CCc1ccc(OCCSC(=S)N[C@H]2CCOC2=O)c(OC)c1,64.0,Not Active,2019.0,O=C1OCC[C@@H]1NC(=S)SCCOc1ccccc1,0.4906,Not Active,True,0.565
+CHEMBL4465917,CHEMBL4465917,Cc1ccc(C(C)C)c(OCCSC(=S)N[C@H]2CCOC2=O)c1,64.0,Not Active,2019.0,O=C1OCC[C@@H]1NC(=S)SCCOc1ccccc1,0.2898,Not Active,True,0.576
+CHEMBL4447460,CHEMBL4447460,O=C1OCC[C@@H]1NC(=S)SCCOc1ccc(Cl)cc1,64.0,Not Active,2019.0,O=C1OCC[C@@H]1NC(=S)SCCOc1ccccc1,0.1597,Not Active,True,0.6
+CHEMBL4582348,CHEMBL4582348,O=C1OCC[C@@H]1NC(=S)SCCOc1cccc2ccccc12,64.0,Not Active,2019.0,O=C1OCC[C@@H]1NC(=S)SCCOc1cccc2ccccc12,0.2313,Not Active,True,0.707
+CHEMBL4470769,CHEMBL4470769,CCCCCCCCCCSC(=S)N[C@H]1CCOC1=O,64.0,Not Active,2019.0,O=C1CCCO1,0.2811,Not Active,True,0.483
+CHEMBL4532191,CHEMBL4532191,CC(O)(CSc1ccc(OC(F)(F)F)cc1)C(=O)Nc1ccc(C#N)c(C(F)(F)F)c1,64.01,Not Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.1439,Not Active,True,0.694
+CHEMBL1651671,CHEMBL1651671,O=C(O)Cn1cnc2c(Nc3ccc(F)cc3)nc(NCc3ccc(C4CCCCC4)cc3)nc21,65.1,Not Active,2011.0,c1ccc(Nc2nc(NCc3ccc(C4CCCCC4)cc3)nc3[nH]cnc23)cc1,0.4775,Not Active,True,0.706
+CHEMBL3397568,CHEMBL3397568,COc1cc(COCc2cn(Cc3cc(C)cnc3N3CCOCC3)nn2)cc(OC)c1OC,66.7,Not Active,2015.0,c1ccc(COCc2cn(Cc3cccnc3N3CCOCC3)nn2)cc1,0.1376,Not Active,True,0.736
+CHEMBL356843,CHEMBL356843,Cc1cc(/C=C/c2ccc(O)cc2)on1,67.2,Not Active,2015.0,C(=C\c1ccno1)/c1ccccc1,0.7421,Active,False,0.528
+CHEMBL3394487,CHEMBL3394487,Cc1cc(NCCCN(C)C)n2nc3nc4ccccc4cc3c2n1,67.3,Not Active,2015.0,c1ccc2nc3nn4cccnc4c3cc2c1,0.4877,Not Active,True,0.483
+CHEMBL4857859,CHEMBL4857859,CS(=O)(=O)c1ccc(-c2nc3ccccn3c2Sc2ccccc2)cc1,67.8,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.3436,Not Active,True,0.583
+CHEMBL1651674,CHEMBL1651674,O=C(O)Cn1cnc2c(NC3CCCC3)nc(NCc3ccc(C4CCCCC4)cc3)nc21,68.6,Not Active,2011.0,c1nc2c(NC3CCCC3)nc(NCc3ccc(C4CCCCC4)cc3)nc2[nH]1,0.1705,Not Active,True,0.774
+CHEMBL4160003,CHEMBL4160003,CCN(CC)CCCOc1cc2ncnc(Nc3ccc(C#N)cc3)c2cc1OC,68.94,Not Active,2017.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.1067,Not Active,True,0.731
+CHEMBL4584644,CHEMBL4584644,CC(O)(CSc1ccc(OC(F)(F)F)cc1)C(=O)Nc1ccc([N+](=O)[O-])cc1C(F)(F)F,69.59,Not Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.2939,Not Active,True,0.754
+CHEMBL3397570,CHEMBL3397570,COc1cc(COCc2cn(Cc3cc(-c4ccccc4)cnc3N3CCOCC3)nn2)cc(OC)c1OC,70.3,Not Active,2015.0,c1ccc(COCc2cn(Cc3cc(-c4ccccc4)cnc3N3CCOCC3)nn2)cc1,0.1117,Not Active,True,0.797
+CHEMBL4520516,CHEMBL4520516,COc1c2c(c(C)c3c1C(=O)OC3)O[C@@]1(C)C[C@]3(O)OC[C@]4(C)O[C@@]5(OC)CC[C@](C)([C@H]1C2)[C@]43O5,73.0,Not Active,2019.0,O=C1OCc2cc3c(cc21)C[C@H]1C(CC2OCC4OC5CCC1[C@@]24O5)O3,0.7739,Active,False,0.291
+CHEMBL1209935,CHEMBL1209935,CCCNC(=S)N/N=C1\CC(c2ccc(O)cc2)Oc2cc(O)ccc21,74.7,Not Active,2010.0,N=C1CC(c2ccccc2)Oc2ccccc21,0.3289,Not Active,True,0.633
+CHEMBL3115667,CHEMBL3115667,CN1CCN(c2ccc(Nc3ncc4cc(S(=O)(=O)Cc5ccc(Cl)cc5)c(=O)n(C5CCCC5)c4n3)cc2)CC1,75.0,Not Active,2014.0,O=c1c(S(=O)(=O)Cc2ccccc2)cc2cnc(Nc3ccc(N4CCNCC4)cc3)nc2n1C1CCCC1,0.9403,Active,False,0.768
+CHEMBL3115665,CHEMBL3115665,CN1CCN(c2ccc(Nc3ncc4cc(S(=O)(=O)c5ccccc5)c(=O)n(C5CCCC5)c4n3)cc2)CC1,75.0,Not Active,2014.0,O=c1c(S(=O)(=O)c2ccccc2)cc2cnc(Nc3ccc(N4CCNCC4)cc3)nc2n1C1CCCC1,0.969,Active,False,0.815
+CHEMBL2417876,CHEMBL2417876,COc1cc2ncnc(Nc3ccc(N(CCCl)CCCl)cc3)c2cc1O,75.19,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.7022,Active,False,0.48
+CHEMBL1651691,CHEMBL1651691,O=C(O)Cn1cnc2c(N3CCOCC3)nc(NC(=O)C3CCCCC3)nc21,75.4,Not Active,2011.0,O=C(Nc1nc(N2CCOCC2)c2nc[nH]c2n1)C1CCCCC1,0.522,Active,False,0.423
+CHEMBL4852797,CHEMBL4852797,N#Cc1ccc(-c2nc3ccccn3c2Sc2ccccc2)cc1,76.5,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.059,Not Active,True,0.609
+CHEMBL4871031,CHEMBL4871031,Clc1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,76.7,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.0607,Not Active,True,0.614
+CHEMBL4858335,CHEMBL4858335,COc1ccc(-c2nc3ccccn3c2Sc2ccccc2)cc1,76.8,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.1175,Not Active,True,0.622
+CHEMBL1253686,CHEMBL1253686,c1ccc2c(-c3nnc(-c4ccncc4)s3)c[nH]c2c1,77.0,Not Active,2010.0,c1ccc2c(-c3nnc(-c4ccncc4)s3)c[nH]c2c1,0.0398,Not Active,True,0.806
+CHEMBL3397575,CHEMBL3397575,COc1cc(-c2cc(COCc3cn(Cc4cc(-c5ccccc5)cnc4Cl)nn3)on2)cc(OC)c1OC,78.5,Not Active,2015.0,c1ccc(-c2cncc(Cn3cc(COCc4cc(-c5ccccc5)no4)nn3)c2)cc1,0.1931,Not Active,True,0.763
+CHEMBL228760,CHEMBL228760,c1ccc2c(CN3CC4CCC(C3)N4Cc3cccc4ccccc34)cccc2c1,80.0,Not Active,2007.0,c1ccc2c(CN3CC4CCC(C3)N4Cc3cccc4ccccc34)cccc2c1,0.4748,Not Active,True,0.541
+CHEMBL4864201,CHEMBL4864201,Cc1ccc(-c2nc3ccccn3c2Sc2ccccc2)cc1,83.3,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.0476,Not Active,True,0.667
+CHEMBL4751937,CHEMBL4751937,CCCCS(=O)(=O)Nc1ccc2c(c1)N1C(=S)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=O)C1CC2,83.9,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1559,Not Active,True,0.723
+CHEMBL4868424,CHEMBL4868424,CCc1ccc(-c2nc3ccccn3c2Sc2ccccc2)cc1,84.5,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.0838,Not Active,True,0.609
+CHEMBL228761,CHEMBL228761,O=C1C2CCC(N2)C(=O)N1Cc1ccccc1,87.0,Not Active,2007.0,O=C1C2CCC(N2)C(=O)N1Cc1ccccc1,0.2912,Not Active,True,0.459
+CHEMBL454354,CHEMBL454354,CC1(C)CCC[C@@]2(C)C1=C[C@H]1C(=O)O[C@H](c3ccccc3)[C@H]12,87.61,Not Active,2008.0,O=C1O[C@H](c2ccccc2)[C@H]2C3CCCCC3=C[C@@H]12,0.0852,Not Active,True,0.688
+CHEMBL4794414,CHEMBL4794414,CCCC(=O)Nc1ccc2c(c1)CCC1C(=O)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=S)N21,89.7,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1276,Not Active,True,0.722
+CHEMBL4797257,CHEMBL4797257,CCCCS(=O)(=O)Nc1ccc2c(c1)CCC1C(=O)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=S)N21,90.1,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1446,Not Active,True,0.732
+CHEMBL4783690,CHEMBL4783690,CCOC(=O)Nc1ccc2c(c1)N1C(=S)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=O)C1CC2,90.3,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1538,Not Active,True,0.72
+CHEMBL4869486,CHEMBL4869486,Clc1ccc(Sc2c(-c3cccs3)nc3ccccn23)cc1,92.3,Not Active,2021.0,c1ccc(Sc2c(-c3cccs3)nc3ccccn23)cc1,0.1121,Not Active,True,0.551
+CHEMBL4858272,CHEMBL4858272,Cc1ccc2nc(-c3ccc(Cl)cc3)c(Sc3ccccc3)n2c1,95.1,Not Active,2021.0,c1ccc(Sc2c(-c3ccccc3)nc3ccccn23)cc1,0.0821,Not Active,True,0.659
+CHEMBL4746330,CHEMBL4746330,CCCC(=O)Nc1ccc2c(c1)N1C(=S)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=O)C1CC2,97.8,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1226,Not Active,True,0.712
+CHEMBL3039746,CHEMBL3039746,COc1cc2ncnc(Nc3ccccc3N(CCCl)CCCl)c2cc1OC(C)=O,99.41,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.7558,Active,False,0.412
+CHEMBL251295,CHEMBL251295,N#Cc1ccc(Cn2cncc2CN[C@H](CC(=O)N[C@@H](Cc2ccccc2)C(N)=O)Cc2ccccc2)cc1,100.0,Not Active,2007.0,O=C(C[C@H](Cc1ccccc1)NCc1cncn1Cc1ccccc1)NCCc1ccccc1,0.5377,Active,False,0.475
+CHEMBL509436,CHEMBL509436,Cc1ccc([C@H]2OC(=O)[C@@H]3C=C4C(C)(C)CCC[C@]4(C)[C@H]23)cc1,100.0,Not Active,2008.0,O=C1O[C@H](c2ccccc2)[C@H]2C3CCCCC3=C[C@@H]12,0.111,Not Active,True,0.66
+CHEMBL530338,CHEMBL530338,COc1ccc([C@H]2OC(=O)[C@@H]3C=C4C(C)(C)CCC[C@]4(C)[C@H]23)cc1,100.0,Not Active,2008.0,O=C1O[C@H](c2ccccc2)[C@H]2C3CCCCC3=C[C@@H]12,0.1453,Not Active,True,0.623
+CHEMBL520558,CHEMBL520558,CC1(C)CCC[C@@]2(C)C1=C[C@H]1C(=O)O[C@H](c3ccc(C#N)cc3)[C@H]12,100.0,Not Active,2008.0,O=C1O[C@H](c2ccccc2)[C@H]2C3CCCCC3=C[C@@H]12,0.1864,Not Active,True,0.611
+CHEMBL487651,CHEMBL487651,CC1(C)CCC[C@@]2(C)C1=C[C@H]1C(=O)O[C@H](c3ccc(Br)cc3)[C@H]12,100.0,Not Active,2008.0,O=C1O[C@H](c2ccccc2)[C@H]2C3CCCCC3=C[C@@H]12,0.1364,Not Active,True,0.647
+CHEMBL448075,CHEMBL448075,CC1(C)CCC[C@@]2(C)C1=C[C@H]1C(=O)O[C@H](c3ccc(Cl)cc3)[C@H]12,100.0,Not Active,2008.0,O=C1O[C@H](c2ccccc2)[C@H]2C3CCCCC3=C[C@@H]12,0.1058,Not Active,True,0.647
+CHEMBL454609,CHEMBL454609,CC1(C)CCC[C@@]2(C)C1=C[C@H]1C(=O)O[C@H](c3ccc(F)cc3)[C@H]12,100.0,Not Active,2008.0,O=C1O[C@H](c2ccccc2)[C@H]2C3CCCCC3=C[C@@H]12,0.108,Not Active,True,0.647
+CHEMBL585975,CHEMBL585975,Clc1ccc(-c2cc(-c3ccsc3)nc(-c3cccs3)c2)o1,100.0,Not Active,2010.0,c1coc(-c2cc(-c3ccsc3)nc(-c3cccs3)c2)c1,0.1271,Not Active,True,0.805
+CHEMBL590138,CHEMBL590138,Cc1ccsc1-c1cc(-c2ccco2)cc(-c2ccsc2)n1,100.0,Not Active,2010.0,c1coc(-c2cc(-c3ccsc3)nc(-c3cccs3)c2)c1,0.0985,Not Active,True,0.805
+CHEMBL1163749,CHEMBL1163749,CCOC(=O)c1cc2cc(Nc3ncnc4cc(OCCCN5CCC(C)CC5)c(OC)cc34)ccc2s1,100.0,Not Active,2010.0,c1nc(Nc2ccc3sccc3c2)c2ccc(OCCCN3CCCCC3)cc2n1,0.9685,Active,False,1.0
+CHEMBL1824203,CHEMBL1824203,CC(C)=CC[C@@H](OC(=O)CC(C)(O)c1ccccc1)C1=CC(=O)c2c(O)ccc(O)c2C1=O,100.0,Not Active,2011.0,O=C(CCc1ccccc1)OCC1=CC(=O)c2ccccc2C1=O,0.1078,Not Active,True,0.741
+CHEMBL1824208,CHEMBL1824208,CC(C)=CC[C@@H](OC(=O)c1ccco1)C1=CC(=O)c2c(O)ccc(O)c2C1=O,100.0,Not Active,2011.0,O=C(OCC1=CC(=O)c2ccccc2C1=O)c1ccco1,0.4332,Not Active,True,0.712
+CHEMBL3040909,CHEMBL3040909,COCCOc1cc2ncnc(Nc3ccc(N(CCCl)CCCl)cc3)c2cc1OCCOC,100.0,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.5951,Active,False,0.466
+CHEMBL3040850,CHEMBL3040850,COCCOc1cc2ncnc(Nc3cccc(N(CCCl)CCCl)c3)c2cc1OCCOC,100.0,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.6337,Active,False,0.481
+CHEMBL3040794,CHEMBL3040794,COCCOc1cc2ncnc(Nc3ccccc3N(CCCl)CCCl)c2cc1OCCOC,100.0,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.6596,Active,False,0.44
+CHEMBL3039689,CHEMBL3039689,COc1cc2ncnc(Nc3ccc(N(CCCl)CCCl)cc3)c2cc1OC,100.0,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.525,Active,False,0.507
+CHEMBL3039688,CHEMBL3039688,COc1cc2ncnc(Nc3cccc(N(CCCl)CCCl)c3)c2cc1OC,100.0,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.5882,Active,False,0.528
+CHEMBL3040816,CHEMBL3040816,COc1cc2ncnc(Nc3ccccc3N(CCCl)CCCl)c2cc1OC,100.0,Not Active,2013.0,c1ccc(Nc2ncnc3ccccc23)cc1,0.6165,Active,False,0.465
+CHEMBL3098168,CHEMBL3098168,COc1c(C)c2c(c(O)c1C/C=C(\C)CCC(=O)N[C@H](Cc1c[nH]c3ccccc13)C(=O)O)C(=O)OC2,100.0,Not Active,2014.0,O=C(CCC=CCc1ccc2c(c1)C(=O)OC2)NCCc1c[nH]c2ccccc12,0.0384,Not Active,True,0.893
+CHEMBL3098165,CHEMBL3098165,COc1c(C)c2c(c(O)c1C/C=C(\C)CCC(=O)N[C@@H](Cc1c[nH]c3ccccc13)C(=O)O)C(=O)OC2,100.0,Not Active,2014.0,O=C(CCC=CCc1ccc2c(c1)C(=O)OC2)NCCc1c[nH]c2ccccc12,0.0384,Not Active,True,0.893
+CHEMBL3098182,CHEMBL3098182,COc1c(C)c2c(c(O)c1C/C=C(\C)CCC(=O)NC[C@H]1O[C@@H](n3cnc4c(N)ncnc43)[C@H](O)[C@@H]1O)C(=O)OC2,100.0,Not Active,2014.0,O=C(CCC=CCc1ccc2c(c1)C(=O)OC2)NC[C@@H]1CC[C@H](n2cnc3cncnc32)O1,0.1366,Not Active,True,0.952
+CHEMBL3115680,CHEMBL3115680,N#Cc1cc2cnc(N3CCN(c4ccc(C(F)(F)F)cn4)CC3)nc2n(C2CCCC2)c1=O,100.0,Not Active,2014.0,O=c1ccc2cnc(N3CCN(c4ccccn4)CC3)nc2n1C1CCCC1,0.8507,Active,False,0.542
+CHEMBL3287779,CHEMBL3287779,C=CCn1nc(-n2cc(COc3cc(C(F)(F)F)nc(N)n3)nn2)c2ccc(C(F)(F)F)nc21,100.0,Not Active,2014.0,c1cnc2[nH]nc(-n3cc(COc4ccncn4)nn3)c2c1,0.4683,Not Active,True,0.653
+CHEMBL3343407,CHEMBL3343407,CC1(C)O[C@H]2[C@@H]([C@H]3COC(C)(C)O3)O[P@](=O)(c3ccccc3)[C@@H](O)[C@H]2O1,100.0,Not Active,2014.0,O=[P@@]1(c2ccccc2)C[C@H]2OCO[C@H]2[C@@H]([C@H]2COCO2)O1,0.0336,Not Active,True,0.692
+CHEMBL3343408,CHEMBL3343408,CC1(C)O[C@H]2[C@@H]([C@H]3COC(C)(C)O3)O[P@@](=O)(c3ccccc3)[C@@H](O)[C@H]2O1,100.0,Not Active,2014.0,O=[P@]1(c2ccccc2)C[C@H]2OCO[C@H]2[C@@H]([C@H]2COCO2)O1,0.0336,Not Active,True,0.692
+CHEMBL3343409,CHEMBL3343409,CC1(C)O[C@@H]2[C@H](O1)[C@@H](O)[P@@](=O)(c1ccccc1)O[C@@H]2[C@H]1COC(C)(C)O1,100.0,Not Active,2014.0,O=[P@@]1(c2ccccc2)C[C@H]2OCO[C@H]2[C@@H]([C@H]2COCO2)O1,0.0336,Not Active,True,0.692
+CHEMBL3343412,CHEMBL3343412,CC(=O)O[C@H]1[C@H]2OC(C)(C)O[C@H]2[C@@H]([C@H]2COC(C)(C)O2)O[P@]1(=O)c1ccccc1,100.0,Not Active,2014.0,O=[P@@]1(c2ccccc2)C[C@H]2OCO[C@H]2[C@@H]([C@H]2COCO2)O1,0.0312,Not Active,True,0.846
+CHEMBL3343414,CHEMBL3343414,CC1(C)O[C@H]2[C@@H]([C@H]3COC(C)(C)O3)O[P@](=O)(c3ccccc3)[C@@H](OS(C)(=O)=O)[C@H]2O1,100.0,Not Active,2014.0,O=[P@@]1(c2ccccc2)C[C@H]2OCO[C@H]2[C@@H]([C@H]2COCO2)O1,0.061,Not Active,True,0.786
+CHEMBL3341777,CHEMBL3341777,CC1(C)O[C@@H]2[C@H](O1)[C@@H](Nc1ccc3ccccc3c1)[P@](=O)(c1ccccc1)O[C@@H]2[C@H]1COC(C)(C)O1,100.0,Not Active,2014.0,O=[P@@]1(c2ccccc2)O[C@H]([C@H]2COCO2)[C@@H]2OCO[C@@H]2[C@H]1Nc1ccc2ccccc2c1,0.1524,Not Active,True,0.8
+CHEMBL3343646,CHEMBL3343646,CC1(C)O[C@@H]2[C@H](O1)[C@@H](N)[P@](=O)(c1ccccc1)O[C@@H]2[C@H]1COC(C)(C)O1,100.0,Not Active,2014.0,O=[P@]1(c2ccccc2)C[C@H]2OCO[C@H]2[C@@H]([C@H]2COCO2)O1,0.0613,Not Active,True,0.692
+CHEMBL3393782,CHEMBL3393782,Cc1nc(C(=O)N[C@@H](CCCNC(N)=O)C(=O)N[C@H](CC(=O)N(C)[C@@H](Cc2ccccc2)C(N)=O)CC(C)C)nn1-c1cc(Cl)cc(Cl)c1,100.0,Not Active,2015.0,O=C(CCNC(=O)CNC(=O)c1ncn(-c2ccccc2)n1)NCCc1ccccc1,0.3122,Not Active,True,0.775
+CHEMBL3402169,CHEMBL3402169,COc1ccc(/C=C/c2cc(C)no2)cc1OC,100.0,Not Active,2015.0,C(=C\c1ccno1)/c1ccccc1,0.6199,Active,False,0.439
+CHEMBL3402170,CHEMBL3402170,COc1ccc(/C=C/c2cc(C)no2)cc1,100.0,Not Active,2015.0,C(=C\c1ccno1)/c1ccccc1,0.5973,Active,False,0.525
+CHEMBL3621339,CHEMBL3621339,CC(=O)c1c(-c2ccc(F)cc2)nc2sc(C)nn12,100.0,Not Active,2014.0,c1ccc(-c2cn3ncsc3n2)cc1,0.5986,Active,False,0.492
+CHEMBL3621338,CHEMBL3621338,COc1ccc(-c2nc3sc(C)nn3c2C(C)=O)cc1,100.0,Not Active,2014.0,c1ccc(-c2cn3ncsc3n2)cc1,0.6329,Active,False,0.525
+CHEMBL4062037,CHEMBL4062037,CCOc1ccc(C2Oc3cc(-c4oc5cc(O)cc(O)c5c(=O)c4O)ccc3OC2CO)cc1OC,100.0,Not Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.5577,Active,False,0.506
+CHEMBL4091557,CHEMBL4091557,CCOc1ccc(C2Oc3cc(-c4oc5cc(O)cc(OCC)c5c(=O)c4O)ccc3OC2CO)cc1OC,100.0,Not Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.7531,Active,False,0.488
+CHEMBL1369953,CHEMBL1369953,Nc1[nH]nc2nc3ccccc3cc12,100.0,Not Active,2018.0,c1ccc2nc3n[nH]cc3cc2c1,0.0746,Not Active,True,0.413
+CHEMBL1613444,CHEMBL1613444,Cc1cc2cc3c(N)[nH]nc3nc2cc1C,100.0,Not Active,2018.0,c1ccc2nc3n[nH]cc3cc2c1,0.1777,Not Active,True,0.395
+CHEMBL4278955,CHEMBL4278955,O=C(Nc1ccccc1C(F)(F)F)c1ccc([S+]([O-])c2ccc(O)cc2)cc1,100.0,Not Active,2017.0,O=C(Nc1ccccc1)c1ccc([SH+]c2ccccc2)cc1,0.4684,Not Active,True,0.34
+CHEMBL4565594,CHEMBL4565594,O=[N+]([O-])c1ccc(COc2ccc(Nc3ncnc4cc5c(cc34)OCCOCCOCCOCCO5)cc2)cc1,100.0,Not Active,2019.0,c1ccc(COc2ccc(Nc3ncnc4cc5c(cc34)OCCOCCOCCOCCO5)cc2)cc1,0.0576,Not Active,True,1.0
+CHEMBL4456578,CHEMBL4456578,CC1(C)C(=O)N(c2ccc([N+](=O)[O-])c(C(F)(F)F)c2)C(=S)N1c1ccc(S(F)(F)(F)(F)F)cc1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.1376,Not Active,True,0.593
+CHEMBL4441685,CHEMBL4441685,CC1(C)C(=O)N(c2ccc([N+](=O)[O-])c(C(F)(F)F)c2)C(=S)N1c1cccc(S(F)(F)(F)(F)F)c1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.1725,Not Active,True,0.635
+CHEMBL4526800,CHEMBL4526800,CC1(C)C(=O)N(c2ccc(C#N)c(C(F)(F)F)c2)C(=S)N1c1cccc(S(F)(F)(F)(F)F)c1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.0627,Not Active,True,0.565
+CHEMBL4436356,CHEMBL4436356,CC1(C)C(=O)N(c2ccc(C#N)cc2C(F)(F)F)C(=S)N1c1cccc(S(F)(F)(F)(F)F)c1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.1091,Not Active,True,0.594
+CHEMBL4517068,CHEMBL4517068,CC1(C)C(=O)N(c2ccc([N+](=O)[O-])cc2C(F)(F)F)C(=S)N1c1ccc(S(F)(F)(F)(F)F)cc1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.1563,Not Active,True,0.6
+CHEMBL4586170,CHEMBL4586170,CC1(C)C(=O)N(c2ccc([N+](=O)[O-])cc2C(F)(F)F)C(=S)N1c1cccc(S(F)(F)(F)(F)F)c1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.2002,Not Active,True,0.594
+CHEMBL4553610,CHEMBL4553610,CC1(C)C(=O)N(c2ccc(S(F)(F)(F)(F)F)cc2)C(=S)N1c1ccc(C(F)(F)F)cc1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.0914,Not Active,True,0.5
+CHEMBL4551097,CHEMBL4551097,CC1(C)C(=O)N(c2ccc(S(F)(F)(F)(F)F)cc2)C(=S)N1c1cccc(C(F)(F)F)c1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.0805,Not Active,True,0.627
+CHEMBL4540892,CHEMBL4540892,CC1(C)C(=O)N(c2cccc(S(F)(F)(F)(F)F)c2)C(=S)N1c1cccc(C(F)(F)F)c1,100.0,Not Active,2019.0,O=C1CN(c2ccccc2)C(=S)N1c1ccccc1,0.102,Not Active,True,0.633
+CHEMBL4455051,CHEMBL4455051,C/C=C(\C)C(=O)O[C@@H]1[C@]2(OC(=O)C3CC3)C=C3C4=CC(=O)O[C@@H](c5ccoc5)[C@]4(C)CC[C@@H]3[C@@]3(C)[C@H](C[C@]1(C)[C@H]3[C@@H](OC(=O)C1CC1)C(=O)OC)O2,100.0,Not Active,2019.0,O=C1C=C2C3=C[C@@]4(OC(=O)C5CC5)CC5C[C@H](O4)C([C@@H]5COC(=O)C4CC4)[C@H]3CCC2[C@H](c2ccoc2)O1,0.0343,Not Active,True,0.919
+CHEMBL4549796,CHEMBL4549796,CC(O)(CSc1ccc(F)c(F)c1)C(=O)Nc1ccc([N+](=O)[O-])cc1C(F)(F)F,100.0,Not Active,2016.0,O=C(CCSc1ccccc1)Nc1ccccc1,0.2628,Not Active,True,0.667
+CHEMBL4593765,CHEMBL4593765,CC(O)(COc1ccc(C(F)(F)F)cn1)C(=O)Nc1ccc(C#N)c(C(F)(F)F)c1,100.0,Not Active,2016.0,O=C(CCOc1ccccn1)Nc1ccccc1,0.2536,Not Active,True,0.698
+CHEMBL4520829,CHEMBL4520829,CC(O)(COc1ccc(C(F)(F)F)cn1)C(=O)Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1,100.0,Not Active,2016.0,O=C(CCOc1ccccn1)Nc1ccccc1,0.917,Active,False,0.651
+CHEMBL4518330,CHEMBL4518330,CC(O)(COc1ccc(C(F)(F)F)cn1)C(=O)Nc1ccc(C#N)cc1C(F)(F)F,100.0,Not Active,2016.0,O=C(CCOc1ccccn1)Nc1ccccc1,0.1239,Not Active,True,0.719
+CHEMBL4758914,CHEMBL4758914,COc1ccc(/C=C/c2nc(NCCN3CCOCC3)c3ccccc3n2)cc1OC,100.0,Not Active,2020.0,C(=C\c1nc(NCCN2CCOCC2)c2ccccc2n1)/c1ccccc1,0.0426,Not Active,True,0.831
+CHEMBL4760341,CHEMBL4760341,O=[N+]([O-])c1ccc(/C=C/c2nc(NCCN3CCOCC3)c3ccccc3n2)cc1,100.0,Not Active,2020.0,C(=C\c1nc(NCCN2CCOCC2)c2ccccc2n1)/c1ccccc1,0.0671,Not Active,True,0.828
+CHEMBL4784527,CHEMBL4784527,CN(C)CCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccccc12,100.0,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.0868,Not Active,True,0.689
+CHEMBL4758693,CHEMBL4758693,CC(C)N(CCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccccc12)C(C)C,100.0,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.065,Not Active,True,0.656
+CHEMBL4791778,CHEMBL4791778,CCN(CC)CCCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccccc12,100.0,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.1214,Not Active,True,0.694
+CHEMBL4780062,CHEMBL4780062,NCCCCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccccc12,100.0,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.1329,Not Active,True,0.705
+CHEMBL4791303,CHEMBL4791303,COc1ccc(/C=C/c2nc(NCCN3CCOCC3)c3cc(Cl)ccc3n2)cc1OC,100.0,Not Active,2020.0,C(=C\c1nc(NCCN2CCOCC2)c2ccccc2n1)/c1ccccc1,0.068,Not Active,True,0.716
+CHEMBL4794711,CHEMBL4794711,O=[N+]([O-])c1ccc(/C=C/c2nc(NCCN3CCOCC3)c3cc(Cl)ccc3n2)cc1,100.0,Not Active,2020.0,C(=C\c1nc(NCCN2CCOCC2)c2ccccc2n1)/c1ccccc1,0.0703,Not Active,True,0.839
+CHEMBL4763749,CHEMBL4763749,CN(C)CCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccc(Cl)cc12,100.0,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.1176,Not Active,True,0.714
+CHEMBL4747445,CHEMBL4747445,CN(C)CCCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccc(Cl)cc12,100.0,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.1459,Not Active,True,0.71
+CHEMBL4795350,CHEMBL4795350,CCN(CC)CCCNc1nc(/C=C/c2ccc3c(c2)OCO3)nc2ccc(Cl)cc12,100.0,Not Active,2020.0,C(=C\c1ncc2ccccc2n1)/c1ccc2c(c1)OCO2,0.252,Not Active,True,0.708
+CHEMBL4747326,CHEMBL4747326,CC(=O)Nc1ccc2c(c1)N1C(=S)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=O)C1CC2,100.0,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1283,Not Active,True,0.689
+CHEMBL4749354,CHEMBL4749354,CCC(=O)Nc1ccc2c(c1)N1C(=S)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=O)C1CC2,100.0,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1233,Not Active,True,0.718
+CHEMBL4751661,CHEMBL4751661,CS(=O)(=O)Nc1ccc2c(c1)N1C(=S)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=O)C1CC2,100.0,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1797,Not Active,True,0.693
+CHEMBL4761470,CHEMBL4761470,CC(=O)Nc1ccc2c(c1)CCC1C(=O)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=S)N21,100.0,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1343,Not Active,True,0.699
+CHEMBL4795696,CHEMBL4795696,CCC(=O)Nc1ccc2c(c1)CCC1C(=O)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=S)N21,100.0,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1286,Not Active,True,0.727
+CHEMBL4789359,CHEMBL4789359,CS(=O)(=O)Nc1ccc2c(c1)CCC1C(=O)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=S)N21,100.0,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1853,Not Active,True,0.716
+CHEMBL4783767,CHEMBL4783767,CCOC(=O)Nc1ccc2c(c1)CCC1C(=O)N(c3cnc(C#N)c(C(F)(F)F)c3)C(=S)N21,100.0,Not Active,2020.0,O=C1C2CCc3ccccc3N2C(=S)N1c1cccnc1,0.1593,Not Active,True,0.728
+CHEMBL6167140,CHEMBL6167140,Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)CCCCCCCOc2cc(O)ccc2/C=C/C2=CC(=C(C#N)C#N)c3cc(O)ccc3O2)C(C)(C)C)cc1,100.0,Not Active,2024.0,C=C1C=C(/C=C/c2ccccc2OCCCCCCCC(=O)NCC(=O)N2CCC[C@H]2C(=O)NCc2ccc(-c3cncs3)cc2)Oc2ccccc21,0.046,Not Active,True,1.0
+CHEMBL6159805,CHEMBL6159805,Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)CCCCCCCCCOc2cc(O)ccc2/C=C/C2=CC(=C(C#N)C#N)c3cc(O)ccc3O2)C(C)(C)C)cc1,100.0,Not Active,2024.0,C=C1C=C(/C=C/c2ccccc2OCCCCCCCCCC(=O)NCC(=O)N2CCC[C@H]2C(=O)NCc2ccc(-c3cncs3)cc2)Oc2ccccc21,0.046,Not Active,True,1.0
+CHEMBL1795414,CHEMBL1795414,COc1ccc(-c2nc(-c3cc(OC)c(OC)c(OC)c3)no2)cc1,100.1,Not Active,2011.0,c1ccc(-c2noc(-c3ccccc3)n2)cc1,0.2816,Not Active,True,0.596
+CHEMBL4094807,CHEMBL4094807,N#Cc1ccc(N2C(=O)C3Cc4ccc(C(=O)NC5CCCCC5)cc4N3C2=S)cc1C(F)(F)F,100.6,Not Active,2017.0,O=C(NC1CCCCC1)c1ccc2c(c1)N1C(=S)N(c3ccccc3)C(=O)C1C2,0.062,Not Active,True,0.794
+CHEMBL1798013,CHEMBL1798013,CCCCOc1cc(-c2noc(C3CCN(C(=O)OC(C)(C)C)CC3)n2)ccc1OC,101.7,Not Active,2011.0,c1ccc(-c2noc(C3CCNCC3)n2)cc1,0.2614,Not Active,True,0.735
+CHEMBL4070662,CHEMBL4070662,COc1ccc(C2Oc3cc(-c4oc5cc(O)cc(OC)c5c(=O)c4O)ccc3OC2CO)cc1OC,103.76,Not Active,2017.0,O=c1cc(-c2ccc3c(c2)OC(c2ccccc2)CO3)oc2ccccc12,0.5306,Active,False,0.548
+CHEMBL1795417,CHEMBL1795417,COc1ccc(-c2noc(C3CCNCC3)n2)cc1OC,108.2,Not Active,2011.0,c1ccc(-c2noc(C3CCNCC3)n2)cc1,0.2925,Not Active,True,0.83
+CHEMBL1795421,CHEMBL1795421,COc1cc(-c2noc(C3CCNCC3)n2)cc(OC)c1OC,112.4,Not Active,2011.0,c1ccc(-c2noc(C3CCNCC3)n2)cc1,0.5,Active,False,0.654
+CHEMBL214292,CHEMBL214292,C/C1=C\[C@H]2OC(=O)[C@@H](CN3CCN(c4ccc(O)cc4)CC3)[C@@H]2CC/C(C)=C/CC1,120.8,Not Active,2006.0,O=C1O[C@@H]2C=CCC/C=C/CC[C@H]2[C@@H]1CN1CCN(c2ccccc2)CC1,0.2039,Not Active,True,0.719
+CHEMBL202721,CHEMBL202721,COc1cc2c(Nc3ccc(NC(=O)c4ccccc4)cc3)ncnc2cc1OCCCN1CCOCC1,125.2795,Not Active,,O=C(Nc1ccc(Nc2ncnc3cc(OCCCN4CCOCC4)ccc23)cc1)c1ccccc1,0.4528,Not Active,True,0.694
+CHEMBL3237725,CHEMBL3237725,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(-c2ccc([N+](=O)[O-])cc2)nn1)C(F)(F)F,150.0,Not Active,2014.0,C1=CC(OCc2cn(-c3ccccc3)nn2)Oc2ccccc21,0.161,Not Active,True,0.671
+CHEMBL3237726,CHEMBL3237726,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(-c2ccccc2)nn1)C(F)(F)F,150.0,Not Active,2014.0,C1=CC(OCc2cn(-c3ccccc3)nn2)Oc2ccccc21,0.1053,Not Active,True,0.721
+CHEMBL3237728,CHEMBL3237728,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(-c2cccc(C(F)(F)F)c2)nn1)C(F)(F)F,150.0,Not Active,2014.0,C1=CC(OCc2cn(-c3ccccc3)nn2)Oc2ccccc21,0.1071,Not Active,True,0.653
+CHEMBL3237731,CHEMBL3237731,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(-c2cccc(OC)c2)nn1)C(F)(F)F,150.0,Not Active,2014.0,C1=CC(OCc2cn(-c3ccccc3)nn2)Oc2ccccc21,0.1568,Not Active,True,0.676
+CHEMBL3237733,CHEMBL3237733,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(CC(=O)Nc2ccc(C)cc2)nn1)C(F)(F)F,150.0,Not Active,2014.0,O=C(Cn1cc(COC2C=Cc3ccccc3O2)nn1)Nc1ccccc1,0.2838,Not Active,True,0.712
+CHEMBL3237736,CHEMBL3237736,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(CC(=O)Nc2cccc(F)c2)nn1)C(F)(F)F,150.0,Not Active,2014.0,O=C(Cn1cc(COC2C=Cc3ccccc3O2)nn1)Nc1ccccc1,0.2989,Not Active,True,0.667
+CHEMBL3237738,CHEMBL3237738,CCOC(=O)C1=Cc2ccccc2OC1(OCc1cn(CC(=O)Nc2ccccc2Br)nn1)C(F)(F)F,150.0,Not Active,2014.0,O=C(Cn1cc(COC2C=Cc3ccccc3O2)nn1)Nc1ccccc1,0.2934,Not Active,True,0.684
+CHEMBL4778335,CHEMBL4778335,C/C(=C\CC/C(C)=C/CC[C@@H]1[C@@]2(C)CCC(=O)C(C)(C)[C@H]2CC[C@@]1(C)O)CC/C=C(\C)C(=O)OCc1cn(C[C@@H]2O[C@H](n3ccc(=O)[nH]c3=O)[C@H]3OC(C)(C)O[C@H]32)nn1,150.0,Not Active,2020.0,O=C1CCC2[C@@H](CC/C=C/CCC=CCCC=CC(=O)OCc3cn(C[C@@H]4O[C@H](n5ccc(=O)[nH]c5=O)[C@H]5OCO[C@H]54)nn3)CCC[C@@H]2C1,0.5829,Active,False,0.647
+CHEMBL3408362,CHEMBL3408362,C=C1CCC[C@]2(C)CCC(C=O)=CC[C@@]12C,151.8,Not Active,2015.0,C=C1CCCC2CCC=CCC12,0.1692,Not Active,True,0.455
+CHEMBL1798012,CHEMBL1798012,CCOc1cc(-c2noc(C3CCN(C(=O)OC(C)(C)C)CC3)n2)ccc1OC,155.6,Not Active,2011.0,c1ccc(-c2noc(C3CCNCC3)n2)cc1,0.2719,Not Active,True,0.769
+CHEMBL1798011,CHEMBL1798011,COc1ccc(-c2noc(C3CCN(C(=O)OC(C)(C)C)CC3)n2)cc1OC,158.1,Not Active,2011.0,c1ccc(-c2noc(C3CCNCC3)n2)cc1,0.1037,Not Active,True,0.862
+CHEMBL4860296,CHEMBL4860296,CC(C)=CCc1cc(/C=C/C(=O)N[C@@H](CCCCNC(=O)OC(C)(C)C)C(=O)OCc2ccccc2)ccc1OC(=O)CCc1ccccc1,159.3,Not Active,2021.0,O=C(/C=C/c1ccc(OC(=O)CCc2ccccc2)cc1)NCC(=O)OCc1ccccc1,0.0807,Not Active,True,0.779
+CHEMBL1795418,CHEMBL1795418,CCOc1cc(-c2noc(C3CCNCC3)n2)ccc1OC,167.4,Not Active,2011.0,c1ccc(-c2noc(C3CCNCC3)n2)cc1,0.5647,Active,False,0.722
+CHEMBL3408363,CHEMBL3408363,CC1(C)CCCC2=CC=C(C=O)CC[C@]21C,191.1,Not Active,2015.0,C1=CCCC2CCCCC2=C1,0.234,Not Active,True,0.265
+CHEMBL2134202,CHEMBL2134202,CCc1cncnc1N1CCN(Cc2nc3cc(C(F)(F)F)ccc3[nH]2)CC1,196.2456,Not Active,,c1ccc2[nH]c(CN3CCN(c4ccncn4)CC3)nc2c1,0.7281,Active,False,0.311
+CHEMBL4851818,CHEMBL4851818,CC(=O)Oc1c(CC=C(C)C)cc(/C=C/C(=O)N[C@@H](Cc2ccccc2)C(=O)O)cc1CC=C(C)C,200.0,Not Active,2021.0,O=C(/C=C/c1ccccc1)NCCc1ccccc1,0.0582,Not Active,True,0.825
+CHEMBL4872531,CHEMBL4872531,CC(=O)Oc1ccc(/C=C/C(=O)N[C@@H](Cc2ccccc2)C(=O)O)cc1CC=C(C)C,200.0,Not Active,2021.0,O=C(/C=C/c1ccccc1)NCCc1ccccc1,0.0614,Not Active,True,0.828
+CHEMBL393929,CHEMBL393929,O=C1N=C(NCc2cccs2)S/C1=C\c1ccc2ncccc2c1,209.8508,Not Active,,O=C1N=C(NCc2cccs2)S/C1=C\c1ccc2ncccc2c1,0.8122,Active,False,0.264
+CHEMBL550754,CHEMBL550754,COc1ccc(-c2noc(C3CCCN3)n2)cc1OC1CCCC1,242.0,Not Active,2009.0,c1cc(OC2CCCC2)cc(-c2noc(C3CCCN3)n2)c1,0.2161,Not Active,True,0.731
+CHEMBL209999,CHEMBL209999,C/C1=C\[C@H]2OC(=O)[C@@H](CN3CCN(c4ccc(F)cc4)CC3)[C@@H]2CC/C(C)=C/CC1,247.1,Not Active,2006.0,O=C1O[C@@H]2C=CCC/C=C/CC[C@H]2[C@@H]1CN1CCN(c2ccccc2)CC1,0.1427,Not Active,True,0.719
+CHEMBL3408364,CHEMBL3408364,CC1(C)CCC[C@]1(C)c1ccc(C=O)cc1,260.3,Not Active,2015.0,c1ccc(C2CCCC2)cc1,0.1079,Not Active,True,0.343
+CHEMBL4553757,CHEMBL4553757,COC(=O)N1CCCN(c2ccn3cc(-c4ccc(F)cc4)nc3n2)CC1,300.0,Not Active,2019.0,c1ccc(-c2cn3ccc(N4CCCNCC4)nc3n2)cc1,0.0613,Not Active,True,0.741
+CHEMBL4587697,CHEMBL4587697,CC(=O)N1CCCN(c2ccn3cc(-c4ccc(F)cc4)nc3n2)CC1,300.0,Not Active,2019.0,c1ccc(-c2cn3ccc(N4CCCNCC4)nc3n2)cc1,0.0418,Not Active,True,0.782
+CHEMBL4545957,CHEMBL4545957,O=C(c1ccc(F)cc1)N1CCCN(c2ccn3cc(-c4ccc(F)cc4)nc3n2)CC1,300.0,Not Active,2019.0,O=C(c1ccccc1)N1CCCN(c2ccn3cc(-c4ccccc4)nc3n2)CC1,0.0702,Not Active,True,0.754
+CHEMBL4519858,CHEMBL4519858,O=C(Cc1ccccc1)N1CCCN(c2ccn3cc(-c4ccc(F)cc4)nc3n2)CC1,300.0,Not Active,2019.0,O=C(Cc1ccccc1)N1CCCN(c2ccn3cc(-c4ccccc4)nc3n2)CC1,0.0722,Not Active,True,0.766
+CHEMBL4473715,CHEMBL4473715,CS(=O)(=O)N1CCCN(c2ccn3cc(-c4ccc(F)cc4)nc3n2)CC1,300.0,Not Active,2019.0,c1ccc(-c2cn3ccc(N4CCCNCC4)nc3n2)cc1,0.0613,Not Active,True,0.741
+CHEMBL4593163,CHEMBL4593163,CN(C)S(=O)(=O)N1CCCN(c2ccn3cc(-c4ccc(F)cc4)nc3n2)CC1,300.0,Not Active,2019.0,c1ccc(-c2cn3ccc(N4CCCNCC4)nc3n2)cc1,0.1029,Not Active,True,0.705
+CHEMBL5182941,CHEMBL5182941,OC1c2ccccc2-c2nc(-c3ccc(C(F)(F)F)cc3)cc(-c3ccccc3)c21,338.0,Not Active,2022.0,c1ccc(-c2cc(-c3ccccc3)c3c(n2)-c2ccccc2C3)cc1,0.4727,Not Active,True,0.481
+CHEMBL1088315,CHEMBL1088315,COc1cc(-c2nc(-c3cn(C)c4ccccc34)co2)ccc1OCc1ccccc1,382.5,Not Active,2010.0,c1ccc(COc2ccc(-c3nc(-c4c[nH]c5ccccc45)co3)cc2)cc1,0.1759,Not Active,True,0.721
+CHEMBL3408365,CHEMBL3408365,C#CC1=CC[C@@]2(C)C(=C)CCC[C@]2(C)CC1,386.5,Not Active,2015.0,C=C1CCCC2CCC=CCC12,0.1915,Not Active,True,0.457
+CHEMBL597166,CHEMBL597166,OC1(c2ccccc2)c2ccccc2Oc2ccccc21,500.0,Not Active,2010.0,c1ccc(C2c3ccccc3Oc3ccccc32)cc1,0.2426,Not Active,True,0.523
+CHEMBL1795416,CHEMBL1795416,COc1cc(-c2noc(-c3cc(OC)c(OC)c(OC)c3)n2)cc(OC)c1OC,575.9,Not Active,2011.0,c1ccc(-c2noc(-c3ccccc3)n2)cc1,0.2981,Not Active,True,0.489
+CHEMBL2337867,CHEMBL2337867,Cc1ccccc1-c1ccc(Cn2cccc(O)c2=S)cc1,686.295,Not Active,2013.0,S=c1ccccn1Cc1ccc(-c2ccccc2)cc1,0.6286,Active,False,0.28
+CHEMBL538388,CHEMBL538388,Fc1ccc(-c2nc(-c3ccccc3)no2)cc1,1000.0,Not Active,2009.0,c1ccc(-c2noc(-c3ccccc3)n2)cc1,0.0543,Not Active,True,0.656
+CHEMBL549484,CHEMBL549484,COc1ccc(-c2noc(-c3ccc(F)cc3)n2)cc1O,1000.0,Not Active,2009.0,c1ccc(-c2noc(-c3ccccc3)n2)cc1,0.5685,Active,False,0.528
+CHEMBL555438,CHEMBL555438,Cc1nnc(-c2c[nH]c3ccccc23)o1,1000.0,Not Active,2009.0,c1ccc2c(-c3nnco3)c[nH]c2c1,0.0266,Not Active,True,0.676
+CHEMBL556722,CHEMBL556722,FC(F)(F)c1nnc(-c2c[nH]c3ccccc23)o1,1000.0,Not Active,2009.0,c1ccc2c(-c3nnco3)c[nH]c2c1,0.0296,Not Active,True,0.625
+CHEMBL1795415,CHEMBL1795415,COc1ccc(-c2nc(-c3cc(OC)c(OC)c(OC)c3)no2)cc1OC,1000.0,Not Active,2011.0,c1ccc(-c2noc(-c3ccccc3)n2)cc1,0.2493,Not Active,True,0.636

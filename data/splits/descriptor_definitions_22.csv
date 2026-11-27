@@ -1,0 +1,23 @@
+Descriptor,Description,Category
+MW,Molecular Weight (Da),Size / Lipinski
+cLogP,Wildman-Crippen LogP,Lipophilicity / Lipinski
+TPSA,Topological Polar Surface Area (A^2),Polarity / permeability
+HBD,Hydrogen Bond Donors,H-bonding / Lipinski
+HBA,Hydrogen Bond Acceptors,H-bonding / Lipinski
+RotB,Rotatable Bonds,Conformational flexibility
+Fsp3,Fraction sp3 Carbons,3D saturation / complexity
+HeavyAtoms,Heavy (non-H) Atom Count,Molecular size
+Rings,Total Ring Count,Topology
+AromaticRings,Aromatic Ring Count,Aromaticity
+AliphaticRings,Aliphatic Ring Count,Aliphaticity
+Heteroatoms,Heteroatom Count,Chemical functionality
+AromaticHeterocycles,Aromatic Heterocycle Count,Medicinal chemistry motifs
+SaturatedRings,Saturated Ring Count,Saturation
+AmideBonds,Amide Bond Count,Peptide/amide character
+BridgeheadAtoms,Bridgehead Atom Count,Polycyclic complexity
+SpiroAtoms,Spiro Atom Count,3D complexity
+MolMR,Wildman-Crippen Molar Refractivity,Polarizability / steric bulk
+LabuteASA,Labute Approximate Surface Area,Molecular surface area
+BertzCT,Bertz Complexity Index,Topological complexity
+HallKierAlpha,Hall-Kier Alpha Shape Index,Electronic / shape index
+QED,Quantitative Estimate of Drug-likeness,Drug-likeness composite

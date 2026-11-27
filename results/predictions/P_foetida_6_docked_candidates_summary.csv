@@ -1,0 +1,7 @@
+Compound,Prob_Active,Predicted_Class,Max_Tanimoto_ECFP4_AD
+"(4S,7S,8S,11S)-6-(hydroxymethyl)-8-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-3,9-dioxatricyclo[5.3.1.04,11]undeca-1(10),5-dien-2-one",0.8765,Active,0.299
+"6-(Hydroxymethyl)-8-[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-3,9-dioxatricyclo[5.3.1.04,11]undeca-1(10),5-dien-2-one",0.8765,Active,0.299
+Geniposide,0.853,Active,0.271
+Licarin A,0.7068,Active,0.431
+Arbutin,0.5719,Active,0.481
+Acuminatin,0.5,Active,0.327
